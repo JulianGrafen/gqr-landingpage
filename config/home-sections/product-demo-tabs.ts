@@ -54,7 +54,7 @@ export const PRODUCT_DEMO_TABS = {
         'Revisionsverlauf für jede Änderung',
       ],
       video: {
-        youtubeId: 'XMn6NKrqlMY',
+        youtubeId: 'W2rlUqV2GaQ',
         title: 'Gefahrstoffmanagement Software: Verzeichnis in 2 Minuten | Gefahrstoff-QR',
       },
     },
