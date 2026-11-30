@@ -8,19 +8,23 @@ import {
   GEMINI_CRO_BA_OVERRIDES_2026_11_27,
   type GeminiCroBetriebsanweisungPageOverride,
 } from '@/config/seo/gemini-cro-2026-11-27';
-import { GEMINI_CRO_BA_SERP_OVERRIDES_2026_11_30 } from '@/config/seo/gemini-cro-2026-11-30';
+import {
+  GEMINI_CRO_BA_OVERRIDES_2026_11_30,
+  GEMINI_CRO_BA_SERP_OVERRIDES_2026_11_30,
+} from '@/config/seo/gemini-cro-2026-11-30';
 import { fitDescription, fitTitle } from '@/lib/seo/buildMetadata';
 
 export type ResolvedBetriebsanweisungGeminiCroOverride = GeminiCroBetriebsanweisungOverride &
-  GeminiCroBetriebsanweisungPageOverride;
+  Partial<GeminiCroBetriebsanweisungPageOverride>;
 
 export function getBetriebsanweisungGeminiCroOverride(
   slug: HazardousSubstanceSlug,
 ): ResolvedBetriebsanweisungGeminiCroOverride | undefined {
   const legacy = GEMINI_CRO_BA_OVERRIDES[slug];
   const page = GEMINI_CRO_BA_OVERRIDES_2026_11_27[slug];
-  if (!legacy && !page) return undefined;
-  return { ...legacy, ...page } as ResolvedBetriebsanweisungGeminiCroOverride;
+  const linksOnly = GEMINI_CRO_BA_OVERRIDES_2026_11_30[slug];
+  if (!legacy && !page && !linksOnly) return undefined;
+  return { ...legacy, ...page, ...linksOnly } as ResolvedBetriebsanweisungGeminiCroOverride;
 }
 
 function resolveGeminiCroTitleCandidates(

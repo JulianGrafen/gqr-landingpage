@@ -6,6 +6,7 @@ import { SoftwareCategoryComparison } from '@/components/deepinfo/SoftwareCatego
 import { SOFTWARE_AEO_ANSWERS } from '@/config/wissen/software-category-comparison';
 import type { DeepinfoSlug } from '@/lib/wissen/deepinfo-loader';
 import type { DeepinfoFaqItem } from '@/lib/wissen/types';
+import { WISSEN_ONLINE_ERSTELLEN_STRIKING } from '@/config/seo/striking-distance-2026-11-30';
 
 /**
  * Seitenspezifische Erweiterungen der generischen Deepinfo-Vorlage (Single Responsibility:
@@ -57,6 +58,11 @@ export const DEEPINFO_PAGE_EXTENSIONS: Partial<Record<DeepinfoSlug, Partial<Deep
   'gefahrstoffverzeichnis-muster-kfz-werkstatt': {
     sectionsBeforeComparison: (
       <StrikingDistanceMidPageCta copy={WISSEN_KFZ_MID_CTA} variant="wissen" />
+    ),
+  },
+  'gefahrstoffverzeichnis-online-erstellen': {
+    sectionsBeforeComparison: (
+      <StrikingDistanceMidPageCta copy={WISSEN_ONLINE_ERSTELLEN_STRIKING.midPageCta} variant="wissen" />
     ),
   },
   'gefahrstoffmanagement-software': {

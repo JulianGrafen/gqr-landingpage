@@ -43,7 +43,7 @@ import {
   BetriebsanweisungGeminiCroProseLinks,
 } from '@/components/betriebsanweisung/BetriebsanweisungGeminiCroBlocks';
 import { BetriebsanweisungStrikingMidPageCta } from '@/components/betriebsanweisung/BetriebsanweisungStrikingMidPageCta';
-import { BETRIEBSANWEISUNG_STRIKING_OVERRIDES } from '@/config/seo/striking-distance-2026-11-23';
+import { getBetriebsanweisungStrikingOverride } from '@/lib/betriebsanweisung/betriebsanweisung-striking-overrides';
 import { getBetriebsanweisungGeminiCroOverride } from '@/lib/betriebsanweisung/resolve-gemini-cro-ba-override';
 
 type PageProps = {
@@ -78,7 +78,7 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
     utmContent: LIVE_PREVIEW_COPY.demoRegisterUtmContent,
   });
   const geminiOverride = getBetriebsanweisungGeminiCroOverride(entry.slug as HazardousSubstanceSlug);
-  const strikingOverride = BETRIEBSANWEISUNG_STRIKING_OVERRIDES[entry.slug as HazardousSubstanceSlug];
+  const strikingOverride = getBetriebsanweisungStrikingOverride(entry.slug as HazardousSubstanceSlug);
 
   return (
     <main className={BA_PAGE_MAIN}>

@@ -1,6 +1,6 @@
 {
-  "campaignDate": "2026-11-23",
-  "gscPeriod": "2026-10-24 bis 2026-11-20",
+  "campaignDate": "2026-11-30",
+  "gscPeriod": "2026-10-31 bis 2026-11-27",
   "pullRequest": null,
   "pages": [
     {
@@ -221,15 +221,106 @@
       "newTitle": "Betriebsanweisung Haftgrund (TRGS 555): Muster & SDB",
       "newDescription": "Vorlage zur Betriebsanweisung Haftgrund nach TRGS 555: Hersteller-SDB hochladen und einen Entwurf zur fachlichen Prüfung erzeugen lassen.",
       "optimized": true
+    },
+    {
+      "url": "/betriebsanweisung/acryllack-trgs-555/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 13.7, "impressions": 61, "ctrPercent": 0 },
+      "previousTitle": "Betriebsanweisung Acryllack (TRGS 555): Muster & PDF",
+      "newTitle": "Betriebsanweisung Acryllack TRGS 555: Lack Muster & SDB",
+      "optimized": true
+    },
+    {
+      "url": "/betriebsanweisung/scheuermilch-trgs-555/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 12.6, "impressions": 44, "ctrPercent": 0 },
+      "previousTitle": "Betriebsanweisung Scheuermilch (TRGS 555): Muster & PDF",
+      "newTitle": "Betriebsanweisung Scheuermilch TRGS 555: Muster & SDB",
+      "optimized": true
+    },
+    {
+      "url": "/wissen/gefahrstoffkataster-erstellen/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 6.7, "impressions": 28, "ctrPercent": 0 },
+      "previousTitle": "Gefahrstoffkataster erstellen: Schritt-für-Schritt nach TRGS | GQR",
+      "newTitle": "Gefahrstoffkataster erstellen: § 6, TRGS 510 & 555 | GQR",
+      "optimized": true
+    },
+    {
+      "url": "/betriebsanweisung/klarspueler-trgs-555/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 8.6, "impressions": 12, "ctrPercent": 0 },
+      "previousTitle": "Betriebsanweisung Klarspüler (TRGS 555): Muster & PDF",
+      "newTitle": "Betriebsanweisung Klarspüler TRGS 555: Muster & SDB",
+      "optimized": true
+    },
+    {
+      "url": "/betriebsanweisung/mineraloel-trgs-555/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 7.0, "impressions": 7, "ctrPercent": 0 },
+      "previousTitle": "Betriebsanweisung Mineralöl (TRGS 555): Muster & PDF",
+      "newTitle": "Betriebsanweisung Mineralöl TRGS 555: Kfz-Vorlage SDB",
+      "optimized": true
+    },
+    {
+      "url": "/wissen/gefahrstoffverzeichnis-online-erstellen/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 7.5, "impressions": 6, "ctrPercent": 0 },
+      "previousTitle": "Gefahrstoffverzeichnis online erstellen — ohne Excel-Chaos",
+      "newTitle": "Gefahrstoffverzeichnis online erstellen: Schrittfolge GQR",
+      "optimized": true
+    },
+    {
+      "url": "/betriebsanweisung/bremsfluessigkeit-trgs-555/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 3.8, "impressions": 5, "ctrPercent": 0 },
+      "previousTitle": "Betriebsanweisung Bremsflüssigkeit (TRGS 555): Muster & PDF",
+      "newTitle": "Betriebsanweisung Bremsflüssigkeit TRGS 555: Kfz PDF",
+      "optimized": true
+    },
+    {
+      "url": "/loesungen/geruestbau/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 5.6, "impressions": 5, "ctrPercent": 0 },
+      "previousTitle": "Gefahrstoffverzeichnis Gerüstbau & TRGS 555",
+      "newTitle": "Gefahrstoffverzeichnis Gerüstbau: Kataster & TRGS",
+      "optimized": true
+    },
+    {
+      "url": "/betriebsanweisung/salzsaeure-trgs-555/",
+      "source": "striking-distance",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 15.3, "impressions": 67, "ctrPercent": 6.0 },
+      "bucket": "B",
+      "optimized": true,
+      "notes": "Nur interne Links, SERP unverändert"
     }
   ],
   "skipped": [
+    { "url": "/blog/", "reason": "Übersichtsseite" },
+    { "url": "/wissen/gefahrstoffkataster-erstellen-lassen/", "reason": "Top-8-Limit (9.4/5/0 %)" },
+    { "url": "/betriebsanweisung/wasserstoff-trgs-555/", "reason": "Top-8-Limit (Gesamtpos. 19.0)" },
     { "url": "/betriebsanweisung/eiseniii-chlorid-trgs-555/", "reason": "unter Schwelle / Platz 9+" },
-    { "url": "/betriebsanweisung/bremsfluessigkeit-trgs-555/", "reason": "unter Schwelle / Platz 9+" },
     { "url": "/betriebsanweisung/cyclohexan-trgs-555/", "reason": "unter Schwelle / Platz 9+" },
     { "url": "/betriebsanweisung/dieselkraftstoff-trgs-555/", "reason": "unter Schwelle / Platz 9+" },
     { "url": "/betriebsanweisung/natriumhypochlorit-trgs-555/", "reason": "unter Schwelle / Platz 9+" },
-    { "url": "/betriebsanweisung/salzsaeure-trgs-555/", "reason": "Position 15,1, Filter nicht erfüllt" },
     { "url": "/betriebsanweisung/natronlauge-trgs-555/", "reason": "CTR 9,3 %, Filter nicht erfüllt" }
   ]
 }

@@ -17,7 +17,10 @@ import {
 } from '@/config/industry-solutions';
 import { buildBreadcrumbSchema } from '@/lib/seo/build-breadcrumb-schema';
 import { buildFaqPageSchema } from '@/lib/seo/build-faq-page-schema';
-import { buildIndustryBreadcrumbs, buildIndustrySeoMeta } from '@/lib/seo/build-industry-seo';
+import { buildIndustryBreadcrumbs } from '@/lib/seo/build-industry-seo';
+import { buildIndustrySeoMetaWithStriking } from '@/lib/seo/resolve-loesungen-striking-seo';
+import { LOESUNGEN_STRIKING_OVERRIDES_2026_11_30 } from '@/config/seo/striking-distance-2026-11-30';
+import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
 import { buildMetadata } from '@/lib/seo/buildMetadata';
 import type { JsonLdObject } from '@/lib/seo/serialize-json-ld';
 
@@ -37,7 +40,7 @@ export function generateStaticParams(): { slug: IndustrySlug }[] {
 export function generateMetadata({ params }: PageProps): Metadata {
   const data = getIndustry(params.slug);
   if (!data) return { title: 'Seite nicht gefunden' };
-  return buildMetadata(buildIndustrySeoMeta(data));
+  return buildMetadata(buildIndustrySeoMetaWithStriking(data));
 }
 
 function buildIndustrySchemas(data: IndustrySolution): JsonLdObject[] {
@@ -79,6 +82,13 @@ export default function IndustryPage({ params }: PageProps) {
 
       <IndustryPseoSections data={data} />
 
+      {LOESUNGEN_STRIKING_OVERRIDES_2026_11_30[data.slug]?.midPageCta ? (
+        <StrikingDistanceMidPageCta
+          copy={LOESUNGEN_STRIKING_OVERRIDES_2026_11_30[data.slug]!.midPageCta}
+          variant="wissen"
+        />
+      ) : null}
+
       <section
         className="border-b border-[#e5e7eb] bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
         aria-labelledby="stoffe-heading"
@@ -112,6 +122,29 @@ export default function IndustryPage({ params }: PageProps) {
           </h2>
           <p className="mt-6 text-lg font-semibold leading-relaxed text-slate-800">{data.spezifischerVorteil}</p>
           <p className="mt-6 leading-relaxed text-slate-600">{data.handwerkAbsatz}</p>
+          {data.slug === 'geruestbau' ? (
+            <p className="mt-6 text-sm leading-relaxed text-slate-600">
+              Verzeichnis und Betriebsanweisungen starten Sie mit dem{' '}
+              <Link href="/" className="font-semibold text-teal-700 underline underline-offset-2">
+                Livetest auf der Startseite
+              </Link>
+              , Lagerkonflikte prüfen Sie im{' '}
+              <Link
+                href="/trgs-510-zusammenlagerungs-check/"
+                className="font-semibold text-teal-700 underline underline-offset-2"
+              >
+                TRGS-510-Zusammenlagerungs-Check
+              </Link>
+              . Mobil auf der Baustelle hilft die{' '}
+              <Link
+                href="/wissen/gefahrstoffkataster-erstellen/"
+                className="font-semibold text-teal-700 underline underline-offset-2"
+              >
+                Schrittfolge Gefahrstoffkataster erstellen
+              </Link>
+              .
+            </p>
+          ) : null}
           <p className="mt-6 text-sm leading-relaxed text-slate-500">
             Gefahrstoff-QR unterstützt Sie bei einem{' '}
             <strong className="font-semibold text-slate-700">Gefahrstoffverzeichnis nach §&nbsp;6 GefStoffV</strong> und

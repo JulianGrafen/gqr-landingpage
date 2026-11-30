@@ -70,9 +70,9 @@ export const KATASTER_ERSTELLEN_SILO_CONFIG: SeoSiloPageConfig = {
  path: KATASTER_ERSTELLEN_SILO_PATH,
  intent: 'how-to-guide',
  seo: {
- title: 'Gefahrstoffkataster erstellen: Schritt-für-Schritt nach TRGS | GQR',
+ title: 'Gefahrstoffkataster erstellen: § 6, TRGS 510 & 555 | GQR',
  description:
- 'Gefahrstoffkataster erstellen nach § 6 GefStoffV, TRGS 400, TRGS 510 und § 14 — How-To mit Checkliste und GQR als Beschleuniger statt Excel-Chaos.',
+ 'Gefahrstoffkataster erstellen: Verzeichnis nach § 6 GefStoffV, Lagerung TRGS 510 und BA-Entwurf TRGS 555. Schrittfolge mit Livetest-SDB auf der Startseite.',
  ogImageAlt:
  'Gefahrstoffkataster erstellen — Schrittfolge von Verzeichnis bis Unterweisung mit Gefahrstoff-QR',
  canonicalPath: KATASTER_ERSTELLEN_SILO_PATH,
