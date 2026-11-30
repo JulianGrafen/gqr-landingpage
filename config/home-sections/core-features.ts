@@ -21,12 +21,30 @@ export interface CoreFeaturesImportHint {
   link: { label: string; href: string };
 }
 
+export interface CoreFeaturesAppShowcase {
+  src: string;
+  src2x?: string;
+  alt: string;
+  width: number;
+  height: number;
+  caption: string;
+}
+
 export const CORE_FEATURES = {
   sectionId: 'funktionen',
   headlineId: 'funktionenHeadline',
   eyebrow: 'Kernfunktionen',
   headline: 'Vom Sicherheitsdatenblatt zum prüffähigen Gefahrstoffverzeichnis',
   lead: 'Alles, was Betriebe und SiFas für Verzeichnis, Lager und Notfall brauchen, in einer Datenbasis.',
+  appShowcase: {
+    src: '/images/app-screenshot-dashboard.png',
+    src2x: '/images/app-screenshot-dashboard@2x.png',
+    alt: 'Gefahrstoffverzeichnis im Browser mit Statusübersicht, Stoffliste und Lagerorten in Gefahrstoff-QR',
+    width: 1024,
+    height: 629,
+    caption:
+      'So sieht das Kataster im Browser aus: Verifizierung, TRGS-510-Hinweise und alle Stoffe mit Lagerort auf einen Blick.',
+  } satisfies CoreFeaturesAppShowcase,
   cards: [
     {
       eyebrow: 'Nachvollziehbarkeit',

@@ -4097,6 +4097,33 @@ button.sds-entry-card__summary:focus-visible {
   outline-offset: -4px;
 }
 
+/* — Produkt-Screenshots (Excel-Vergleich, Kernfunktionen, …) — */
+.gqr-product-screenshot {
+  margin: 0 auto 2.5rem;
+  max-width: 100%;
+}
+
+.gqr-product-screenshot__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  background: #0a1628;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.gqr-product-screenshot__caption {
+  margin: 0.875rem auto 0;
+  max-width: 40rem;
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #8fa4c0;
+}
+
 /* — Demo-Tabs (#produkt-demo): Tab-Leiste nutzt .pricing-persona-toggle — */
 .demo-tabs__panel {
   display: grid;
