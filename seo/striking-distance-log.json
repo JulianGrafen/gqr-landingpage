@@ -209,6 +209,18 @@
       "gscPeriod": "2026-10-28 bis 2026-11-24",
       "optimized": true,
       "notes": "Pre-Tool- und Ergebnis-CTAs Richtung Live-Test und /pricing/?tab=sifa"
+    },
+    {
+      "url": "/betriebsanweisung/haftgrund-trgs-555/",
+      "source": "gemini-cro",
+      "campaignDate": "2026-11-30",
+      "gscPeriod": "2026-10-31 bis 2026-11-27",
+      "baseline": { "position": 26.7, "impressions": 152, "ctrPercent": 0, "clicks": 0 },
+      "previousTitle": "Betriebsanweisung Haftgrund (TRGS 555): Muster & PDF",
+      "previousDescription": "TRGS-555-Betriebsanweisung für Haftgrund mit H-Sätzen, PSA & Lagerklasse. Eigenes SDB-PDF reinziehen und fertige BA inkl. QR-Code ohne Login testen.",
+      "newTitle": "Betriebsanweisung Haftgrund (TRGS 555): Muster & SDB",
+      "newDescription": "Vorlage zur Betriebsanweisung Haftgrund nach TRGS 555: Hersteller-SDB hochladen und einen Entwurf zur fachlichen Prüfung erzeugen lassen.",
+      "optimized": true
     }
   ],
   "skipped": [
