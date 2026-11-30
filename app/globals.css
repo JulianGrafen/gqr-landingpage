@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 @import '../styles/pricing-section-controls.css';
+@import '../styles/article-cro.css';
 
 @layer base {
   *,

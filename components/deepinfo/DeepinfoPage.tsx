@@ -65,7 +65,8 @@ export function DeepinfoPageTemplate({ page }: DeepinfoPageTemplateProps) {
               <p>
                 <strong>Typisches Problem:</strong> {meta.painPoint}
               </p>
-              {primaryCallout ? <InternalSolutionBanner callout={primaryCallout} className="my-8" /> : null}
+              {extension?.topCallout ??
+                (primaryCallout ? <InternalSolutionBanner callout={primaryCallout} className="my-8" /> : null)}
 
               <DeepinfoProse source={mdxSource} />
               {extension?.sectionsBeforeComparison}
@@ -73,7 +74,8 @@ export function DeepinfoPageTemplate({ page }: DeepinfoPageTemplateProps) {
                 <ManualVsGqrComparison targetAudience={meta.targetAudience} comparison={meta.comparison} />
               )}
               {extension?.sectionsAfterComparison}
-              {closingCallout ? <InternalSolutionBanner callout={closingCallout} className="my-10" /> : null}
+              {extension?.closingCta ??
+                (closingCallout ? <InternalSolutionBanner callout={closingCallout} className="my-10" /> : null)}
               <DeepinfoFaq faq={meta.faq} />
             </div>
           </article>

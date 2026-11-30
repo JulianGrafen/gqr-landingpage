@@ -6,9 +6,10 @@ type ArticleCtaButtonProps = {
   variant: 'primary' | 'ghost';
 };
 
+/** Glas-CTA-Klassen, die in style.css (statische Seiten) und globals.css (Next) identisch existieren. */
 const VARIANT_CLASS: Record<ArticleCtaButtonProps['variant'], string> = {
-  primary: 'btn btn-primary article-cta__button',
-  ghost: 'btn btn-ghost article-cta__button',
+  primary: 'btn-cta-orange article-cta__button',
+  ghost: 'btn-glass-outline article-cta__button',
 };
 
 /** Button-Link im bestehenden Glas-Button-Stil mit Tracking-Attributen. */

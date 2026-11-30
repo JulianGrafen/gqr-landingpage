@@ -1,7 +1,8 @@
 /**
- * Typen für Conversion-Bausteine in statischen Blog-Artikeln (`blog/<slug>/index.html`).
- * Copy liegt pro Artikel in `config/blog-cro/<artikel>.ts`, gerendert wird über
- * `scripts/sync-blog-article-cro.tsx` zwischen `<!--AEO:ARTICLE_CRO_*-->`-Markern.
+ * Typen für Conversion-Bausteine in Artikeln. Copy liegt pro Artikel in `config/blog-cro/<artikel>.ts`.
+ * - Statische Blog-Artikel (`blog/<slug>/index.html`): gerendert über
+ *   `scripts/sync-blog-article-cro.tsx` zwischen `<!--AEO:ARTICLE_CRO_*-->`-Markern.
+ * - Next-Wissensseiten (`/wissen/<slug>/`): über `components/deepinfo/deepinfo-page-extensions.tsx`.
  */
 import type { ComparisonRow } from '@/components/expert-blog/ComparisonTable';
 import type { GhsPictogramCode } from '@/lib/ghs/ghs-types';
@@ -68,13 +69,20 @@ export type ScreenshotGalleryItem = {
   caption: string;
 };
 
-/** Alle CRO-Bausteine eines Artikels; fehlende Blöcke werden nicht gerendert. */
-export type ArticleCroPage = {
-  /** Ordner der statischen Seite, z. B. `blog/reinigung-gefahrstoffkataster-vorlage`. */
-  sourcePath: string;
+/**
+ * Alle CRO-Bausteine eines Artikels; fehlende Blöcke werden nicht gerendert.
+ * Next-Wissensseiten binden sie über `buildArticleCroExtension` ein.
+ */
+export type ArticleCroBlocks = {
   topCallout?: ArticleCtaBannerCopy;
   comparison?: ExcelVsQrComparisonCopy;
   outputPreview?: OutputPreviewCopy;
   screenshots?: readonly ScreenshotGalleryItem[];
   closingCta?: ArticleCtaBannerCopy;
+};
+
+/** CRO-Bausteine eines statischen Blog-Artikels (per Marker in die HTML-Datei geschrieben). */
+export type ArticleCroPage = ArticleCroBlocks & {
+  /** Ordner der statischen Seite, z. B. `blog/reinigung-gefahrstoffkataster-vorlage`. */
+  sourcePath: string;
 };

@@ -10,7 +10,7 @@ type ArticleCtaBannerProps = {
   variant: 'callout' | 'closing';
 };
 
-/** CTA-Box für statische Blog-Artikel; Stil: `.post-cta-box` aus `blog/gqr-blog.css`. */
+/** CTA-Box für Blog- und Wissensartikel; Stil: `.post-cta-box` aus `styles/article-cro.css`. */
 export function ArticleCtaBanner({ copy, variant }: ArticleCtaBannerProps) {
   const Heading = variant === 'closing' ? 'h2' : 'h3';
 
