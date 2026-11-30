@@ -1,7 +1,7 @@
 {
   "campaignDate": "2026-11-30",
   "gscPeriod": "2026-10-31 bis 2026-11-27",
-  "pullRequest": null,
+  "pullRequest": "https://github.com/JulianGrafen/gqr-landingpage/pull/65",
   "pages": [
     {
       "url": "/loesungen/kfz-werkstatt/",
