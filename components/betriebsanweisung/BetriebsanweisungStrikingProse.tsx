@@ -121,6 +121,13 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
       return (
         <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
           <p>
+            Für die mündliche Unterweisung am Lackierplatz nutzen Sie eine eigene Vorlage-Struktur:{' '}
+            <Link href="/wissen/gefahrstoffunterweisung-vorlage/" className={LINK_CLASS}>
+              Gefahrstoffunterweisung Vorlage
+            </Link>{' '}
+            (§ 14 GefStoffV, TRGS 555, dokumentierbar mit Unterschrift).
+          </p>
+          <p>
             Nach TRGS 600 soll der Betrieb prüfen, ob eine weniger belastete Grundierung verfügbar ist. Die
             Substitutionsprüfung dokumentieren Sie sinnvoll im{' '}
             <Link href="/wissen/gefahrstoffkataster-erstellen/" className={LINK_CLASS}>
@@ -148,18 +155,138 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
           </p>
         </div>
       );
+    case 'acryllack-trgs-555':
+      return (
+        <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
+          <p>
+            Acryllacke werden oft neben Verdünnung und Grundierung gelagert. Prüfen Sie die{' '}
+            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
+              Zusammenlagerung nach TRGS 510
+            </Link>{' '}
+            für Lackierbereiche und dokumentieren Sie Entzündbare im{' '}
+            <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
+              Gefahrstoffverzeichnis auf der Startseite
+            </a>
+            .
+          </p>
+          <p>
+            In der{' '}
+            <Link href="/loesungen/kfz-werkstatt/" className={LINK_CLASS}>
+              Kfz-Werkstatt-Lösung
+            </Link>{' '}
+            verknüpfen Sie Lackstoffe mit Betriebsanweisungen und QR-Codes am Arbeitsplatz.
+          </p>
+        </div>
+      );
+    case 'scheuermilch-trgs-555':
+      return (
+        <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
+          <p>
+            Reinigungsmittel gehören in die Gefährdungsbeurteilung und ins Verzeichnis nach § 6 GefStoffV. Ein
+            strukturierter Entwurf für das{' '}
+            <Link href="/wissen/gefahrstoffkataster-erstellen/" className={LINK_CLASS}>
+              Gefahrstoffkataster erstellen
+            </Link>{' '}
+            hilft, Verzeichnis und Betriebsanweisungen zusammenzuführen.
+          </p>
+          <p>
+            Lagern Sie Scheuermilch getrennt von Säuren und Oxidationsmitteln:{' '}
+            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
+              TRGS-510-Lagercheck
+            </Link>{' '}
+            und{' '}
+            <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
+              Livetest mit eigenem SDB
+            </a>
+            .
+          </p>
+        </div>
+      );
+    case 'klarspueler-trgs-555':
+      return (
+        <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
+          <p>
+            Klarspüler in Spültechnik und Hauswirtschaft sollten mit Verweis auf das Lieferanten-SDB im Verzeichnis
+            stehen. Mehr zum digitalen Aufbau:{' '}
+            <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
+              Gefahrstoff-QR auf der Startseite
+            </a>
+            .
+          </p>
+          <p>
+            Bei mehreren Reinigungsstoffen prüfen Sie die{' '}
+            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
+              Lagerung nach TRGS 510
+            </Link>{' '}
+            und pflegen Betriebsanweisungen parallel im Kataster.
+          </p>
+        </div>
+      );
+    case 'mineraloel-trgs-555':
+      return (
+        <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
+          <p>
+            Mineralöle in Werkstatt und Industrie werden oft gemeinsam mit Bremsen- und Schmierstoffen eingesetzt. Die{' '}
+            <Link href="/loesungen/kfz-werkstatt/" className={LINK_CLASS}>
+              Gefahrstoff-Lösung für Kfz-Werkstätten
+            </Link>{' '}
+            bündelt Verzeichnis, Entwürfe und QR-Codes.
+          </p>
+          <p>
+            Starten Sie den{' '}
+            <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
+              SDB-Livetest auf der Startseite
+            </a>{' '}
+            und prüfen Sie die{' '}
+            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
+              Zusammenlagerung von Ölen und Entzündbaren
+            </Link>
+            .
+          </p>
+        </div>
+      );
+    case 'bremsfluessigkeit-trgs-555':
+      return (
+        <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
+          <p>
+            Bremsflüssigkeit gehört ins{' '}
+            <Link href="/loesungen/kfz-werkstatt/" className={LINK_CLASS}>
+              Gefahrstoffverzeichnis der Kfz-Werkstatt
+            </Link>{' '}
+            mit aktuellem SDB-Bezug und freigegebener Betriebsanweisung am Ölschrank.
+          </p>
+          <p>
+            Weitere Stoffe pflegen Sie über{' '}
+            <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
+              Gefahrstoff-QR als Kataster-Software
+            </a>{' '}
+            und prüfen Lagerkonflikte mit dem{' '}
+            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
+              TRGS-510-Hinweis
+            </Link>
+            .
+          </p>
+        </div>
+      );
     default:
       return null;
   }
 }
 
+const STRIKING_PROSE_SLUGS = [
+  'isopropanol-trgs-555',
+  'aceton-trgs-555',
+  'sekundenkleber-trgs-555',
+  'argon-trgs-555',
+  'kaliumpermanganat-trgs-555',
+  'grundierung-trgs-555',
+  'acryllack-trgs-555',
+  'scheuermilch-trgs-555',
+  'klarspueler-trgs-555',
+  'mineraloel-trgs-555',
+  'bremsfluessigkeit-trgs-555',
+] as const satisfies readonly HazardousSubstanceSlug[];
+
 export function hasBetriebsanweisungStrikingProse(slug: string): slug is HazardousSubstanceSlug {
-  return (
-    slug === 'isopropanol-trgs-555' ||
-    slug === 'aceton-trgs-555' ||
-    slug === 'sekundenkleber-trgs-555' ||
-    slug === 'argon-trgs-555' ||
-    slug === 'kaliumpermanganat-trgs-555' ||
-    slug === 'grundierung-trgs-555'
-  );
+  return (STRIKING_PROSE_SLUGS as readonly string[]).includes(slug);
 }

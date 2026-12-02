@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react';
+import { buildArticleCroExtension } from '@/components/deepinfo/build-article-cro-extension';
+import { KATASTER_PFLICHTFELDER_ARTICLE_CRO } from '@/config/blog-cro/gefahrstoffkataster-was-muss-rein';
 import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
 import { PRICING_PAGE_SIFA_TAB_HREF } from '@/config/home-sections/pricing-audience';
 import { SoftwareAeoAnswers, SoftwareLongtailSections } from '@/components/deepinfo/SoftwareAnswerSections';
@@ -6,17 +8,22 @@ import { SoftwareCategoryComparison } from '@/components/deepinfo/SoftwareCatego
 import { SOFTWARE_AEO_ANSWERS } from '@/config/wissen/software-category-comparison';
 import type { DeepinfoSlug } from '@/lib/wissen/deepinfo-loader';
 import type { DeepinfoFaqItem } from '@/lib/wissen/types';
+import { WISSEN_ONLINE_ERSTELLEN_STRIKING } from '@/config/seo/striking-distance-2026-11-30';
 
 /**
  * Seitenspezifische Erweiterungen der generischen Deepinfo-Vorlage (Single Responsibility:
  * die Vorlage bleibt generisch, Sonderinhalte einzelner Wissensseiten stehen hier).
  */
 export interface DeepinfoPageExtension {
+  /** Ersetzt das redaktionelle Lösungs-Callout unter dem Lead. */
+  topCallout: ReactNode;
   /** Ersetzt den Standard-Vergleich Excel vs. Gefahrstoff-QR. */
   comparison: ReactNode;
   /** Zusätzliche Inhalte nach dem MDX-Text, vor dem Vergleich. */
   sectionsBeforeComparison: ReactNode;
   sectionsAfterComparison: ReactNode;
+  /** Ersetzt das redaktionelle Abschluss-Callout vor den FAQ. */
+  closingCta: ReactNode;
   /** Sichtbare Frage-Antwort-Blöcke, die zusätzlich ins FAQPage-Schema gehören. */
   extraFaqSchemaItems: readonly DeepinfoFaqItem[];
   /** SoftwareApplication-JSON-LD ausgeben (Seiten des Clusters "Gefahrstoffmanagement Software"). */
@@ -31,6 +38,14 @@ const WISSEN_KFZ_MID_CTA = {
   secondaryHref: '/loesungen/kfz-werkstatt/',
 } as const;
 
+const UNTERWEISUNG_MID_CTA = {
+  headline: 'Betriebsanweisung und Unterweisung aus dem SDB vorbereiten',
+  body: 'Laden Sie ein Sicherheitsdatenblatt in den Livetest und prüfen Sie den KI-gestützten Entwurf (TRGS 555) als Grundlage für Unterweisung und Verzeichnis. Die fachliche Freigabe bleibt beim Arbeitgeber.',
+  primaryLabel: 'Zur Dropzone auf der Startseite',
+  secondaryLabel: 'SiFa Multi-Mandant Preise',
+  secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,
+} as const;
+
 const SUBSTITUTIONS_MID_CTA = {
   headline: 'Substitutionsprüfung mit belastbaren SDB-Daten vorbereiten',
   body: 'Laden Sie ein Sicherheitsdatenblatt in den Livetest und prüfen Sie den KI-gestützten Entwurf als Grundlage für Ihre dokumentierte Abwägung. Die fachliche Freigabe bleibt beim Arbeitgeber.',
@@ -40,12 +55,21 @@ const SUBSTITUTIONS_MID_CTA = {
 } as const;
 
 export const DEEPINFO_PAGE_EXTENSIONS: Partial<Record<DeepinfoSlug, Partial<DeepinfoPageExtension>>> = {
+  'gefahrstoffkataster-was-muss-rein': buildArticleCroExtension(KATASTER_PFLICHTFELDER_ARTICLE_CRO),
+  'gefahrstoffunterweisung-vorlage': {
+    sectionsAfterComparison: <StrikingDistanceMidPageCta copy={UNTERWEISUNG_MID_CTA} variant="wissen" />,
+  },
   'substitutionspruefung-vorlage': {
     sectionsAfterComparison: <StrikingDistanceMidPageCta copy={SUBSTITUTIONS_MID_CTA} variant="wissen" />,
   },
   'gefahrstoffverzeichnis-muster-kfz-werkstatt': {
     sectionsBeforeComparison: (
       <StrikingDistanceMidPageCta copy={WISSEN_KFZ_MID_CTA} variant="wissen" />
+    ),
+  },
+  'gefahrstoffverzeichnis-online-erstellen': {
+    sectionsBeforeComparison: (
+      <StrikingDistanceMidPageCta copy={WISSEN_ONLINE_ERSTELLEN_STRIKING.midPageCta} variant="wissen" />
     ),
   },
   'gefahrstoffmanagement-software': {

@@ -3,6 +3,8 @@
    Palette identisch zur Landingpage: Navy, Orange, Teal
    ============================================================ */
 
+@import url('../styles/article-cro.css');
+
 /* ── Blog-Übersicht Hero ─────────────────────────────────────── */
 .blog-hero,
 .blog-index-hero {
@@ -343,7 +345,8 @@
 /* ── Einzelner Blog-Artikel ──────────────────────────────────── */
 .post-wrapper {
   display: grid;
-  grid-template-columns: 1fr;
+  /* minmax(0, …): breite Inhalte (z. B. scrollbare Tabellen) dürfen die Spalte nicht sprengen. */
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-lg);
   padding-block: var(--space-lg);
 }
@@ -482,28 +485,18 @@
   font-weight: 600;
 }
 
-/* CTA & Highlight boxes */
-.post-cta-box {
-  background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(45, 212, 191, 0.06) 100%);
-  border: 1px solid rgba(255, 107, 53, 0.3);
-  border-radius: var(--radius-lg);
-  padding: var(--space-md);
-  margin-block: var(--space-lg);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
+/* CTA & Highlight boxes (.post-cta-box-Basis: styles/article-cro.css) */
+.post-cta-box--contrast {
+  background: rgba(22, 35, 64, 0.9);
+  border-color: rgba(255, 107, 53, 0.25);
+  text-align: center;
+  padding: var(--space-lg);
 }
 
-.post-cta-box h3 {
-  font-size: var(--text-xl);
-  font-weight: 900;
-  color: var(--color-text);
-}
-
-.post-cta-box p {
-  color: var(--color-muted);
-  font-size: var(--text-sm);
-  margin: 0;
+.post-cta-box--contrast p {
+  color: #8fa4c0;
+  font-size: var(--text-base);
+  line-height: 1.6;
 }
 
 .takeaway-box {

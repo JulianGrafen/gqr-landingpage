@@ -1,5 +1,4 @@
 import { HOME_HERO, HOME_HERO_H1_UNBROKEN_COMPOUND, type HeroCopy } from '@/config/home-sections/hero';
-import { HeroQuickExampleButton } from '@/components/home/HeroQuickExampleButton';
 
 type HomeHeroCopyProps = {
   /** Standard: Startseite. Statische Branchenseiten übergeben ihre eigene Copy. */
@@ -57,7 +56,7 @@ export function HomeHeroCopy({ copy = HOME_HERO }: HomeHeroCopyProps) {
       <div className="sds-hero__buy-row">
         {copy.ctaRow ? (
           <>
-            <a className="btn-glass-outline sds-hero__buy-primary" href={copy.ctaRow.primary.href}>
+            <a className="btn-cta-orange sds-hero__buy-primary inline-flex min-h-[52px] items-center justify-center whitespace-nowrap px-8 text-base no-underline" href={copy.ctaRow.primary.href}>
               {copy.ctaRow.primary.label}
             </a>
             <a className="sds-hero__buy-link" href={copy.ctaRow.secondary.href}>
@@ -65,7 +64,6 @@ export function HomeHeroCopy({ copy = HOME_HERO }: HomeHeroCopyProps) {
             </a>
           </>
         ) : null}
-        <HeroQuickExampleButton />
       </div>
       {copy.secondaryLinks?.length ? (
         <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2">

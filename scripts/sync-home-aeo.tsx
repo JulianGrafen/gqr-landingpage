@@ -1,6 +1,6 @@
 /**
  * Rendert die konfigurationsgetriebenen Startseiten-Blöcke in die statische index.html:
- * Navigation, Hero-Text, Trust-Leiste, Output-Vorschau, Excel-Vergleich, SiFa-Sektion, sichtbare FAQ
+ * Navigation, Hero-Text, Trust-Leiste, Demo-Tabs, Excel-Vergleich, SiFa-Sektion, Kernfunktionen, sichtbare FAQ
  * sowie SoftwareApplication- und FAQPage-JSON-LD.
  *
  * Ausführen: npm run sync:home
@@ -10,26 +10,27 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync
 import { resolve } from 'node:path';
 import type { ReactElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { DataTrustSection } from '@/components/home/DataTrustSection';
 import { PricingDecisionLinks } from '@/components/home/PricingDecisionLinks';
 import { ExcelComparisonSection } from '@/components/home/ExcelComparisonSection';
 import { HomeFaqContactFooter } from '@/components/home/HomeFaqContact';
 import { HomeFaqItems } from '@/components/home/HomeFaqItems';
-import { HeroInnerTrustSection } from '@/components/home/HeroInnerTrustSection';
-import { HeroRegelwerkStrip } from '@/components/home/HeroRegelwerkStrip';
 import { HeroTrustLogoGrid } from '@/components/home/HeroTrustLogoGrid';
 import { HomeHeroCopy } from '@/components/home/HomeHeroCopy';
 import { HeroSdbLiveMetric } from '@/components/home/HeroSdbLiveMetric';
 import { HeroSdbSupplierHint } from '@/components/home/HeroSdbSupplierHint';
 import { HomeNavigation } from '@/components/home/HomeNavigation';
 import { MultiTenantSifaSection } from '@/components/home/MultiTenantSifaSection';
-import { ProductDemoVideoSection } from '@/components/home/ProductDemoVideoSection';
-import { VideoDemosSection } from '@/components/home/VideoDemosSection';
 import { OutputPreviewSection } from '@/components/home/OutputPreviewSection';
+import { ProductDemoTabsSection } from '@/components/home/ProductDemoTabsSection';
+import { CoreFeaturesSection } from '@/components/home/CoreFeaturesSection';
+import { HomeFaqExpertToggle } from '@/components/home/HomeFaqExpertToggle';
 import { HomeFounderTrustSection } from '@/components/home/HomeFounderTrustSection';
 import { HomePricingSection } from '@/components/home/HomePricingSection';
+import { CeoGeminiClickPageMidCta } from '@/components/marketing/CeoGeminiClickPageMidCta';
+import { CustomerReferencesSection } from '@/components/marketing/CustomerReferencesSection';
+import { CEO_GEMINI_HOME_POST_HERO_CTA } from '@/config/seo/ceo-gemini-cta-2026-11-27';
 import { EnterpriseSiteFooter } from '@/components/site/EnterpriseSiteFooter';
-import { LANDING_HOME_SEO_FAQ } from '@/config/landing-home-seo-faq';
+import { LANDING_HOME_PURCHASE_FAQ, LANDING_HOME_SEO_FAQ } from '@/config/landing-home-seo-faq';
 import { PRICING_TRIAL_LEAD_MAGNET_LINE } from '@/config/pricing-trial-copy';
 import { AEO_CONTENT_UPDATED } from '@/config/aeo-config';
 import { HOME_SEO, HOME_SPEAKABLE_SELECTORS } from '@/config/site-seo';
@@ -83,22 +84,21 @@ const updatedHtml = replaceMarkedBlocks(html, {
   ORGANIZATION_JSONLD: () => renderJsonLdScript(buildOrganizationSchema()),
   WEBSITE_JSONLD: () => renderJsonLdScript(buildWebSiteSchema()),
   FAQ_JSONLD: () => renderJsonLdScript(buildFaqPageSchema(LANDING_HOME_SEO_FAQ)),
-  FAQ_ITEMS: () => renderHtml(<HomeFaqItems items={LANDING_HOME_SEO_FAQ} />),
+  FAQ_ITEMS: () => renderHtml(<HomeFaqItems items={LANDING_HOME_PURCHASE_FAQ} />),
+  FAQ_EXPERT_ITEMS: () => renderHtml(<HomeFaqExpertToggle />),
   FAQ_FOOTER: () => renderHtml(<HomeFaqContactFooter />),
   EXCEL_COMPARISON: () => renderHtml(<ExcelComparisonSection />),
   MULTI_TENANT_SIFA: () => renderHtml(<MultiTenantSifaSection />),
-  PRODUCT_DEMO_VIDEO: () => renderHtml(<ProductDemoVideoSection />),
-  VIDEO_DEMOS: () => renderHtml(<VideoDemosSection />),
+  PRODUCT_DEMO_TABS: () => renderHtml(<ProductDemoTabsSection />),
+  OUTPUT_PREVIEW: () => renderHtml(<OutputPreviewSection />),
+  CORE_FEATURES: () => renderHtml(<CoreFeaturesSection />),
   NAV_DESKTOP: () => renderHtml(<HomeNavigation variant="desktop" />),
   NAV_MOBILE: () => renderHtml(<HomeNavigation variant="mobile" />),
   HERO_COPY: () => renderHtml(<HomeHeroCopy />),
   HERO_SDB_METRIC: () => renderHtml(<HeroSdbLiveMetric />),
   HERO_SDB_SUPPLIER_HINT: () => renderHtml(<HeroSdbSupplierHint />),
-  HERO_INNER_TRUST: () => renderHtml(<HeroInnerTrustSection />),
   HERO_TRUST_GRID: () => renderHtml(<HeroTrustLogoGrid />),
-  HERO_REGELWERK: () => renderHtml(<HeroRegelwerkStrip />),
-  OUTPUT_PREVIEW: () => renderHtml(<OutputPreviewSection />),
-  DATA_TRUST: () => renderHtml(<DataTrustSection />),
+  CEO_GEMINI_POST_HERO_CTA: () => renderHtml(<CeoGeminiClickPageMidCta copy={CEO_GEMINI_HOME_POST_HERO_CTA} />),
   HEAD_META: () => renderStaticHeadMeta(HOME_SEO),
   WEBPAGE_JSONLD: () =>
     renderJsonLdScript(
@@ -106,6 +106,7 @@ const updatedHtml = replaceMarkedBlocks(html, {
     ),
   SITE_FOOTER: () => renderHtml(<EnterpriseSiteFooter />),
   FOUNDER_TRUST: () => renderHtml(<HomeFounderTrustSection />),
+  REFERENCES: () => renderHtml(<CustomerReferencesSection layout="standalone" />),
   PRICING_SECTION: () => renderHtml(<HomePricingSection />),
   PRICING_DECISION_LINKS: () => renderHtml(<PricingDecisionLinks />),
   LEAD_MAGNET_TRIAL_LINE: () => `<p>${PRICING_TRIAL_LEAD_MAGNET_LINE}</p>`,
@@ -113,7 +114,7 @@ const updatedHtml = replaceMarkedBlocks(html, {
 
 const PRICING_BOOTSTRAP_TAG =
   '<script src="/scripts/pricing-persona-bootstrap.js?v=1"></script>';
-const PRICING_SCRIPT_TAG = '<script src="/scripts/pricing-section.js?v=4" defer></script>';
+const PRICING_SCRIPT_TAG = '<script src="/scripts/pricing-section.js?v=5" defer></script>';
 const LEGACY_PRICING_SCRIPTS =
   /\s*<script src="\/scripts\/pricing-billing\.js(?:\?v=\d+)?" defer><\/script>\s*<script src="\/scripts\/pricing-tier-features\.js" defer><\/script>/;
 

@@ -25,6 +25,12 @@ import {
   TreePine,
   HeartHandshake,
   HardHat,
+  Shirt,
+  Cylinder,
+  PawPrint,
+  Key,
+  PanelTop,
+  Accessibility,
 } from 'lucide-react';
 import { getAllIndustries, type IndustrySlug } from '@/config/industry-solutions';
 
@@ -53,6 +59,12 @@ const ICONS: Record<IndustrySlug, LucideIcon> = {
   'garten-landschaftsbau': TreePine,
   pflegeeinrichtung: HeartHandshake,
   geruestbau: HardHat,
+  textilreinigerei: Shirt,
+  kunststoffverarbeitung: Cylinder,
+  tierarztpraxis: PawPrint,
+  schlosserei: Key,
+  glaserei: PanelTop,
+  orthopaedietechnik: Accessibility,
 };
 
 /**

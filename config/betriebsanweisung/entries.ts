@@ -3578,6 +3578,246 @@ export const HAZARDOUS_SUBSTANCE_SEO_ENTRIES = [
       "Kommunaltechnik & Werkstatt",
     ],
   },
+  {
+    slug: 'calciumchlorid-trgs-555',
+    substanceName: "Calciumchlorid",
+    metaDescription:
+      "Betriebsanweisung Calciumchlorid: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Winterdienst & Kommunaltechnik",
+      "Gebäudereinigung & Facility",
+      "Landwirtschaft & Hof",
+      "Lebensmitteltechnik & Konservierung",
+    ],
+  },
+  {
+    slug: 'natriumpercarbonat-trgs-555',
+    substanceName: "Natriumpercarbonat",
+    metaDescription:
+      "Betriebsanweisung Natriumpercarbonat: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Gebäudereinigung & Facility",
+      "Wäscherei & Textilpflege",
+      "Gastronomie & Großküche",
+      "Handwerk & Werkstatt",
+    ],
+  },
+  {
+    slug: 'waschsoda-trgs-555',
+    substanceName: "Waschsoda",
+    metaDescription:
+      "Betriebsanweisung Waschsoda: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Gebäudereinigung & Facility",
+      "Malerbetrieb & Lackierung",
+      "SHK & Sanitär",
+      "Bäckerei & Lebensmittelbetrieb",
+    ],
+  },
+  {
+    slug: 'harnstoff-trgs-555',
+    substanceName: "Harnstoff",
+    metaDescription:
+      "Betriebsanweisung Harnstoff: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Kfz-Werkstatt & Fuhrpark",
+      "Landwirtschaft & Düngemittel",
+      "Labor & Technik",
+      "Chemische Produktion",
+    ],
+  },
+  {
+    slug: 'kompressoroel-trgs-555',
+    substanceName: "Kompressoröl",
+    metaDescription:
+      "Betriebsanweisung Kompressoröl: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Kfz-Werkstatt & Wartung",
+      "Metallbau & Schweißtechnik",
+      "Dachdecker & Spenglerei",
+      "Industrielle Instandhaltung",
+    ],
+  },
+  {
+    slug: 'isooctan-trgs-555',
+    substanceName: "Isooctan",
+    metaDescription:
+      "Betriebsanweisung Isooctan: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Labor & Analytik",
+      "Kfz-Werkstatt & Diagnose",
+      "Chemische Produktion",
+      "Forschung & Entwicklung",
+    ],
+  },
+  {
+    slug: 'natriumchlorit-trgs-555',
+    substanceName: "Natriumchlorit",
+    metaDescription:
+      "Betriebsanweisung Natriumchlorit: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Wasseraufbereitung & Kläranlage",
+      "Textilreinigung & Wäscherei",
+      "Papier- & Zellstoffindustrie",
+      "Desinfektion & Hygiene",
+    ],
+  },
+  {
+    slug: 'reinigungsbenzin-trgs-555',
+    substanceName: "Reinigungsbenzin",
+    metaDescription:
+      "Betriebsanweisung Reinigungsbenzin: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Malerbetrieb & Lackierung",
+      "Kfz-Werkstatt & Karosserie",
+      "Schreinerei & Tischlerei",
+      "Druckerei & Flexodruck",
+    ],
+  },
+  {
+    slug: 'katalysatorreiniger-trgs-555',
+    substanceName: "Katalysatorreiniger",
+    metaDescription:
+      "Betriebsanweisung Katalysatorreiniger: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Kfz-Werkstatt & Abgasdiagnose",
+      "Auspuff & Kfz-Aufbereitung",
+      "TÜV & Prüfstelle",
+      "Tankanlage & Kraftstoffhandel",
+    ],
+  },
+  {
+    slug: 'petrolether-trgs-555',
+    substanceName: "Petrolether",
+    metaDescription:
+      "Betriebsanweisung Petrolether: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.",
+    typicalIndustries: [
+      "Labor & Analytik",
+      "Malerbetrieb & Lackierung",
+      "Kunststoffverarbeitung",
+      "Pharmazeutische Produktion",
+    ],
+  },
+  {
+    slug: 'chlorhexidin-trgs-555',
+    substanceName: 'Chlorhexidin',
+    metaDescription:
+      'Betriebsanweisung Chlorhexidin: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Zahnarztpraxis & Dental',
+      'Pflegeeinrichtung & Klinik',
+      'Tierarztpraxis',
+      'Gebäudereinigung & Facility',
+    ],
+  },
+  {
+    slug: 'dimethylsulfoxid-trgs-555',
+    substanceName: 'Dimethylsulfoxid',
+    metaDescription:
+      'Betriebsanweisung Dimethylsulfoxid: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Labor & Analytik',
+      'Pharmazeutische Produktion',
+      'Veterinärmedizin',
+      'Chemische Industrie',
+    ],
+  },
+  {
+    slug: 'kolophonium-trgs-555',
+    substanceName: 'Kolophonium',
+    metaDescription:
+      'Betriebsanweisung Kolophonium: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Elektrobetrieb & Löttechnik',
+      'SHK-Betrieb & Installation',
+      'Metallbau & Schweißtechnik',
+      'Orthopädietechnik',
+    ],
+  },
+  {
+    slug: 'natriumdisulfit-trgs-555',
+    substanceName: 'Natriumdisulfit',
+    metaDescription:
+      'Betriebsanweisung Natriumdisulfit: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Lebensmittelbetrieb & Großküche',
+      'Textilreinigerei',
+      'Wasseraufbereitung',
+      'Getränkeherstellung',
+    ],
+  },
+  {
+    slug: 'natriumthiosulfat-trgs-555',
+    substanceName: 'Natriumthiosulfat',
+    metaDescription:
+      'Betriebsanweisung Natriumthiosulfat: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Fotostudio & Bildlabor',
+      'Schwimmbad & Wasseraufbereitung',
+      'Goldschmied & Galvanik',
+      'Labor & Analytik',
+    ],
+  },
+  {
+    slug: 'ameisensaeure-trgs-555',
+    substanceName: 'Ameisensäure',
+    metaDescription:
+      'Betriebsanweisung Ameisensäure: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Textilindustrie & Färberei',
+      'Gerberei & Leder',
+      'Druckerei & Papier',
+      'Landwirtschaft & Stall',
+    ],
+  },
+  {
+    slug: 'essigester-trgs-555',
+    substanceName: 'Essigester',
+    metaDescription:
+      'Betriebsanweisung Essigester: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Malerbetrieb & Lackierung',
+      'Druckerei & Siebdruck',
+      'Lebensmittel & Aromen',
+      'Labor & Analytik',
+    ],
+  },
+  {
+    slug: 'propionsaeure-trgs-555',
+    substanceName: 'Propionsäure',
+    metaDescription:
+      'Betriebsanweisung Propionsäure: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Bäckerei & Konditorei',
+      'Lebensmittelverarbeitung',
+      'Landwirtschaft & Futtermittel',
+      'Getränkeherstellung',
+    ],
+  },
+  {
+    slug: 'zinnchlorid-trgs-555',
+    substanceName: 'Zinnchlorid',
+    metaDescription:
+      'Betriebsanweisung Zinnchlorid: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Galvanik & Oberflächentechnik',
+      'Textil & Imprägnierung',
+      'Labor & Analytik',
+      'Metallveredelung',
+    ],
+  },
+  {
+    slug: 'natriumsulfat-trgs-555',
+    substanceName: 'Natriumsulfat',
+    metaDescription:
+      'Betriebsanweisung Natriumsulfat: KI-gestützter TRGS-555-Entwurf aus Ihrem Sicherheitsdatenblatt in Gefahrstoff-QR.',
+    typicalIndustries: [
+      'Waschmittel & Reinigung',
+      'Glaserei & Verglasung',
+      'Papier & Zellstoff',
+      'Textilreinigerei',
+    ],
+  },
 ] as const satisfies readonly HazardousSubstanceSeoEntry[];
 
 export type HazardousSubstanceSlug = (typeof HAZARDOUS_SUBSTANCE_SEO_ENTRIES)[number]['slug'];

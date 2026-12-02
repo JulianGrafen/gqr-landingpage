@@ -1,6 +1,6 @@
 /**
- * Proof-Zeile über der Hero-SDB-Dropzone (#live-demo).
- * Bewusst ohne Zählerwert: Eine SDB-Anzahl wird erst angezeigt, wenn sie aus Systemdaten belegbar ist.
+ * Legacy-Copy der ehemaligen Proof-Zeile über der Hero-SDB-Dropzone.
+ * UI: <HeroSdbLiveMetric /> rendert nichts — Label bleibt für Copy-Tests/ggf. Wiederverwendung.
  * Ohne feste Zeitangabe (UWG, siehe scripts/validate-legal-copy.mjs).
  */
 export const HERO_SDB_LIVE_METRIC = {

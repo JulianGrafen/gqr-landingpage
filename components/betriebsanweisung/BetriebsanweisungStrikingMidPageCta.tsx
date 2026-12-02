@@ -2,7 +2,7 @@
 
 import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
 import { useBetriebsanweisungSdbUpload } from '@/components/betriebsanweisung/betriebsanweisung-sdb-upload-context';
-import type { BetriebsanweisungStrikingOverride } from '@/config/seo/striking-distance-2026-11-23';
+import type { BetriebsanweisungStrikingOverride } from '@/lib/betriebsanweisung/betriebsanweisung-striking-overrides';
 
 type Props = {
   override: BetriebsanweisungStrikingOverride;

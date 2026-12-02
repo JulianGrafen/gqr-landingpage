@@ -1,5 +1,6 @@
 /** Footer-Navigation und SEO-Silos (Startseite & statisches HTML). */
 import { getDecisionPagesForFooterColumn } from '@/config/trust/decision-pages';
+import { SITE_NAV_PRICING_LINK } from '@/config/site-nav';
 import type { DecisionPageLink } from '@/config/trust/types';
 
 export interface FooterLink {
@@ -19,7 +20,7 @@ function toFooterLinks(pages: readonly DecisionPageLink[]): FooterLink[] {
 
 export const FOOTER_PRODUCT_LINKS: readonly FooterLink[] = [
   { label: 'Live-Test', href: '/#live-demo' },
-  { label: 'Preise', href: '/#preise' },
+  { label: SITE_NAV_PRICING_LINK.label, href: SITE_NAV_PRICING_LINK.href },
   { label: 'Kataster erstellen lassen', href: '/wissen/gefahrstoffkataster-erstellen-lassen/' },
   { label: 'Für SiFas', href: '/#fuer-sifas' },
   ...toFooterLinks(getDecisionPagesForFooterColumn('product')),
@@ -65,6 +66,12 @@ export const FOOTER_INDUSTRY_LINKS = [
   { label: 'Galabau', href: '/loesungen/garten-landschaftsbau/' },
   { label: 'Pflegeeinrichtung', href: '/loesungen/pflegeeinrichtung/' },
   { label: 'Gerüstbau', href: '/loesungen/geruestbau/' },
+  { label: 'Textilreinigerei', href: '/loesungen/textilreinigerei/' },
+  { label: 'Kunststoffverarbeitung', href: '/loesungen/kunststoffverarbeitung/' },
+  { label: 'Tierarztpraxis', href: '/loesungen/tierarztpraxis/' },
+  { label: 'Schlosserei', href: '/loesungen/schlosserei/' },
+  { label: 'Glaserei', href: '/loesungen/glaserei/' },
+  { label: 'Orthopädietechnik', href: '/loesungen/orthopaedietechnik/' },
 ] as const satisfies readonly FooterLink[];
 
 export const FOOTER_BA_SAMPLE_LINKS = [
@@ -79,5 +86,4 @@ export const FOOTER_BA_SAMPLE_LINKS = [
 export const FOOTER_TRUST_BADGES = [
   { id: 'hosting' as const, label: 'Hosting in Deutschland (inkl. AVV)' },
   { id: 'made-in-germany' as const, label: 'Made in Germany' },
-  { id: 'ssl' as const, label: 'SSL-verschlüsselt' },
 ];

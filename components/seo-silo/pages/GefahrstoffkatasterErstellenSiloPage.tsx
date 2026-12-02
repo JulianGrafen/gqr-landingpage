@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
 import { ManualVsGqrComparison } from '@/components/deepinfo/ManualVsGqrComparison';
 import { LandingHeroWithMedia } from '@/components/seo-silo/LandingHeroWithMedia';
 import { LandingPageWrapper } from '@/components/seo-silo/LandingPageWrapper';
@@ -9,6 +10,7 @@ import {
  KATASTER_ERSTELLEN_SILO_CONFIG,
  KATASTER_ERSTELLEN_STEPS,
 } from '@/config/seo-silo/pages/gefahrstoffkataster-erstellen';
+import { KATASTER_ERSTELLEN_STRIKING } from '@/config/seo/striking-distance-2026-11-30';
 
 export function GefahrstoffkatasterErstellenSiloPage() {
  return (
@@ -32,6 +34,31 @@ export function GefahrstoffkatasterErstellenSiloPage() {
  subline="Die typische Vorgehensweise, die Auditoren und die Berufsgenossenschaft erwarten — unabhängig davon, ob Sie manuell starten oder den Prozess digitalisieren."
  steps={KATASTER_ERSTELLEN_STEPS}
  />
+
+ <LandingProseSection
+ id="interne-verlinkung-kataster"
+ eyebrow="Praxis"
+ title="Verzeichnis, Lagerung und Software im Zusammenspiel"
+ intro="Die Schrittfolge lebt von Querverweisen: Verzeichnis, TRGS 510 und Betriebsanweisungen sollten aus einer Datenbasis kommen."
+ >
+ <p>
+ Den Einstieg mit eigenem Sicherheitsdatenblatt testen Sie über den{' '}
+ <Link href="/#live-demo" className="gqr-link">
+ Livetest auf der Startseite
+ </Link>
+ . Lagerkonflikte prüfen Sie mit dem{' '}
+ <Link href="/trgs-510-zusammenlagerungs-check/" className="gqr-link">
+ TRGS-510-Zusammenlagerungs-Check
+ </Link>
+ . Für Werkstätten bündelt die{' '}
+ <Link href="/loesungen/kfz-werkstatt/" className="gqr-link">
+ Kfz-Werkstatt-Lösung
+ </Link>{' '}
+ Verzeichnis und Betriebsanweisungen.
+ </p>
+ </LandingProseSection>
+
+ <StrikingDistanceMidPageCta copy={KATASTER_ERSTELLEN_STRIKING.midPageCta} variant="wissen" />
 
  <LandingProseSection
  id="rechtliche-anatomie"
