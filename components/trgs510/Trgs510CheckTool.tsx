@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { trackTrgs510CheckCompletedOnce } from '@/lib/trgs510/trgs510-funnel-tracking';
 import { TRGS510_UNKNOWN_CLASS_HINT } from '@/config/trgs510/conversion-copy';
 import {
   checkStorageCompatibility,
@@ -55,6 +56,11 @@ export function Trgs510CheckTool() {
     if (!firstClassId || !secondClassId) return null;
     return checkStorageCompatibility(firstClassId, secondClassId);
   }, [firstClassId, secondClassId]);
+
+  useEffect(() => {
+    if (!result || !firstClassId || !secondClassId) return;
+    trackTrgs510CheckCompletedOnce(firstClassId, secondClassId, result.status, result.code);
+  }, [result, firstClassId, secondClassId]);
 
   return (
     <section
