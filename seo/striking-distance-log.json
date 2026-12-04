@@ -311,6 +311,17 @@
       "bucket": "B",
       "optimized": true,
       "notes": "Nur interne Links, SERP unverändert"
+    },
+    {
+      "url": "/gefahrstoff-software-sicherheitsfachkraft-selbststaendig/",
+      "source": "gemini-cro",
+      "campaignDate": "2026-12-04",
+      "notes": "Keine GSC-Zeile für diese URL im Repo; CRO Hero, SERP, FAQ, Mid- und Bottom-CTA (#live-demo, /pricing/?tab=sifa), interne Links",
+      "previousTitle": "Gefahrstoff Software für SiFas: Multi-Mandant & Kataster",
+      "previousDescription": "Alle Mandanten in einer App: SDB-Import, Gefahrstoffverzeichnis nach § 6 GefStoffV, TRGS-555-Entwürfe und QR-Codes. SiFa-Tarif ab 189 €/Monat.",
+      "newTitle": "SiFa Software: Kataster, TRGS 510 & BA aus SDB",
+      "newDescription": "Für externe SiFas: Gefahrstoffkataster aus SDB-PDF, TRGS-510 je Lagerort, Betriebsanweisungs-Entwürfe und PDF/Excel je Mandant. Ab 189,00 €/Monat.",
+      "optimized": true
     }
   ],
   "skipped": [

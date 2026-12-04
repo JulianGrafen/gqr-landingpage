@@ -1,34 +1,39 @@
 # Preise: Gefahrstoff-QR
 
-Stand: November 2026. Alle Preise zzgl. MwSt. Monatliche Abrechnung, monatlich kündbar. Standard-Ansicht: jährliche Vorauszahlung zum reduzierten Monatspreis (49 / 99 / 159 / 339 €). Angebot ausschließlich für Unternehmen, Gewerbetreibende und freiberufliche Sicherheitsfachkräfte (§ 14 BGB).
+Stand: Dezember 2026. Alle Preise verstehen sich netto zzgl. gesetzlicher Umsatzsteuer. Das Angebot richtet sich ausschließlich an Unternehmer, Freiberufler, Behörden und Träger (§ 14 BGB). Monatliche Abrechnung ist monatlich kündbar, die Standard-Ansicht zeigt die jährliche Vorauszahlung zum reduzierten Monatspreis.
 Registrierung ohne Kreditkarte: https://app.gefahrstoff-qr.de/register
 
 Hinweis: KI-Funktionen liefern Entwürfe. Jeder KI-gestützte Entwurf (gemäß TRGS 555) ist eine Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).
 
-## Tarif Vorschau
+## Testzugang
 - Preis: 0 €
 - Limits: bis zu 3 SDB-Uploads
-- Leistungen: 3 eigene SDBs kostenlos auslesen und KI-gestützte BA-Entwürfe im Browser prüfen, KI-Auswertung und BA-Entwürfe im Browser prüfen, PDF- und Excel-Export ab KMU-Tarif, Kauf auf Rechnung / SEPA-Überweisung
+- Leistungen: 3 eigene SDBs auslesen, KI-gestützte BA-Entwürfe im Browser prüfen, PDF- und Excel-Export ab KMU Basis
 
 ## KMU Basis
 - Preis: 59 €/Monat (bei Jahreszahlung 49 €/Monat, 588 €/Jahr)
-- Limits: bis 30 Gefahrstoffe, 1 Werk, unbegrenzt Lagerorte
-- Leistungen: Erfassung auch ohne SDB (Begehungs-Modus), KI-gestützte BA-Entwürfe, PDF- & Excel-Export, Aktive QR-Notfallansicht am Arbeitsplatz, Kauf auf Rechnung / SEPA-Überweisung
+- Limits: bis 30 Gefahrstoffe, 1 Standort
+- Leistungen: 1 Standort / Betriebsstätte, Bis zu 30 Gefahrstoffe, SDB-Extraktion in das § 6 Gefahrstoffkataster, Entwürfe der Betriebsanweisungen (gemäß TRGS 555), TRGS-510-Zusammenlagerungsprüfung pro Lagerort, QR-Codes und Etiketten inkl. 100×50 mm, Hosting in Frankfurt & AVV nach Art. 28 DSGVO
 
 ## KMU Pro (empfohlen)
 - Preis: 119 €/Monat (bei Jahreszahlung 99 €/Monat, 1.188 €/Jahr)
-- Limits: bis 250 Gefahrstoffe, bis 3 Werke, unbegrenzt Lagerorte
-- Leistungen: Erfassung auch ohne SDB (Begehungs-Modus), Werks- & Lagerorttrennung (bis 3 Werke), Batch-Upload (mehrere SDBs gleichzeitig), Mehrere Nutzer-Logins, KI-gestützte BA-Entwürfe & PDF/Excel-Export, Neu: GBU-Modul (§ 6 GefStoffV), SDB-Aktualitäts-Alerts, Kauf auf Rechnung / SEPA-Überweisung
+- Limits: bis 250 Gefahrstoffe, 1 Standort (bis 150 Mitarbeitende), mehrere Lagerorte
+- Leistungen: 1 Standort / Betriebsstätte (bis 150 Mitarbeitende), Bis zu 250 Gefahrstoffe, Alles aus KMU Basis, Mehrere Lagerorte und Teilmengen im Betrieb, Team-Rollen und Zugriffsrechte, Audit-Historie sowie PDF- und Excel-Exporte, Kauf auf Rechnung bei Jahresabrechnung
+
+## Multi-Standort & Industrie
+- Preis: ab 399 €/Monat (4.788 € jährlich abgerechnet, individuelles Angebot)
+- Limits: ab 5 Standorte, unbegrenzte Nutzer
+- Leistungen: Inklusive 5 Standorte / Einrichtungen und unbegrenzte Nutzer, Flexibel erweiterbar: +100 EUR / Monat je weiteres 5er-Standort-Paket (10 Standorte: 499 EUR/Mo, 15 Standorte: 599 EUR/Mo), Getrennte Kataster, TRGS-510-Prüfung und Exporte je Einrichtung, Einrichtungsleitungen und externe SiFa gemeinsam im Account, AVV nach Art. 28 DSGVO, Datenschutz-Dokumentation & Hosting Frankfurt, Kauf auf Rechnung, schriftliches Angebot & optionale SDB-Ersteinrichtung
 
 ## SiFa Multi-Mandant
 - Preis: 189 €/Monat (bei Jahreszahlung 159 €/Monat, 1.908 €/Jahr)
 - Limits: bis 15 Mandantenbetriebe inklusive
-- Leistungen: Ab dem 16. Mandant: +79,00 €/Monat je 10er-Block, Unbegrenzte Werke je Mandant (Fair-Use), Saubere Mandanten-, Werks- & Tätigkeitstrennung, Erfassung auch ohne SDB (Begehungs-Modus), Neu: GBU-Modul (§ 6 GefStoffV), Batch-Upload & alle PDF/Excel-Exporte inkl. GHS, Kauf auf Rechnung / SEPA-Überweisung
+- Leistungen: Inklusive 15 KMU-Mandanten (je 1 Standort, bis 150 Mitarbeitende), Schneller Mandantenwechsel und getrennte § 6 Kataster, SDB-Extraktion, TRGS-510-Prüfung und BA-Entwürfe (TRGS 555), Mandanten-Export (PDF/Excel) und QR-Codes am Schrank, Flexibel erweiterbar: +10 KMU-Mandanten für 79 EUR / Monat, Großmandant-Erweiterung (über 150 Mitarbeitende oder mehrere Standorte): +190 EUR / Monat je Großmandant
 
-## Industrie
-- Preis: 399 €/Monat (bei Jahreszahlung 339 €/Monat, 4.068 €/Jahr)
-- Limits: ab 250 Gefahrstoffen, ab 4 Werken (Fair-Use)
-- Leistungen: Alles aus KMU Pro, SSO (Single Sign-On), Dedizierter AVV-Support, Individuelle Einführung & Jahresvertrag auf Anfrage, Kauf auf Rechnung / SEPA-Überweisung
+## Beratungshaus / Groß-SiFa
+- Preis: ab 399 €/Monat (4.788 € jährlich abgerechnet, individuelles Angebot)
+- Limits: ab 35 Mandanten, mehrere SiFa-Zugänge
+- Leistungen: Mehrere SiFa-Team-Zugänge unter einem Dach, Individuelle Mandanten- und Standort-Kontingente, Kunden-Lesezugänge für betreute Betriebe, AVV nach Art. 28 DSGVO & Kauf auf Rechnung, Persönliche Einrichtung und SDB-Import-Unterstützung
 
 ## In allen bezahlten Paketen
 - Aktive QR-Notfallansicht am Arbeitsplatz
