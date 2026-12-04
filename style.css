@@ -435,7 +435,7 @@ ul { list-style: none; }
   border-bottom: 1px solid rgba(255, 255, 255, 0.07);
   text-align: center;
   vertical-align: middle;
-  color: #c5d0e2;
+  color: #8fa4c0;
 }
 
 .pricing-compare__table thead th {
@@ -993,7 +993,7 @@ ul { list-style: none; }
   list-style: none;
   display: grid;
   gap: 0.55rem;
-  color: #c5d0e2;
+  color: #8fa4c0;
   font-size: 0.88rem;
   line-height: 1.45;
 }
@@ -1533,6 +1533,56 @@ body.nav-open .nav-mobile  { display: flex; justify-content: flex-end; }
   max-width: 38rem;
   margin-inline: auto;
   margin-bottom: 0.85rem;
+}
+
+/* Trust-Leiste als SaaS-Badge-Karten (Glas-Panel wie ROI-/Kontrast-Karten) */
+.sds-hero__trust-logos-wrap .sds-hero__trust--above-logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  max-width: 56rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+@media (min-width: 768px) {
+  .sds-hero__trust-logos-wrap .sds-hero__trust--above-logos {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+.sds-hero__trust-logos-wrap .sds-hero__trust--above-logos > li {
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 1.1rem 0.9rem;
+  border: 1px solid rgba(45, 212, 191, 0.22);
+  border-radius: 1rem;
+  background: linear-gradient(180deg, rgba(22, 35, 64, 0.85) 0%, rgba(22, 35, 64, 0.55) 100%);
+  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  color: #e6edf7;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.sds-hero__trust-logos-wrap .sds-hero__trust--above-logos > li:hover {
+  border-color: rgba(45, 212, 191, 0.5);
+  transform: translateY(-2px);
+}
+
+.sds-hero__trust-logos-wrap .sds-hero__trust--above-logos > li > svg {
+  box-sizing: content-box;
+  padding: 0.55rem;
+  border-radius: 9999px;
+  background: rgba(45, 212, 191, 0.12);
+  box-shadow: 0 0 0 1px rgba(45, 212, 191, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sds-hero__trust-logos-wrap .sds-hero__trust--above-logos > li { transition: none; }
+  .sds-hero__trust-logos-wrap .sds-hero__trust--above-logos > li:hover { transform: none; }
 }
 
 .sds-hero__inner .roi-card.sds-hero__roi {
@@ -3159,7 +3209,7 @@ button.sds-entry-card__summary:focus-visible {
   flex-direction: column;
   gap: 0.75rem;
   font-size: clamp(0.875rem, 1.5vw, 1rem);
-  color: #c5d0e2;
+  color: #8fa4c0;
   list-style: none;
   padding: 0;
 }
@@ -3541,7 +3591,7 @@ button.sds-entry-card__summary:focus-visible {
 }
 
 .site-footer__heading-link:hover {
-  color: #c5d0e2;
+  color: #8fa4c0;
 }
 
 .site-footer__link-list {
@@ -5500,7 +5550,7 @@ a.roi-card__cta:focus-visible {
   font-weight: 600;
   letter-spacing: 0.14em;
   line-height: 1.65;
-  color: #c5d0e2;
+  color: #8fa4c0;
   opacity: 0.72;
   text-transform: uppercase;
   -webkit-font-smoothing: antialiased;
@@ -5584,7 +5634,7 @@ body.trial-modal-open {
   border: none;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.08);
-  color: #c5d0e2;
+  color: #8fa4c0;
   font-size: 0.95rem;
   cursor: pointer;
   transition: background 0.15s ease, color 0.15s ease;
@@ -5613,7 +5663,7 @@ body.trial-modal-open {
 }
 
 .trial-modal__lead {
-  color: #c5d0e2;
+  color: #8fa4c0;
   font-size: 0.98rem;
   line-height: 1.55;
   margin: 0 0 0.85rem;
@@ -5704,7 +5754,7 @@ body.trial-modal-open {
   background: rgba(45, 212, 191, 0.1);
   border-radius: 14px;
   padding: 1.5rem;
-  color: #c5d0e2;
+  color: #8fa4c0;
   font-size: 0.95rem;
   line-height: 1.55;
 }
@@ -6351,22 +6401,21 @@ body.trial-modal-open {
 }
 
 .sds-hero__regelwerk-title {
-  margin: 0 0 clamp(1rem, 2.5vw, 1.35rem);
-  font-size: clamp(0.62rem, 1.35vw, 0.72rem);
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  line-height: 1.45;
-  text-transform: uppercase;
+  margin: 0 auto clamp(1.5rem, 3.5vw, 2.25rem);
+  max-width: 40rem;
+  font-size: clamp(1.15rem, 2.6vw, 1.6rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
   text-wrap: balance;
-  color: #8fa4c0;
+  color: #fff;
 }
 
 .sds-hero__regelwerk-badges {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  justify-items: center;
-  gap: clamp(0.85rem, 2.5vw, 1.35rem) clamp(0.75rem, 2vw, 1.25rem);
+  align-items: stretch;
+  gap: clamp(0.75rem, 2vw, 1.15rem);
   width: 100%;
   max-width: var(--max-width);
   margin-inline: auto;
@@ -6376,52 +6425,92 @@ body.trial-modal-open {
 }
 
 .sds-hero__regelwerk-badge {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
-  gap: 0.25rem;
+  justify-content: center;
+  gap: 0.45rem;
   width: 100%;
-  max-width: 14rem;
-  padding: 0;
-  border: none;
-  border-radius: 0;
-  background: transparent;
+  min-height: 7rem;
+  padding: clamp(1.1rem, 2.5vw, 1.5rem) clamp(0.75rem, 1.8vw, 1.1rem);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
+  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.6);
   text-align: center;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sds-hero__regelwerk-badge::before {
+  content: '';
+  position: absolute;
+  inset: 0 22% auto;
+  height: 2px;
+  border-radius: 0 0 2px 2px;
+  background: linear-gradient(90deg, transparent, rgba(45, 212, 191, 0.85), transparent);
+}
+
+.sds-hero__regelwerk-badge:hover {
+  transform: translateY(-2px);
+  border-color: rgba(45, 212, 191, 0.35);
+  box-shadow: 0 16px 36px -18px rgba(45, 212, 191, 0.35);
+}
+
+.sds-hero__regelwerk-badge:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
 }
 
 @media (min-width: 640px) {
   .sds-hero__regelwerk-badges {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .sds-hero__regelwerk-badge {
+    grid-column: span 2;
+  }
+
+  .sds-hero__regelwerk-badge:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+
+  .sds-hero__regelwerk-badge:last-child:nth-child(odd) {
+    grid-column: span 2;
   }
 }
 
 @media (min-width: 1024px) {
   .sds-hero__regelwerk-badges {
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: clamp(0.65rem, 1.5vw, 1rem);
   }
 
-  .sds-hero__regelwerk-badge {
-    max-width: none;
+  .sds-hero__regelwerk-badge,
+  .sds-hero__regelwerk-badge:nth-child(4),
+  .sds-hero__regelwerk-badge:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .sds-hero__regelwerk-badge { transition: none; }
+  .sds-hero__regelwerk-badge:hover { transform: none; }
+}
+
 .sds-hero__regelwerk-code {
-  font-size: clamp(0.72rem, 1.5vw, 0.82rem);
+  font-size: clamp(1rem, 2vw, 1.2rem);
   font-weight: 800;
-  letter-spacing: 0.03em;
-  line-height: 1.25;
-  color: #c5d0e2;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  color: #5eead4;
   font-variant-numeric: lining-nums;
   -webkit-font-smoothing: antialiased;
 }
 
 .sds-hero__regelwerk-label {
-  font-size: clamp(0.64rem, 1.2vw, 0.72rem);
+  font-size: clamp(0.8rem, 1.4vw, 0.9rem);
   font-weight: 500;
-  letter-spacing: 0.05em;
-  line-height: 1.35;
+  line-height: 1.4;
   color: #8fa4c0;
 }
 
@@ -6434,7 +6523,7 @@ body.trial-modal-open {
   letter-spacing: 0.1em;
   line-height: 1.2;
   text-transform: uppercase;
-  color: #c5d0e2;
+  color: #8fa4c0;
 }
 
 .sds-hero__trust-logos-grid {
