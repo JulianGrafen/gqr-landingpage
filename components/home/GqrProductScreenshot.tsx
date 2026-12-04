@@ -9,7 +9,7 @@ export interface GqrProductScreenshotProps {
   caption: string;
 }
 
-/** Großformatiger Produkt-Screenshot (Excel-Vergleich, Kernfunktionen, …). */
+/** Großformatiger Produkt-Screenshot (z. B. Kernfunktionen). */
 export function GqrProductScreenshot({ src, src2x, alt, width, height, caption }: GqrProductScreenshotProps) {
   const imgSrc = src2x ?? src;
 

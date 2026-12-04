@@ -4097,7 +4097,7 @@ button.sds-entry-card__summary:focus-visible {
   outline-offset: -4px;
 }
 
-/* — Produkt-Screenshots (Excel-Vergleich, Kernfunktionen, …) — */
+/* — Produkt-Screenshots (Kernfunktionen, …) — */
 .gqr-product-screenshot {
   margin: 0 auto 2.5rem;
   max-width: 100%;
