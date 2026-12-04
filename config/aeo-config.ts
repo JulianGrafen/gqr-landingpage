@@ -21,8 +21,8 @@ export const SIFA_INVOICE_REQUEST_SUBJECT = 'Multi-Mandanten-Zugang auf Rechnung
 export const SIFA_INVOICE_REQUEST_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(SIFA_INVOICE_REQUEST_SUBJECT)}`;
 export const SIFA_INVOICE_REQUEST_CTA_LABEL = 'Angebot auf Rechnung anfordern';
 
-/** Betreff für Industrie-/Konzern-Tarif (Anker-Preisstufe, kein Self-Serve). */
-export const INDUSTRIE_INQUIRY_SUBJECT = 'Industrie-Tarif Anfrage';
+/** Betreff für den Tarif Multi-Standort & Industrie (Angebot, kein Self-Serve). */
+export const INDUSTRIE_INQUIRY_SUBJECT = 'Multi-Standort & Industrie Anfrage';
 export const INDUSTRIE_INQUIRY_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(INDUSTRIE_INQUIRY_SUBJECT)}`;
 
 export const SIFA_GROSS_INQUIRY_SUBJECT = 'Beratungshaus / Groß-SiFa Tarif Anfrage';

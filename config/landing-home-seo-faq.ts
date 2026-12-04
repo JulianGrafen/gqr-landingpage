@@ -1,6 +1,8 @@
 import type { SeoFaqItem } from '@/lib/seo/seo-faq-types';
 import { PRICING_TRIAL_VALUE_PROPOSITION } from '@/config/pricing-trial-copy';
 import { formatEuroAmount, SIFA_MANDANT_INCLUDED, SIFA_MANDANT_EXTENSION_LABEL } from '@/config/sifa-mandant-pricing';
+import { PRICING_SECTION_LEGAL_LINE } from '@/config/pricing-vat';
+import { describePlanPricesForText } from '@/lib/pricing-config';
 
 /**
  * Homepage FAQPage (AEO): jede Antwort beginnt mit einer direkten, zitierfähigen Kernaussage.
@@ -38,8 +40,8 @@ export const LANDING_HOME_PURCHASE_FAQ: readonly SeoFaqItem[] = [
       'Die Daten werden in Deutschland (Frankfurt am Main) gehostet, ein Auftragsverarbeitungsvertrag (AVV) nach Art. 28 DSGVO ist inklusive. Die Verbindung ist verschlüsselt, Konten lassen sich mit Zwei-Faktor-Authentifizierung schützen. Details zu Zweckbindung und Löschfristen stehen in der Datenschutzerklärung.',
   },
   {
-    question: 'Kann ich Gefahrstoff-QR kostenlos testen und meine Daten exportieren?',
-    answer: `Ja, die Gefahrstoffkataster Software lässt sich kostenlos und ohne Kreditkarte testen: ${PRICING_TRIAL_VALUE_PROPOSITION}. Für Exporte ohne Testkennzeichnung, Excel und dauerhafte QR-Links wählen Sie anschließend einen KMU- oder SiFa-Tarif. In den bezahlten Tarifen exportieren Sie Ihre Katasterdaten jederzeit vollständig als Excel und PDF, ohne Vendor-Lock-in.`,
+    question: 'Kann ich Gefahrstoff-QR vor dem Kauf testen und meine Daten exportieren?',
+    answer: `Ja, die Gefahrstoffkataster Software lässt sich im Testzugang ohne Kreditkarte ausprobieren: ${PRICING_TRIAL_VALUE_PROPOSITION}. Für Exporte ohne Testkennzeichnung, Excel und dauerhafte QR-Links wählen Sie anschließend einen KMU- oder SiFa-Tarif. In den bezahlten Tarifen exportieren Sie Ihre Katasterdaten jederzeit vollständig als Excel und PDF, ohne Vendor-Lock-in.`,
   },
 ];
 
@@ -84,7 +86,7 @@ export const LANDING_HOME_EXPERT_FAQ: readonly SeoFaqItem[] = [
   {
     question: 'Was kostet Gefahrstoff-QR?',
     answer:
-      `Kostenloser Einstieg: ${PRICING_TRIAL_VALUE_PROPOSITION}. KMU Basis: 59 € pro Monat (49 €/Monat bei Jahreszahlung, bis 30 Gefahrstoffe). KMU Pro: 119 € pro Monat (99 €/Monat bei Jahreszahlung, bis 250 Gefahrstoffe, Batch-Upload, mehrere Nutzer). SiFa Multi-Mandant: 189 € pro Monat (159 €/Monat bei Jahreszahlung, bis ${SIFA_MANDANT_INCLUDED} Mandantenbetriebe inklusive, ${SIFA_MANDANT_EXTENSION_LABEL}, PDF-Rechnung möglich). Industrie: ab 399 € pro Monat (339 €/Monat bei Jahreszahlung, ab 250 Gefahrstoffen, ab 4 Werken, SSO, dedizierter AVV-Support, Anfrage). Alle Preise zzgl. MwSt., monatlich kündbar.`,
+      `Einstieg über den Testzugang: ${PRICING_TRIAL_VALUE_PROPOSITION}. ${describePlanPricesForText()} ${PRICING_SECTION_LEGAL_LINE}`,
   },
   {
     question: 'Unterstützt Gefahrstoff-QR auch TRGS 555, TRGS 600 und REACH?',

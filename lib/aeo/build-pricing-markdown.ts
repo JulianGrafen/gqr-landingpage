@@ -1,22 +1,22 @@
 import { APP_REGISTER_URL, HUMAN_IN_THE_LOOP_NOTICE, PRODUCT_ENTITY } from '@/config/aeo-config';
+import { PRICING_SECTION_LEGAL_LINE } from '@/config/pricing-vat';
 import {
   formatEuro,
   formatPlanPrice,
   PRICING_PLANS,
   PRICING_UPDATED_LABEL,
-  yearlyMonthlyPrice,
-  yearlyTotalPrice,
-  type PricingPlan,
+  type PricingOfferSummary,
 } from '@/config/pricing-plans';
 
-function describePrice(plan: PricingPlan): string {
+function describePrice(plan: PricingOfferSummary): string {
   if (plan.monthlyPriceEur === 0) return formatEuro(0);
-  const monthlyWhenYearly = yearlyMonthlyPrice(plan);
-  const yearlyTotal = yearlyTotalPrice(plan);
-  return `${formatPlanPrice(plan, 'monthly')} (bei Jahreszahlung ${formatEuro(monthlyWhenYearly)}/Monat, ${formatEuro(yearlyTotal)}/Jahr)`;
+  if (plan.isFromPrice) {
+    return `${formatPlanPrice(plan, 'monthly')} (${formatEuro(plan.yearlyTotalPriceEur)} jährlich abgerechnet, individuelles Angebot)`;
+  }
+  return `${formatPlanPrice(plan, 'monthly')} (bei Jahreszahlung ${formatEuro(plan.yearlyMonthlyPriceEur)}/Monat, ${formatEuro(plan.yearlyTotalPriceEur)}/Jahr)`;
 }
 
-function renderPlan(plan: PricingPlan): string {
+function renderPlan(plan: PricingOfferSummary): string {
   const heading = plan.isRecommended ? `## ${plan.name} (empfohlen)` : `## ${plan.name}`;
   const lines = [
     heading,
@@ -32,7 +32,7 @@ export function buildPricingMarkdown(): string {
   return [
     `# Preise: ${PRODUCT_ENTITY.name}`,
     '',
-    `Stand: ${PRICING_UPDATED_LABEL}. Alle Preise zzgl. MwSt. Monatliche Abrechnung, monatlich kündbar. Standard-Ansicht: jährliche Vorauszahlung zum reduzierten Monatspreis (49 / 99 / 159 / 339 €). Angebot ausschließlich für Unternehmen, Gewerbetreibende und freiberufliche Sicherheitsfachkräfte (§ 14 BGB).`,
+    `Stand: ${PRICING_UPDATED_LABEL}. ${PRICING_SECTION_LEGAL_LINE} Monatliche Abrechnung ist monatlich kündbar, die Standard-Ansicht zeigt die jährliche Vorauszahlung zum reduzierten Monatspreis.`,
     `Registrierung ohne Kreditkarte: ${APP_REGISTER_URL}`,
     '',
     `Hinweis: KI-Funktionen liefern Entwürfe. ${HUMAN_IN_THE_LOOP_NOTICE}`,

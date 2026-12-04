@@ -1,6 +1,6 @@
-/** Positives Testversprechen (TarifVorschau / Registrierung) — ohne MUSTER-Negativframing. */
+/** Positives Testversprechen (Testzugang / Registrierung), ohne MUSTER-Negativframing. */
 export const PRICING_TRIAL_VALUE_PROPOSITION =
-  '3 eigene SDBs kostenlos auslesen und KI-gestützte BA-Entwürfe im Browser prüfen' as const;
+  '3 eigene SDBs im Testzugang auslesen und KI-gestützte BA-Entwürfe im Browser prüfen' as const;
 
 /** Lead-Magnet-Absatz auf der Startseite (#gratis-vorlage). */
 export const PRICING_TRIAL_LEAD_MAGNET_LINE =

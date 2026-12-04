@@ -2,14 +2,14 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import {
-  PRICING_DEFAULT_PERSONA,
+  PRICING_DEFAULT_AUDIENCE,
   type PricingBillingInterval,
-  type PricingPersonaId,
+  type PricingAudienceId,
   PRICING_DEFAULT_BILLING,
 } from '@/lib/pricing-config';
 import { readExplicitPersonaFromUrl } from '@/lib/pricing/read-explicit-persona-from-url';
 
-function readExplicitPersonaFromLocation(): PricingPersonaId | null {
+function readExplicitPersonaFromLocation(): PricingAudienceId | null {
   if (typeof window === 'undefined') return null;
   return readExplicitPersonaFromUrl(window.location.search, window.location.hash);
 }
@@ -26,7 +26,7 @@ function scrollToHashSectionWithQuery(): void {
   document.getElementById(hash.slice(1, queryInHash))?.scrollIntoView({ block: 'start' });
 }
 
-function writeTabToUrl(persona: PricingPersonaId): void {
+function writeTabToUrl(persona: PricingAudienceId): void {
   if (typeof window === 'undefined') return;
 
   const url = new URL(window.location.href);
@@ -49,15 +49,15 @@ function writeTabToUrl(persona: PricingPersonaId): void {
 }
 
 export interface PricingUrlState {
-  persona: PricingPersonaId;
+  persona: PricingAudienceId;
   billing: PricingBillingInterval;
-  setPersona: (persona: PricingPersonaId) => void;
+  setPersona: (persona: PricingAudienceId) => void;
   setBilling: (billing: PricingBillingInterval) => void;
 }
 
-export function usePricingUrlState(initialPersona?: PricingPersonaId): PricingUrlState {
-  const [persona, setPersonaState] = useState<PricingPersonaId>(
-    () => readExplicitPersonaFromLocation() ?? initialPersona ?? PRICING_DEFAULT_PERSONA,
+export function usePricingUrlState(initialPersona?: PricingAudienceId): PricingUrlState {
+  const [persona, setPersonaState] = useState<PricingAudienceId>(
+    () => readExplicitPersonaFromLocation() ?? initialPersona ?? PRICING_DEFAULT_AUDIENCE,
   );
   const [billing, setBillingState] = useState<PricingBillingInterval>(PRICING_DEFAULT_BILLING);
 
@@ -76,7 +76,7 @@ export function usePricingUrlState(initialPersona?: PricingPersonaId): PricingUr
     return () => window.removeEventListener('hashchange', syncPersonaFromHashLink);
   }, []);
 
-  const setPersona = useCallback((next: PricingPersonaId) => {
+  const setPersona = useCallback((next: PricingAudienceId) => {
     setPersonaState(next);
     writeTabToUrl(next);
   }, []);

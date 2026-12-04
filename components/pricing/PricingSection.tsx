@@ -4,10 +4,11 @@ import { useEffect, useRef } from 'react';
 import { HOME_SECTION_STYLES as styles } from '@/components/home/home-section-styles';
 import { PricingTierCard } from '@/components/pricing/PricingTierCard';
 import {
+  getPricingPlansForAudience,
+  PRICING_AUDIENCES,
   PRICING_GRID_LEGAL_LINE,
   PRICING_SECTION_MARKETING,
-  PRICING_TIERS_BY_PERSONA,
-  type PricingPersonaId,
+  type PricingAudienceId,
 } from '@/lib/pricing-config';
 import { usePricingUrlState } from '@/lib/pricing/use-pricing-url-state';
 import { CustomerReferencesSection } from '@/components/marketing/CustomerReferencesSection';
@@ -17,13 +18,13 @@ const PRICING_HEADLINE_ID = 'pricingHeadline';
 export interface PricingSectionProps {
   sectionId?: string;
   /** Nur für Next /pricing beim SSR (Export-Build sonst Default). */
-  initialPersona?: PricingPersonaId;
+  initialPersona?: PricingAudienceId;
   className?: string;
   /** Statisches Hydrate-Mount: kein zusätzliches äußeres section-Element. */
   embedded?: boolean;
 }
 
-function personaGridClass(persona: PricingPersonaId): string {
+function personaGridClass(persona: PricingAudienceId): string {
   if (persona === 'sifa') {
     return 'pricing-tier-grid pricing-tier-grid--kmu mx-auto max-w-3xl lg:max-w-4xl';
   }
@@ -38,7 +39,7 @@ export function PricingSection({
 }: PricingSectionProps) {
   const marketing = PRICING_SECTION_MARKETING;
   const { persona, billing, setPersona, setBilling } = usePricingUrlState(initialPersona);
-  const tiers = PRICING_TIERS_BY_PERSONA[persona];
+  const plans = getPricingPlansForAudience(persona);
   const billingSwitchRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -71,18 +72,18 @@ export function PricingSection({
 
         <div className="pricing-section-controls">
           <div className="pricing-persona-toggle" role="tablist" aria-label="Zielgruppe wählen">
-            {(Object.keys(marketing.personaLabels) as PricingPersonaId[]).map((key) => {
-              const active = persona === key;
+            {PRICING_AUDIENCES.map((audience) => {
+              const active = persona === audience.id;
               return (
                 <button
-                  key={key}
+                  key={audience.id}
                   type="button"
                   role="tab"
                   aria-selected={active}
                   className={['pricing-persona-toggle__btn', active ? 'is-active' : ''].join(' ').trim()}
-                  onClick={() => setPersona(key)}
+                  onClick={() => setPersona(audience.id)}
                 >
-                  {marketing.personaLabels[key]}
+                  {audience.label}
                 </button>
               );
             })}
@@ -116,8 +117,8 @@ export function PricingSection({
         </div>
 
         <div className={personaGridClass(persona)} role="tabpanel">
-          {tiers.map((tier) => (
-            <PricingTierCard key={tier.id} tier={tier} billing={billing} />
+          {plans.map((plan) => (
+            <PricingTierCard key={plan.id} plan={plan} billing={billing} />
           ))}
         </div>
 

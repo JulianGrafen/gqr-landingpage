@@ -1,4 +1,4 @@
-import type { PricingPlanId } from '@/config/pricing-plans';
+import type { PricingPlanId } from '@/lib/pricing-config';
 
 /** Stripe Payment Links (Checkout) — Nettopreise wie in config/pricing-plans.ts. */
 export type PricingBillingInterval = 'monthly' | 'yearly';
@@ -29,5 +29,3 @@ export const PRICING_STRIPE_CHECKOUT: Record<
     yearly: 'https://buy.stripe.com/dRm28q2PVacm8Q5dTadAk07',
   },
 };
-
-export { HOME_PRICING_SECTION_MARKETING as PRICING_SECTION_MARKETING } from '@/config/home-sections/pricing';

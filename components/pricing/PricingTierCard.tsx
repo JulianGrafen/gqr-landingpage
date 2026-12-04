@@ -1,10 +1,10 @@
 import {
   formatPricingAmountEur,
-  formatYearlyTotalNote,
   pricingPricePrefix,
   resolveDisplayedMonthlyEur,
+  resolvePriceNote,
   type PricingBillingInterval,
-  type PricingTierConfig,
+  type PricingPlan,
 } from '@/lib/pricing-config';
 
 const CARD_BASE =
@@ -14,61 +14,54 @@ const CARD_DEFAULT = `${CARD_BASE} border-white/[0.08]`;
 const CARD_HIGHLIGHTED = `${CARD_BASE} border-teal-400/35 ring-1 ring-teal-400/20`;
 
 interface PricingTierCardProps {
-  tier: PricingTierConfig;
+  plan: PricingPlan;
   billing: PricingBillingInterval;
 }
 
-export function PricingTierCard({ tier, billing }: PricingTierCardProps) {
-  const monthlyDisplay = resolveDisplayedMonthlyEur(tier.price, billing);
-  const fixedPrice = tier.price.kind === 'fixed' ? tier.price : null;
-  const showYearlyNote = fixedPrice !== null && billing === 'yearly';
+export function PricingTierCard({ plan, billing }: PricingTierCardProps) {
   const ctaClass =
-    tier.cta.variant === 'primary'
+    plan.cta.variant === 'primary'
       ? 'btn-cta-orange btn-cta-orange--block'
       : 'btn-glass-outline btn-glass-outline--block';
 
   return (
-    <article className={tier.highlighted ? CARD_HIGHLIGHTED : CARD_DEFAULT}>
-      {tier.badge ? (
-        <span className="pricing-badge-recommended" aria-label={tier.badge}>
-          {tier.badge}
+    <article className={plan.highlighted ? CARD_HIGHLIGHTED : CARD_DEFAULT}>
+      {plan.badge ? (
+        <span className="pricing-badge-recommended" aria-label={plan.badge}>
+          {plan.badge}
         </span>
       ) : null}
-      <h3 className="m-0 text-lg font-bold text-[#f0f6ff]">{tier.name}</h3>
+      <h3 className="m-0 text-lg font-bold text-[#f0f6ff]">{plan.name}</h3>
       <p className="pricing-tier-card__audience m-0 mt-1 text-sm leading-relaxed text-[#8fa4c0]">
-        {tier.description}
+        {plan.description}
       </p>
 
       <p className="pricing-tier__price m-0 mt-6 tabular-nums text-3xl font-black tracking-tight text-[#f0f6ff]">
         <span className="text-3xl font-black">
-          {pricingPricePrefix(tier.price)}
-          {monthlyDisplay !== null ? formatPricingAmountEur(monthlyDisplay) : null}
+          {pricingPricePrefix(plan.price)}
+          {formatPricingAmountEur(resolveDisplayedMonthlyEur(plan.price, billing))}
         </span>
         <span className="ml-1 text-lg font-bold text-[#8fa4c0]">/ Monat</span>
       </p>
 
-      {showYearlyNote && fixedPrice ? (
-        <p className="pricing-tier__price-note m-0 mt-2 min-h-5 text-sm tabular-nums text-[#8fa4c0]">
-          {formatYearlyTotalNote(fixedPrice.yearlyTotalEur)}
-        </p>
-      ) : (
-        <p className="pricing-tier__price-note pricing-tier__price-note--spacer m-0 mt-2 min-h-5" aria-hidden="true" />
-      )}
+      <p className="pricing-tier__price-note m-0 mt-2 min-h-5 text-sm tabular-nums text-[#8fa4c0]">
+        {resolvePriceNote(plan.price, billing)}
+      </p>
 
       <ul className="pricing-tier-card__features m-0 mt-6 flex flex-1 list-none flex-col p-0 gap-2.5 text-sm leading-relaxed text-[#c5d0e2]">
-        {tier.features.map((feature) => (
-          <li key={feature} className="flex gap-2">
+        {plan.features.map((feature) => (
+          <li key={feature.text} className="flex gap-2">
             <span className="shrink-0 text-teal-300" aria-hidden="true">
               ✓
             </span>
-            <span>{feature}</span>
+            <span>{feature.text}</span>
           </li>
         ))}
       </ul>
 
       <div className="pricing-tier-card__cta mt-auto pt-8">
-        <a className={ctaClass} href={tier.cta.href}>
-          {tier.cta.label}
+        <a className={ctaClass} href={plan.cta.href}>
+          {plan.cta.label}
         </a>
       </div>
     </article>

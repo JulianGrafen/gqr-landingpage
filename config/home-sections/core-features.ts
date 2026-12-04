@@ -4,7 +4,8 @@
  * Konsument: <CoreFeaturesSection> · Sync: npm run sync:home
  */
 
-import { GBU_MODULE_LABEL } from '@/config/pricing-plans';
+/** GBU-Modul (Gefährdungsbeurteilung nach § 6 GefStoffV), Beta. */
+const GBU_MODULE_LABEL = 'GBU-Modul (§ 6 GefStoffV)';
 
 export interface CoreFeatureCard {
   eyebrow: string;

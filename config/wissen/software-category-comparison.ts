@@ -6,27 +6,21 @@
  * config/home-sections/turnkey-audit.ts abgeleitet, damit Tabelle, FAQ und JSON-LD nie auseinanderlaufen.
  */
 import { TURNKEY_AUDIT, TURNKEY_AUDIT_SLUG } from '@/config/home-sections/turnkey-audit';
-import { formatEuro, PRICING_PLANS, type PricingPlan, type PricingPlanId } from '@/config/pricing-plans';
+import { formatEuro, getPricingOfferSummary, type PricingOfferSummary } from '@/config/pricing-plans';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
 import { SIFA_MANDANT_INCLUDED } from '@/config/sifa-mandant-pricing';
 
-function planById(id: PricingPlanId): PricingPlan {
-  const plan = PRICING_PLANS.find((candidate) => candidate.id === id);
-  if (!plan) throw new Error(`Preisplan ${id} fehlt in config/pricing-plans.ts`);
-  return plan;
-}
-
-const freePlan = planById('tarif-vorschau');
-const kmuEntryPlan = planById('kmu-basis');
-const sifaPlan = planById('sifa-multi-mandant');
+const freePlan = getPricingOfferSummary('tarif-vorschau');
+const kmuEntryPlan = getPricingOfferSummary('kmu-basis');
+const sifaPlan = getPricingOfferSummary('sifa-multi-mandant');
 
 /** Effektiver Monatspreis bei Jahreszahlung (Standardansicht der Preiskarten). */
-function entryMonthlyPrice(plan: PricingPlan): string {
-  return `${formatEuro(plan.yearlyMonthlyPriceEur ?? plan.monthlyPriceEur)}/Monat`;
+function entryMonthlyPrice(plan: PricingOfferSummary): string {
+  return `${formatEuro(plan.yearlyMonthlyPriceEur)}/Monat`;
 }
 
 export const PRICE_FACTS = {
-  freeTier: `${formatEuro(0)} TarifVorschau (${freePlan.limits})`,
+  freeTier: `${freePlan.name} (${freePlan.limits})`,
   kmuFrom: `ab ${entryMonthlyPrice(kmuEntryPlan)}`,
   sifa: `${entryMonthlyPrice(sifaPlan)} bei Jahreszahlung (${formatEuro(sifaPlan.monthlyPriceEur)} monatlich), ${SIFA_MANDANT_INCLUDED} Mandanten inklusive`,
   turnkey: `${formatEuro(TURNKEY_AUDIT.schema.priceEur)} Festpreis (netto)`,
@@ -128,9 +122,9 @@ export interface LongtailSection {
 export const SOFTWARE_LONGTAIL_SECTIONS: readonly LongtailSection[] = [
   {
     id: 'kostenlos-testen',
-    heading: `Gefahrstoffkataster Software kostenlos testen (${freePlan.limits})`,
-    body: 'Laden Sie bis zu 3 eigene Sicherheitsdatenblätter hoch: 3 eigene SDBs kostenlos auslesen und fertige BA sofort im Browser prüfen — ohne Kreditkarte. Exporte ohne Testkennzeichnung gibt es ab den KMU-Tarifen.',
-    link: { label: 'Kostenlos registrieren', href: APP_REGISTER_URL },
+    heading: `Gefahrstoffkataster Software testen (${freePlan.limits})`,
+    body: 'Laden Sie bis zu 3 eigene Sicherheitsdatenblätter im Testzugang hoch und prüfen Sie die Entwürfe der Betriebsanweisungen direkt im Browser, ohne Kreditkarte. Exporte ohne Testkennzeichnung gibt es ab den KMU-Tarifen.',
+    link: { label: 'Testzugang starten', href: APP_REGISTER_URL },
   },
   {
     id: 'chemikalienkataster',

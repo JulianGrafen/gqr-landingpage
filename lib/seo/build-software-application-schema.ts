@@ -6,7 +6,7 @@ import {
   SOFTWARE_APPLICATION_SCHEMA_ASSETS,
   toAbsoluteSiteUrl,
 } from '@/config/aeo-config';
-import { PRICING_CURRENCY, PRICING_PLANS, type PricingPlan } from '@/config/pricing-plans';
+import { PRICING_CURRENCY, PRICING_PLANS, type PricingOfferSummary } from '@/config/pricing-plans';
 import { SITE_URL } from '@/config/site-seo';
 
 export const SOFTWARE_APPLICATION_ID = `${SITE_URL}/#software`;
@@ -21,7 +21,7 @@ function formatSchemaPrice(amountEur: number): string {
   return Number.isInteger(amountEur) ? String(amountEur) : amountEur.toFixed(2);
 }
 
-function buildOffer(plan: PricingPlan) {
+function buildOffer(plan: PricingOfferSummary) {
   const price = formatSchemaPrice(plan.monthlyPriceEur);
   return {
     '@type': 'Offer',
