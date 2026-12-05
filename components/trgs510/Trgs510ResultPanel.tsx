@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { AlertTriangle, CheckCircle2, ShieldAlert, type LucideIcon } from 'lucide-react';
 import { buildTrgs510ResultCta } from '@/config/trgs510/conversion-copy';
 import type { Trgs510CheckResult, Trgs510Severity } from '@/lib/trgs510/types';
+import { Trgs510UpgradeHint } from './Trgs510UpgradeHint';
 
 type Trgs510ResultPanelProps = {
   result: Trgs510CheckResult;
@@ -85,6 +86,8 @@ export function Trgs510ResultPanel({ result }: Trgs510ResultPanelProps) {
           </div>
         </div>
       </div>
+
+      <Trgs510UpgradeHint checkStatus={result.status} />
 
       <aside className="mt-6 rounded-2xl border border-[#2dd4bf]/25 bg-gradient-to-br from-[#2dd4bf]/12 to-white/[0.03] p-5">
         <p className="text-xs font-bold uppercase tracking-wider text-[#2dd4bf]">

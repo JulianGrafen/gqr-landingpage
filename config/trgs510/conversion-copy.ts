@@ -1,10 +1,11 @@
+import { APP_REGISTER_URL } from '@/config/aeo-config';
 import { LIVE_DEMO_ANCHOR_ID } from '@/config/home-sections/hero';
 import { PRICING_PAGE_SIFA_TAB_HREF } from '@/config/home-sections/pricing-audience';
 import type { StorageClass, Trgs510Status } from '@/lib/trgs510/types';
 
 /**
  * Conversion-Copy des TRGS-510-Zusammenlagerungs-Checks.
- * Konsumenten: Trgs510CheckTool, Trgs510ResultPanel, Trgs510AudienceCards.
+ * Konsumenten: Trgs510CheckTool, Trgs510ResultPanel, Trgs510UpgradeHint, Trgs510AudienceCards.
  * Copy-Regeln: keine Gedankenstriche in Fließtext/CTAs, Marke immer „Gefahrstoff-QR“,
  * BA-Ergebnisse sind KI-gestützte Entwürfe (gemäß TRGS 555).
  */
@@ -23,6 +24,48 @@ export function countPairwiseCombinations(substanceCount: number): number {
 }
 
 const LIVE_DEMO_HREF = `/#${LIVE_DEMO_ANCHOR_ID}`;
+
+/** `ref` für Registrierungs-CTA unter dem TRGS-510-Ergebnis (`APP_REGISTER_URL`). */
+export const TRGS510_UPGRADE_HINT_REGISTER_REF = 'trgs510_check' as const;
+
+/** Einzeln entfernbare Nutzen-Bausteine im Upgrade-Hinweis (Reihenfolge im Fließtext). */
+export const TRGS510_UPGRADE_HINT_FEATURES = {
+  kataster: 'Gefahrstoffkataster',
+  lagerpruefung: 'Lagerprüfung pro Standort',
+  betriebsanweisungen: 'Entwürfe der Betriebsanweisungen',
+} as const;
+
+function joinGermanFeatureList(features: readonly string[]): string {
+  if (features.length === 0) return '';
+  if (features.length === 1) return features[0];
+  if (features.length === 2) return `${features[0]} sowie ${features[1]}`;
+  return `${features.slice(0, -1).join(', ')} sowie ${features[features.length - 1]}`;
+}
+
+/** Fließtext des Upgrade-Hinweises; Features als Liste übergeben oder weglassen für Default. */
+export function buildTrgs510UpgradeHintBody(
+  featureList: readonly string[] = Object.values(TRGS510_UPGRADE_HINT_FEATURES),
+): string {
+  const benefits = joinGermanFeatureList(featureList);
+  if (!benefits) {
+    return 'Laden Sie Ihre Sicherheitsdatenblätter als PDF in Gefahrstoff-QR hoch.';
+  }
+  return (
+    'Laden Sie Ihre Sicherheitsdatenblätter als PDF in Gefahrstoff-QR hoch und erhalten Sie ' +
+    `${benefits}.`
+  );
+}
+
+const TRGS510_UPGRADE_HINT_REGISTER_HREF = `${APP_REGISTER_URL}?ref=${TRGS510_UPGRADE_HINT_REGISTER_REF}`;
+
+/** Schlanker Hinweis unter dem öffentlichen Check-Ergebnis (Registrierung, LGK aus SDB-PDF). */
+export const TRGS510_UPGRADE_HINT = {
+  headline: 'Lagerklassen direkt aus dem SDB auslesen',
+  cta: {
+    label: 'Eigene SDBs im Account prüfen',
+    href: TRGS510_UPGRADE_HINT_REGISTER_HREF,
+  },
+} as const;
 
 /** Hilfszeile unter den LGK-Dropdowns (Brücke zum SDB-Live-Test). */
 export const TRGS510_UNKNOWN_CLASS_HINT = {
