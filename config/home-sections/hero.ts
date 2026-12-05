@@ -1,7 +1,6 @@
 import { APP_LOGIN_URL, APP_REGISTER_URL } from '@/config/aeo-config';
 import { CEO_GEMINI_HOME_HERO_CTA_ROW } from '@/config/seo/ceo-gemini-cta-2026-11-27';
 import { SITE_NAV_PRICING_LINK } from '@/config/site-nav';
-import { formatPricingAmountEur, SIFA_MULTI_MANDANT_PRICE } from '@/lib/pricing-config';
 
 /**
  * Hero und Kopfnavigation der Startseite (5-Sekunden-Test: Was, für wen, welcher Nutzen).
@@ -43,6 +42,8 @@ export interface HeroCopy {
   outcomeBullets?: readonly string[];
   /** Kaufweg neben der Dropzone: Registrierung plus Text-Link für externe SiFas. */
   ctaRow?: HeroCtaRow;
+  /** Kurze Vertrauenszeile direkt unter der Kaufzeile (Hosting, AVV, Zahlungsweg). */
+  trustLine?: string;
 }
 
 export interface HeroCtaRow {
@@ -53,22 +54,20 @@ export interface HeroCtaRow {
 /** Kompositum in der Hero-H1: darf nicht mit Bindestrich mitten im Wort umbrechen. */
 export const HOME_HERO_H1_UNBROKEN_COMPOUND = 'Gefahrstoffmanagement';
 
-const SIFA_PRICE_FROM_LABEL = `ab ${formatPricingAmountEur(SIFA_MULTI_MANDANT_PRICE.yearlyMonthlyEur)}/Monat`;
-
 export const HOME_HERO = {
-  eyebrow: 'Die Excel-Alternative für SiFas & KMU',
-  headline: `${HOME_HERO_H1_UNBROKEN_COMPOUND} Software`,
-  headlineAccent: 'für KMU & SiFas',
+  eyebrow: 'Gefahrstoffmanagement-Software für KMU, Träger & SiFas',
+  headline: `${HOME_HERO_H1_UNBROKEN_COMPOUND} ohne Excel-Pflege`,
+  headlineAccent: 'und Audit-Hektik.',
   subheadlineParagraphs: [
-    'SDB-PDF reinziehen: Gefahrstoffverzeichnis und TRGS-555-Betriebsanweisung entstehen als KI-gestützter Entwurf direkt im Browser.',
-    'Sie prüfen und geben frei: im eigenen Betrieb oder für Ihre Mandanten.',
+    'SDB-PDF hochladen: Gefahrstoffverzeichnis nach § 6 GefStoffV, TRGS-510-Lagerprüfung und BA-Entwurf nach TRGS 555 entstehen strukturiert im Browser. Sie prüfen, geben frei und kleben den QR-Code an den Schrank.',
   ],
   outcomeBullets: [
-    'Kataster & TRGS-555-BA-Entwurf direkt aus dem SDB',
-    'Inkl. TRGS-510-Zusammenlagerung & QR-Code-Etiketten',
-    `Mandantenfähig für externe SiFas (${SIFA_PRICE_FROM_LABEL})`,
+    '§-6-Kataster & 1-Seiten-BA-Entwurf (TRGS 555) aus dem SDB',
+    'TRGS-510-Zusammenlagerung & QR-Etiketten ohne Login vor Ort',
+    'Für Einzelbetriebe, Mehrstandort-Träger & externe SiFas',
   ],
   ctaRow: CEO_GEMINI_HOME_HERO_CTA_ROW,
+  trustLine: 'Hosting Frankfurt (EU) · AVV Art. 28 DSGVO · Kauf auf Rechnung',
   microcopy: 'Kein Verkaufsgespräch, testen Sie die Software in Ruhe',
   /** Linksspalte unter der Live-Demo: Nutzen (neben ROI-Rechner). */
   benefitBullets: [

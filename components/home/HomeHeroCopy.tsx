@@ -65,6 +65,7 @@ export function HomeHeroCopy({ copy = HOME_HERO }: HomeHeroCopyProps) {
           </>
         ) : null}
       </div>
+      {copy.trustLine ? <p className="sds-hero__microcopy">{copy.trustLine}</p> : null}
       {copy.secondaryLinks?.length ? (
         <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
           {copy.secondaryLinks.map((link) => (

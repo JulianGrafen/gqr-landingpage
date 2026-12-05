@@ -1,4 +1,5 @@
 import type { StrikingDistanceMidPageCtaCopy } from '@/components/marketing/StrikingDistanceMidPageCta';
+import { APP_REGISTER_URL } from '@/config/aeo-config';
 import type { HeroCtaRow } from '@/config/home-sections/hero';
 import { PRICING_PAGE_SIFA_TAB_HREF } from '@/config/home-sections/pricing-audience';
 
@@ -9,30 +10,22 @@ export const CEO_GEMINI_CTA_SOURCE = 'ceo-gemini-cta' as const;
 export const CEO_GEMINI_CTA_CAMPAIGN_DATE = '2026-11-27' as const;
 export const CEO_GEMINI_CTA_GSC_PERIOD = '2026-10-28 bis 2026-11-24' as const;
 
+/** Preis-Sektion der Startseite (beide Zielgruppen-Tabs). */
+const HOME_PRICING_ANCHOR_HREF = '#preise' as const;
+
 const LIVE_DEMO_HASH = `#${LIVE_DEMO_ANCHOR_ID}` as const;
 const HOME_LIVE_DEMO_PATH = '/#live-demo' as const;
 
 /** Startseite: Kaufzeile im Hero neben der Dropzone. */
 export const CEO_GEMINI_HOME_HERO_CTA_ROW: HeroCtaRow = {
   primary: {
-    label: 'Eigenes SDB-PDF in der Dropzone testen',
-    href: LIVE_DEMO_HASH,
+    label: 'Testzugang starten',
+    href: APP_REGISTER_URL,
   },
   secondary: {
-    label: 'Externe SiFa? Mandanten-Tarif ansehen',
-    href: PRICING_PAGE_SIFA_TAB_HREF,
+    label: 'Tarife & Mehrstandort ansehen',
+    href: HOME_PRICING_ANCHOR_HREF,
   },
-};
-
-/** Startseite: Band direkt nach dem Hero (organischer Einstieg). */
-export const CEO_GEMINI_HOME_POST_HERO_CTA: StrikingDistanceMidPageCtaCopy = {
-  headline: 'Zuerst SDB-Entwurf prüfen, dann Tarif wählen',
-  body:
-    'Laden Sie ein Lieferanten-PDF in die Dropzone. Sie sehen einen KI-gestützten Entwurf für Kataster und Betriebsanweisung zur fachlichen Freigabe durch SiFa oder Arbeitgeber.',
-  primaryLabel: 'Zur SDB-Dropzone scrollen',
-  primaryHref: LIVE_DEMO_HASH,
-  secondaryLabel: 'SiFa-Preise ansehen',
-  secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,
 };
 
 /** Kfz-Werkstatt: Hero-Kaufzeile (statische LP). */
