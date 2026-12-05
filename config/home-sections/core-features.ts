@@ -40,11 +40,11 @@ export const CORE_FEATURES = {
   appShowcase: {
     src: '/images/app-screenshot-dashboard.png',
     src2x: '/images/app-screenshot-dashboard@2x.png',
-    alt: 'Gefahrstoffverzeichnis im Browser mit Statusübersicht, Stoffliste und Lagerorten in Gefahrstoff-QR',
+    alt: 'Gefahrstoffverzeichnis mit Statusübersicht, Stoffliste und Lagerorten in Gefahrstoff-QR',
     width: 1024,
-    height: 665,
+    height: 581,
     caption:
-      'So sieht das Kataster im Browser aus: Verifizierung, TRGS-510-Hinweise und alle Stoffe mit Lagerort auf einen Blick.',
+      'So sieht das Kataster in der Anwendung aus: Verifizierung, TRGS-510-Hinweise und alle Stoffe mit Lagerort auf einen Blick.',
   } satisfies CoreFeaturesAppShowcase,
   cards: [
     {
