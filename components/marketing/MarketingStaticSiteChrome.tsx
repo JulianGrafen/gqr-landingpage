@@ -1,6 +1,6 @@
+import { HeaderStickyCtaBar } from '@/components/home/HomeStickyCtaBars';
 import { HomeNavigation } from '@/components/home/HomeNavigation';
 import { GQR_BRAND_LOGO_SRC } from '@/components/GqrBrandLogo';
-import { HOME_HERO } from '@/config/home-sections/hero';
 
 /** Header + Mobilmenü der statischen Marketing-LP (identisch zu index.html, Pfade ab Site-Root). */
 export function MarketingStaticSiteChrome() {
@@ -36,12 +36,7 @@ export function MarketingStaticSiteChrome() {
         </button>
       </header>
 
-      <div className="header-sticky-cta-bar" data-header-sticky-cta hidden>
-        <a className="header-sticky-cta-bar__action" href="https://app.gefahrstoff-qr.de/register">
-          Kostenlos testen <span aria-hidden="true">→</span>
-        </a>
-        <p className="header-sticky-cta-bar__microcopy">{HOME_HERO.microcopy}</p>
-      </div>
+      <HeaderStickyCtaBar />
 
       <div
         className="nav-mobile"

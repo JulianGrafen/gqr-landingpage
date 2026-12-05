@@ -1,19 +1,14 @@
 /**
- * Kernfunktionen der Startseite (#funktionen): 4 kompakte Karten + Hinweis auf den Altdaten-Import.
- * Ersetzt Scroll-Story, Zigzag-Funktionen, Notfall-Scan und Onboarding-Sektion.
- * Konsument: <CoreFeaturesSection> · Sync: npm run sync:home
+ * Produkt-Showcase der Startseite (#funktionen): Dashboard-Screenshot, Video-Tabs, A4-BA-Vorschau
+ * und 3 Kernfunktionen-Karten (nur Funktionen, die live sind) + Hinweis auf den Altdaten-Import.
+ * Konsument: <ProductShowcaseSection> · Sync: npm run sync:home
  */
-
-/** GBU-Modul (Gefährdungsbeurteilung nach § 6 GefStoffV), Beta. */
-const GBU_MODULE_LABEL = 'GBU-Modul (§ 6 GefStoffV)';
 
 export interface CoreFeatureCard {
   eyebrow: string;
   title: string;
   description: string;
   points: readonly string[];
-  /** Kennzeichnung für Funktionen im Beta-Status. */
-  badge?: string;
 }
 
 export interface CoreFeaturesImportHint {
@@ -34,7 +29,7 @@ export interface CoreFeaturesAppShowcase {
 export const CORE_FEATURES = {
   sectionId: 'funktionen',
   headlineId: 'funktionenHeadline',
-  eyebrow: 'Kernfunktionen',
+  eyebrow: 'Produkt',
   headline: 'Vom Sicherheitsdatenblatt zum prüffähigen Gefahrstoffverzeichnis',
   lead: 'Alles, was Betriebe und SiFas für Verzeichnis, Lager und Notfall brauchen, in einer Datenbasis.',
   appShowcase: {
@@ -46,6 +41,7 @@ export const CORE_FEATURES = {
     caption:
       'So sieht das Kataster in der Anwendung aus: Verifizierung, TRGS-510-Hinweise und alle Stoffe mit Lagerort auf einen Blick.',
   } satisfies CoreFeaturesAppShowcase,
+  cardsHeadline: 'Kernfunktionen',
   cards: [
     {
       eyebrow: 'Nachvollziehbarkeit',
@@ -63,14 +59,7 @@ export const CORE_FEATURES = {
       eyebrow: 'Notfall-QR',
       title: 'Notfallinfos per QR-Code am Gebinde',
       description: 'Erste Hilfe und Schutzmaßnahmen per Smartphone, direkt am Lagerort.',
-      points: ['QR-Scan ohne App-Installation', 'GHS-Kennzeichnung und Erste Hilfe auf einem Screen', 'Einsatzbereit in Lager und Produktion'],
-    },
-    {
-      eyebrow: 'GBU-Assistent',
-      badge: 'Beta',
-      title: GBU_MODULE_LABEL,
-      description: 'Unterstützt die Gefährdungsbeurteilung mit den bereits erfassten Stoffdaten. Enthalten in KMU Pro und SiFa Multi-Mandant.',
-      points: ['Strukturierte Vorlage aus dem Verzeichnis', 'Bewertung und Freigabe durch SiFa / Arbeitgeber'],
+      points: ['Notfallansicht je Gefahrstoff', 'Erste Hilfe und Schutzmaßnahmen aus dem SDB', 'Einsatzbereit in Lager und Produktion'],
     },
   ] satisfies readonly CoreFeatureCard[],
   importHint: {

@@ -3,7 +3,7 @@
 import { useId } from 'react';
 import { FileText } from 'lucide-react';
 import { SDB_DROPZONE_COPY } from '@/config/sdb-preview/dropzone-copy';
-import { SDB_PREVIEW_EXAMPLES } from '@/config/sdb-preview-examples';
+import { SDB_PREVIEW_DEFAULT_EXAMPLE_IDS, SDB_PREVIEW_EXAMPLES } from '@/config/sdb-preview-examples';
 import type { SdbPreviewExampleId } from '@/lib/sdb-preview/api-contract';
 import type { SdbPreviewVariant } from '@/components/sdb-preview/sdb-preview-tokens';
 
@@ -43,9 +43,8 @@ const CLASS_NAMES_BY_VARIANT: Record<SdbPreviewVariant, ExampleChipClassNames> =
 };
 
 export function SdbExampleChips({ variant, disabled, onSelect, exampleIds }: Props) {
-  const examples = exampleIds?.length
-    ? SDB_PREVIEW_EXAMPLES.filter((ex) => exampleIds.includes(ex.id))
-    : SDB_PREVIEW_EXAMPLES;
+  const selectedIds = exampleIds?.length ? exampleIds : SDB_PREVIEW_DEFAULT_EXAMPLE_IDS;
+  const examples = SDB_PREVIEW_EXAMPLES.filter((ex) => selectedIds.includes(ex.id));
   const classNames = CLASS_NAMES_BY_VARIANT[variant];
   const labelId = useId();
 

@@ -1,9 +1,13 @@
 export const ROI_COPY = {
   title: 'ROI-Rechner',
   subtitle: 'Zeitaufwand für Ersterfassung & Pflege Ihrer SDBs',
-  kmuSubstanceLabel: 'Gefahrstoffe im Betrieb',
-  sifaSubstanceLabel: 'Ø Gefahrstoffe pro Mandant',
+  modeGroupLabel: 'Zielgruppe',
+  kmuModeLabel: 'Betrieb / KMU',
+  sifaModeLabel: 'Externe SiFa',
+  kmuSubstanceLabel: 'Anzahl SDBs im Betrieb',
+  sifaSubstanceLabel: 'Ø SDBs pro Mandant',
   clientLabel: 'Anzahl der Mandanten',
+  hourlyRateLabel: 'Stundensatz (€/h)',
   excelLabel: 'Mit Excel',
   digitalLabel: 'Mit Gefahrstoff-QR',
   savedTimeLabel: 'Gesparte Zeit',
@@ -11,7 +15,7 @@ export const ROI_COPY = {
   kmuCostLabel: 'Gesparte Personalkosten',
   ctaPrefix: 'Diese',
   ctaSuffix: 'Stunden zurückholen',
-  microcopy: 'Kostenlos mit eigenem SDB testen · Keine Kreditkarte · Kein Verkaufsgespräch',
+  microcopy: 'Im Testzugang mit eigenem SDB prüfen · Keine Kreditkarte · Kein Verkaufsgespräch',
   assumption: 'Annahme: rund 20 Minuten manuelles Abtippen pro Sicherheitsdatenblatt.',
 } as const;
 
@@ -25,4 +29,9 @@ export function totalSubstancesLabel(formattedCount: string): string {
 
 export function softwareRoiLine(yearlyPriceFormatted: string, factorFormatted: string): string {
   return `Software-Kosten: ${yearlyPriceFormatted} €/Jahr · ROI: ${factorFormatted}x`;
+}
+
+/** Stundenzahl im CTA-Button, mit geschützten Leerzeichen (Sync-Markup und Live-Update identisch). */
+export function formatCtaHours(savedHoursLabel: string): string {
+  return `\u00a0${savedHoursLabel}\u00a0`;
 }

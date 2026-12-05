@@ -32,7 +32,7 @@ export const REDACTED_VALUE_CLASS = 'select-none blur-[4px]';
 
 /** Neutraler Platzhaltertext (kein Stoffbezug); dient nur der realistischen Zeilenlänge unter dem Blur. */
 export const REDACTED_TEXT = {
-  short: 'Sofort reichlich mit Wasser spülen, Arzt hinzuziehen.',
+  short: 'Umgehend reichlich mit Wasser spülen, Arzt hinzuziehen.',
   long: 'Betroffenen Bereich räumen, Zündquellen fernhalten und für ausreichende Lüftung sorgen.',
 } as const;
 

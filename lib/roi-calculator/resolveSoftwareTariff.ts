@@ -29,7 +29,9 @@ function tariffFromPlan(id: PricingOfferId): SoftwareTariff {
  * Jahres-Abo zum wirksamen Einführungspreis (Jahreszahlung).
  * SiFa-Blöcke: Listenpreis 79 €/Monat, hier der Jahres-Äquivalenzpreis (gerundet 66 €/Monat).
  */
-export function resolveSoftwareTariff(input: RoiCalculatorInput): SoftwareTariff {
+export function resolveSoftwareTariff(
+  input: Pick<RoiCalculatorInput, 'mode' | 'substancesPerScope' | 'clientCount'>,
+): SoftwareTariff {
   if (input.mode === 'sifa') {
     const plan = getPricingOfferSummary('sifa-multi-mandant');
     const yearlyMonthly = plan.yearlyMonthlyPriceEur;

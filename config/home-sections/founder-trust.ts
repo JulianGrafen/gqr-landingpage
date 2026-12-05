@@ -3,8 +3,7 @@ import { COMPANY } from '@/config/company';
 /**
  * Trust- & Gründer-Block der Startseite (nach #preise), kombiniert mit „Datenhoheit & Datenschutz“.
  *
- * Testimonials/Logos: Nur echte, freigegebene Stimmen eintragen. Ist die Liste leer,
- * wird der Slot nicht gerendert (keine Platzhalter- oder Fake-Logos).
+ * Kundenstimmen liegen zentral in `config/home-sections/testimonials.ts` (Social Proof unter dem Hero).
  */
 
 export type TrustFact = {
@@ -19,15 +18,6 @@ export type TrustListing = {
   logoWidth: number;
   logoHeight: number;
   href: string;
-};
-
-export type SifaTestimonial = {
-  quote: string;
-  name: string;
-  /** z. B. „Fachkraft für Arbeitssicherheit, Köln“ */
-  role: string;
-  /** Optionales Logo (nur mit schriftlicher Freigabe des Kunden). */
-  logo?: { src: string; alt: string; width: number; height: number };
 };
 
 export const HOME_FOUNDER_TRUST = {
@@ -84,9 +74,4 @@ export const HOME_FOUNDER_TRUST = {
       href: 'https://www.expertenmarkt.de/experte/gefahrstoff-qr-kall',
     },
   ] satisfies readonly TrustListing[],
-  testimonialsHeadline: 'Stimmen aus der Praxis',
-  /** Leer lassen, bis echte SiFa-Stimmen mit Freigabe vorliegen (max. 3 werden angezeigt). */
-  testimonials: [] as readonly SifaTestimonial[],
 } as const;
-
-export const HOME_FOUNDER_TRUST_MAX_TESTIMONIALS = 3;

@@ -1,36 +1,11 @@
 import { HOME_SECTION_STYLES as styles } from '@/components/home/home-section-styles';
-import {
-  HOME_FOUNDER_TRUST,
-  HOME_FOUNDER_TRUST_MAX_TESTIMONIALS,
-  type SifaTestimonial,
-} from '@/config/home-sections/founder-trust';
+import { HOME_FOUNDER_TRUST } from '@/config/home-sections/founder-trust';
 
 const HEADLINE_ID = 'founderTrustHeadline';
 
-function TestimonialCard({ testimonial }: { testimonial: SifaTestimonial }) {
-  return (
-    <li className={`${styles.card} flex h-full flex-col`}>
-      {testimonial.logo ? (
-        <img
-          src={testimonial.logo.src}
-          alt={testimonial.logo.alt}
-          width={testimonial.logo.width}
-          height={testimonial.logo.height}
-          className="mb-4 h-8 w-auto self-start"
-          loading="lazy"
-        />
-      ) : null}
-      <blockquote className="m-0 flex-1 text-sm leading-relaxed text-[#c5d0e2]">„{testimonial.quote}“</blockquote>
-      <p className="mt-4 text-sm font-bold text-[#f0f6ff]">{testimonial.name}</p>
-      <p className="text-xs text-[#8fa4c0]">{testimonial.role}</p>
-    </li>
-  );
-}
-
-/** Gründer-Karte, Datenhoheit & Datenschutz, Verzeichnis-Listings und (optional) echte SiFa-Testimonials. */
+/** Gründer-Karte, Datenhoheit & Datenschutz und Verzeichnis-Listings. */
 export function HomeFounderTrustSection() {
-  const { founder, dataTrust, listings, testimonials } = HOME_FOUNDER_TRUST;
-  const visibleTestimonials = testimonials.slice(0, HOME_FOUNDER_TRUST_MAX_TESTIMONIALS);
+  const { founder, dataTrust, listings } = HOME_FOUNDER_TRUST;
 
   return (
     <section id={HOME_FOUNDER_TRUST.sectionId} className={styles.section} aria-labelledby={HEADLINE_ID}>
@@ -120,17 +95,6 @@ export function HomeFounderTrustSection() {
               </li>
             ))}
           </ul>
-        ) : null}
-
-        {visibleTestimonials.length > 0 ? (
-          <div className="mt-12">
-            <h3 className="mb-6 text-center text-lg font-bold text-[#f0f6ff]">{HOME_FOUNDER_TRUST.testimonialsHeadline}</h3>
-            <ul className="grid list-none gap-6 p-0 md:grid-cols-3">
-              {visibleTestimonials.map((testimonial) => (
-                <TestimonialCard key={testimonial.name} testimonial={testimonial} />
-              ))}
-            </ul>
-          </div>
         ) : null}
       </div>
     </section>

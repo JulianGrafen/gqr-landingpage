@@ -34,7 +34,7 @@ export const LIVE_PREVIEW_COPY = {
     uploadTitle: 'Vorschau erfolgreich aus Ihrem SDB erstellt',
     demoTitle: 'Vorschau aus dem Beispiel-SDB erstellt',
     text: 'Alle 6 Abschnitte nach TRGS 555 inkl. Erste Hilfe, Entsorgung & QR-Code liegen als KI-gestützter Entwurf zur Prüfung bereit.',
-    cta: 'Jetzt kostenlos freischalten & PDF herunterladen',
+    cta: 'Im Testzugang freischalten & PDF herunterladen',
   },
   checkCard: {
     kicker: 'Aus Ihrem SDB erkannt',
@@ -44,7 +44,7 @@ export const LIVE_PREVIEW_COPY = {
     statementCounts: 'Anzahl H-/P-Sätze',
     pictograms: 'GHS-Piktogramme',
     noPictograms: 'keine erkannt',
-    primaryCta: 'Betriebsanweisung kostenlos freischalten & als PDF laden',
+    primaryCta: 'Betriebsanweisung im Testzugang freischalten & als PDF laden',
     secondaryCta: 'Anderes SDB-PDF testen',
     reviewHint: 'Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
   },

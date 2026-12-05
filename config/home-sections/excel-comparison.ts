@@ -1,6 +1,6 @@
 /**
  * Vergleich Excel-Gefahrstoffliste vs. Gefahrstoff-QR.
- * Konsumenten: <ExcelComparisonSection> (Startseite, semantische <table>) und /llms.txt.
+ * Konsumenten: <ExcelComparisonSection> (Startseite, semantische <table>, 5 Kernzeilen) und /llms.txt.
  */
 
 export interface ExcelComparisonRow {
@@ -23,39 +23,29 @@ export const EXCEL_COMPARISON = {
   },
   rows: [
     {
-      criterion: 'Datenerfassung aus SDB',
+      criterion: 'SDB-Erfassung',
       manualWorkflow: 'Manuelles Suchen und Abtippen aus 16 SDB-Abschnitten',
       gefahrstoffQrWorkflow: 'KI-gestütztes Auslesen mit direkter SDB-Abschnittsreferenz (z. B. SDB 1.1, 2.2, 8.2)',
     },
     {
-      criterion: 'Fehlende SDBs / Mengenangaben bei Begehung',
-      manualWorkflow: 'Unübersichtliche Lücken in Tabellen',
+      criterion: 'Aktualität & fehlende SDBs',
+      manualWorkflow: 'Veraltete Versionen und unübersichtliche Lücken in Tabellen',
       gefahrstoffQrWorkflow: 'Vorab-Erfassung ohne SDB möglich; fehlende Angaben werden im PDF und Excel rot markiert',
     },
     {
-      criterion: 'Neues SDB per Knopfdruck beim Lieferanten anfordern',
-      manualWorkflow: 'Getrennte E-Mails, Anrufe und Nachverfolgung in Listen',
-      gefahrstoffQrWorkflow: 'Anforderung per Knopfdruck aus dem Stoffdatensatz mit hinterlegtem Lieferanten-Kontakt',
-    },
-    {
-      criterion: 'GHS-Piktogramme im Export',
-      manualWorkflow: 'Mühsames manuelles Einfügen von Bilddateien',
-      gefahrstoffQrWorkflow: 'Originalgetreue GHS-Piktogramme direkt im Gefahrstoffverzeichnis-PDF und Excel-Export',
-    },
-    {
-      criterion: 'Mehrere Kunden / Standorte (für SiFas)',
+      criterion: 'Mehrere Standorte & Mandanten',
       manualWorkflow: 'Dutzende getrennte Excel-Dateien und Ordner',
-      gefahrstoffQrWorkflow: 'Zentrale Multi-Mandanten-Verwaltung mit Unterteilung nach Mandant, Werk und Tätigkeit',
+      gefahrstoffQrWorkflow: 'Zentrale Verwaltung mit Unterteilung nach Mandant, Werk und Tätigkeit',
     },
     {
-      criterion: 'Zugriff am Arbeitsplatz (§ 14 GefStoffV)',
+      criterion: 'Zugriff vor Ort per QR-Code (§ 14 GefStoffV)',
       manualWorkflow: 'Statische Papierordner, oft veraltet',
       gefahrstoffQrWorkflow: 'Smartphone-Abruf von Erste-Hilfe- und Schutzmaßnahmen per QR-Code am Gebinde',
     },
     {
-      criterion: 'Fachliche Freigabe',
-      manualWorkflow: 'Keine strukturierte Status-Verfolgung',
-      gefahrstoffQrWorkflow: 'Klare Trennung zwischen Entwurf und fachlicher Freigabe durch SiFa / Arbeitgeber',
+      criterion: 'Audit-Historie & Freigabe',
+      manualWorkflow: 'Keine strukturierte Status-Verfolgung, Änderungen nicht nachvollziehbar',
+      gefahrstoffQrWorkflow: 'Revisionsverlauf je Änderung und klare Trennung zwischen Entwurf und fachlicher Freigabe durch SiFa / Arbeitgeber',
     },
   ] satisfies ExcelComparisonRow[],
 } as const;

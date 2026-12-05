@@ -1,7 +1,5 @@
 import { HOME_SECTION_STYLES as styles } from '@/components/home/home-section-styles';
-import { CUSTOMER_REFERENCES, type CustomerReference } from '@/config/references';
-
-export type CustomerReferencesLayout = 'standalone' | 'pricing-sifa';
+import { selectVerifiedReferences, type CustomerReference } from '@/config/references';
 
 const DEFAULT_PHOTO_SIZE = 56;
 
@@ -58,36 +56,40 @@ function ReferenceCard({ reference }: { reference: CustomerReference }) {
   return <li className={`${styles.card} flex h-full flex-col`}>{cardInner}</li>;
 }
 
-type Props = {
-  layout?: CustomerReferencesLayout;
+type CustomerReferencesGridProps = {
+  /** Höchstzahl angezeigter Stimmen (Startseite: 2). */
+  limit?: number;
+  className?: string;
 };
 
-/** Rendert nichts bei leerer Config (kein Wrapper, keine Überschrift). */
-export function CustomerReferencesSection({ layout = 'standalone' }: Props) {
-  if (CUSTOMER_REFERENCES.length === 0) {
+/**
+ * Raster freigegebener Kundenstimmen (`verified: true` in `config/references.ts`).
+ * Rendert nichts, solange keine Stimme freigegeben ist (keine Platzhalter).
+ */
+export function CustomerReferencesGrid({ limit, className = '' }: CustomerReferencesGridProps) {
+  const references = selectVerifiedReferences(limit);
+  if (references.length === 0) {
     return null;
   }
 
-  const grid = (
-    <ul
-      className={[
-        'grid list-none gap-6 p-0',
-        layout === 'pricing-sifa' ? 'md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3',
-      ].join(' ')}
-    >
-      {CUSTOMER_REFERENCES.map((reference) => (
-        <ReferenceCard key={`${reference.name}-${reference.buro}`} reference={reference} />
+  return (
+    <ul className={`grid list-none gap-6 p-0 md:grid-cols-2 ${className}`.trim()}>
+      {references.map((reference) => (
+        <ReferenceCard key={reference.id} reference={reference} />
       ))}
     </ul>
   );
+}
 
-  if (layout === 'pricing-sifa') {
-    return <div className="mt-10 border-t border-white/[0.07] pt-10">{grid}</div>;
+/** SiFa-Preis-Tab: Referenzen mit Trennlinie, ohne eigene Sektion. */
+export function CustomerReferencesSection() {
+  if (selectVerifiedReferences().length === 0) {
+    return null;
   }
 
   return (
-    <section className={styles.section} aria-label="Referenzen">
-      <div className={styles.container}>{grid}</div>
-    </section>
+    <div className="mt-10 border-t border-white/[0.07] pt-10">
+      <CustomerReferencesGrid />
+    </div>
   );
 }

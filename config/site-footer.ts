@@ -2,6 +2,7 @@
 import { getDecisionPagesForFooterColumn } from '@/config/trust/decision-pages';
 import { SITE_NAV_PRICING_LINK } from '@/config/site-nav';
 import type { DecisionPageLink } from '@/config/trust/types';
+import { HOME_PRIMARY_CTA } from '@/config/home-sections/cta';
 
 export interface FooterLink {
   label: string;
@@ -24,7 +25,7 @@ export const FOOTER_PRODUCT_LINKS: readonly FooterLink[] = [
   { label: 'Kataster erstellen lassen', href: '/wissen/gefahrstoffkataster-erstellen-lassen/' },
   { label: 'Für SiFas', href: '/#fuer-sifas' },
   ...toFooterLinks(getDecisionPagesForFooterColumn('product')),
-  { label: 'Kostenlos starten', href: 'https://app.gefahrstoff-qr.de/register' },
+  { label: HOME_PRIMARY_CTA.label, href: HOME_PRIMARY_CTA.href },
 ];
 
 export const FOOTER_RESOURCE_LINKS = [

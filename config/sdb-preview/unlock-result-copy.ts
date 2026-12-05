@@ -7,7 +7,7 @@ export const SDB_UNLOCK_RESULT_COPY = {
   successBadgeFrom: (sourceLabel: string) => `✓ Aus ${sourceLabel} ausgelesen`,
   headlineFallback: 'Ihr TRGS-555-Entwurf ist fertig',
   headlineForProduct: (productName: string) => `Ihre Betriebsanweisung für „${productName}“ ist fertig`,
-  cta: 'Vollständige BA & QR-Code kostenlos freischalten',
-  microTrust: 'Kostenloser Zugang in 30 Sek. · Keine Kreditkarte · Kein Verkaufsgespräch',
+  cta: 'Vollständige BA & QR-Code im Testzugang freischalten',
+  microTrust: 'Testzugang ohne Kreditkarte · Kein Verkaufsgespräch',
   legalLine: 'Fachliche Prüfung & Freigabe gemäß § 14 GefStoffV durch SiFa/Arbeitgeber',
 } as const;

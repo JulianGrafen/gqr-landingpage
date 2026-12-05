@@ -1,5 +1,4 @@
 import type { StrikingDistanceMidPageCtaCopy } from '@/components/marketing/StrikingDistanceMidPageCta';
-import { APP_REGISTER_URL } from '@/config/aeo-config';
 import type { HeroCtaRow } from '@/config/home-sections/hero';
 import { PRICING_PAGE_SIFA_TAB_HREF } from '@/config/home-sections/pricing-audience';
 
@@ -10,23 +9,8 @@ export const CEO_GEMINI_CTA_SOURCE = 'ceo-gemini-cta' as const;
 export const CEO_GEMINI_CTA_CAMPAIGN_DATE = '2026-11-27' as const;
 export const CEO_GEMINI_CTA_GSC_PERIOD = '2026-10-28 bis 2026-11-24' as const;
 
-/** Preis-Sektion der Startseite (beide Zielgruppen-Tabs). */
-const HOME_PRICING_ANCHOR_HREF = '#preise' as const;
-
 const LIVE_DEMO_HASH = `#${LIVE_DEMO_ANCHOR_ID}` as const;
 const HOME_LIVE_DEMO_PATH = '/#live-demo' as const;
-
-/** Startseite: Kaufzeile im Hero neben der Dropzone. */
-export const CEO_GEMINI_HOME_HERO_CTA_ROW: HeroCtaRow = {
-  primary: {
-    label: 'Testzugang starten',
-    href: APP_REGISTER_URL,
-  },
-  secondary: {
-    label: 'Tarife & Mehrstandort ansehen',
-    href: HOME_PRICING_ANCHOR_HREF,
-  },
-};
 
 /** Kfz-Werkstatt: Hero-Kaufzeile (statische LP). */
 export const CEO_GEMINI_KFZ_HERO_CTA_ROW: HeroCtaRow = {

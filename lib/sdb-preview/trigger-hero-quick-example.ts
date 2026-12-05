@@ -1,6 +1,6 @@
 import { LIVE_DEMO_ANCHOR_ID } from '@/config/home-sections/hero';
 
-/** Scroll zur Dropzone und 1-Klick-Beispiel-SDB (Mobile-Quick-Button oder erstes Beispiel-Chip). */
+/** Scroll zur Dropzone und Standard-Beispiel-SDB (Mobile-Quick-Button oder erstes Beispiel-Chip). */
 export function triggerHeroQuickExample(anchorId: string = LIVE_DEMO_ANCHOR_ID): void {
   const root = document.getElementById(anchorId);
   if (!root) return;

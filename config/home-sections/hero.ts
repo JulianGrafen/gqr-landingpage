@@ -1,5 +1,6 @@
-import { APP_LOGIN_URL, APP_REGISTER_URL } from '@/config/aeo-config';
-import { CEO_GEMINI_HOME_HERO_CTA_ROW } from '@/config/seo/ceo-gemini-cta-2026-11-27';
+import { APP_LOGIN_URL } from '@/config/aeo-config';
+import { AUDIENCE_SPLIT_ANCHOR_ID } from '@/config/home-sections/audience-split';
+import { HOME_PRICING_CTA, HOME_PRIMARY_CTA, type HomeCtaLink } from '@/config/home-sections/cta';
 import { SITE_NAV_PRICING_LINK } from '@/config/site-nav';
 
 /**
@@ -14,20 +15,17 @@ const LIVE_DEMO_HREF = `#${LIVE_DEMO_ANCHOR_ID}`;
 /** Absoluter Link zur Startseiten-Dropzone (pSEO / SiFa-LP). */
 export const HOME_LIVE_DEMO_HREF = `/#${LIVE_DEMO_ANCHOR_ID}` as const;
 
-export interface NavLink {
-  label: string;
-  href: string;
-}
+export type NavLink = HomeCtaLink;
 
-/** Leak Rule: nur Sprungmarken auf derselben Seite plus Login und Primär-CTA. */
+/** Leak Rule: nur Sprungmarken auf derselben Seite plus Preise, Login und Primär-CTA. */
 export const HOME_NAVIGATION = {
   anchorLinks: [
     { label: 'Live-Test', href: LIVE_DEMO_HREF },
-    { label: 'Für SiFas', href: '#fuer-sifas' },
+    { label: 'Für SiFas', href: `#${AUDIENCE_SPLIT_ANCHOR_ID}` },
     { label: SITE_NAV_PRICING_LINK.label, href: SITE_NAV_PRICING_LINK.href },
   ] satisfies NavLink[],
   login: { label: 'Login', href: APP_LOGIN_URL },
-  primaryCta: { label: 'Kostenlos testen', href: APP_REGISTER_URL },
+  primaryCta: HOME_PRIMARY_CTA,
 } as const;
 
 /** Textblock des Heros (Startseite und statische Branchen-Landingpages teilen dieselbe Struktur). */
@@ -66,20 +64,13 @@ export const HOME_HERO = {
     'TRGS-510-Zusammenlagerung & QR-Etiketten ohne Login vor Ort',
     'Für Einzelbetriebe, Mehrstandort-Träger & externe SiFas',
   ],
-  ctaRow: CEO_GEMINI_HOME_HERO_CTA_ROW,
+  ctaRow: { primary: HOME_PRIMARY_CTA, secondary: HOME_PRICING_CTA },
   trustLine: 'Hosting Frankfurt (EU) · AVV Art. 28 DSGVO · Kauf auf Rechnung',
-  microcopy: 'Kein Verkaufsgespräch, testen Sie die Software in Ruhe',
-  /** Linksspalte unter der Live-Demo: Nutzen (neben ROI-Rechner). */
+  /** Nutzen-Bullets für pSEO-Heros (`config/programmatic-seo/defaults.ts`, Betriebsanweisung). */
   benefitBullets: [
     'Gefahrstoffe aus dem Sicherheitsdatenblatt anlegen statt abtippen',
     'TRGS-510-Zusammenlagerungscheck pro Lagerort',
     'Sicherheitsdatenblatt & Notfallinfos per QR-Code am Gebinde',
     'KI-gestützter Entwurf für Betriebsanweisungen (gemäß TRGS 555)',
-  ],
-  trustBadges: [
-    { id: 'hosting', label: 'DSGVO & Hosting in Frankfurt' },
-    { id: 'avv', label: 'AVV inklusive' },
-    { id: 'regelwerk', label: 'TRGS 555, 510 & 400' },
-    { id: 'no-credit-card', label: 'Keine Kreditkarte nötig' },
   ],
 } as const;

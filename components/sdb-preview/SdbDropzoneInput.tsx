@@ -24,7 +24,7 @@ type Props = {
   /** Beschriftung der kompakten Zeile (nach erstem Upload). */
   compactLabel?: string;
   onFile: (file: File) => void;
-  /** Mobiler 1-Klick-Beispiel-Button über der Dropzone (nicht bei exampleSlot / kompakter Zeile). */
+  /** Mobiler Beispiel-Button über der Dropzone (nicht bei exampleSlot / kompakter Zeile). */
   onQuickExample?: () => void;
 };
 

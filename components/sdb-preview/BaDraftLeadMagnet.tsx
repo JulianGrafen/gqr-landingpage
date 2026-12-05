@@ -26,7 +26,7 @@ const REGISTER_FALLBACK_URL = `${APP_URL}/register`;
 
 /**
  * Lead-Magnet unter dem SDB-Live-Ergebnis: E-Mail → BA-Entwurf (PDF) wird im Browser erzeugt und heruntergeladen.
- * Der Gratis-Konto-CTA bleibt vor und nach dem Download sichtbar.
+ * Der Testzugang-CTA bleibt vor und nach dem Download sichtbar.
  */
 export function BaDraftLeadMagnet({ teaser, previewToken, draftToken, className = '' }: Props) {
   const fieldId = useId();

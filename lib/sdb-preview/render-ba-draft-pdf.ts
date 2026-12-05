@@ -15,7 +15,7 @@ import type { BaDraftDocument, BaDraftSection } from '@/lib/sdb-preview/build-ba
 
 export type BaDraftPdfInput = {
   document: BaDraftDocument;
-  /** Register-URL für Gratis-Konto-Verweise im PDF (klickbar). */
+  /** Register-URL für Testzugang-Verweise im PDF (klickbar). */
   accountUrl: string;
   /** PNG-Bytes je Symbol-`src`; fehlende Symbole werden nur als Text gezeigt. */
   symbolImages?: ReadonlyMap<string, Uint8Array>;

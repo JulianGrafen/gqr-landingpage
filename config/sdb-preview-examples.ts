@@ -7,11 +7,17 @@ export interface SdbPreviewExampleConfig {
   description: string;
 }
 
+/** Katalog aller Beispiel-SDBs (Branchenseiten wählen per `data-sdb-example-ids` aus). */
 export const SDB_PREVIEW_EXAMPLES: SdbPreviewExampleConfig[] = [
   {
     id: 'bremsenreiniger',
     label: 'Bremsenreiniger',
     description: 'Lösemittel · entzündlich · typisch in der Werkstatt',
+  },
+  {
+    id: 'flaechendesinfektion',
+    label: 'Flächendesinfektion',
+    description: 'Alkoholbasiert · entzündbar · Reinigung, Pflege & Praxis',
   },
   {
     id: 'kupferpaste',
@@ -30,7 +36,18 @@ export const SDB_PREVIEW_EXAMPLES: SdbPreviewExampleConfig[] = [
   },
 ];
 
-/** Demo payloads — field names mirror gqr-backend SdbPrefillData. */
+/**
+ * Standardauswahl ohne `exampleIds` (Startseite): branchenbreit für Werkstatt, Reinigung,
+ * Pflege und soziale Träger, Labor sowie Verarbeitung.
+ */
+export const SDB_PREVIEW_DEFAULT_EXAMPLE_IDS: readonly SdbPreviewExampleId[] = [
+  'bremsenreiniger',
+  'flaechendesinfektion',
+  'aceton',
+  'epoxidharz2k',
+];
+
+/** Demo-Payloads; Feldnamen entsprechen gqr-backend SdbPrefillData. */
 const MOCK_PREFILLS: Record<SdbPreviewExampleId, PrefillLike> = {
   bremsenreiniger: {
     previewToken: '',
@@ -49,6 +66,22 @@ const MOCK_PREFILLS: Record<SdbPreviewExampleId, PrefillLike> = {
     ba_entsorgung: 'Entsorgung gemäß lokalen Vorschriften. Nicht in die Kanalisation gelangen lassen.',
     psa_gloves: 'Butylkautschuk, min. 0,4 mm',
   },
+  flaechendesinfektion: {
+    previewToken: '',
+    name: 'Flächendesinfektion alkoholisch Rapid',
+    manufacturer: 'HygieneChem GmbH, 40210 Düsseldorf',
+    signal_word: 'Gefahr',
+    ghs_pictograms: ['GHS02', 'GHS07'],
+    h_statements: 'H225 Flüssigkeit und Dampf leicht entzündbar.\nH319 Verursacht schwere Augenreizung.',
+    p_statements:
+      'P210 Von Hitze, heißen Oberflächen, Funken, offenen Flammen sowie anderen Zündquellenarten fernhalten.\nP233 Behälter dicht verschlossen halten.',
+    ba_schutzmassnahmen:
+      'Nur in gut belüfteten Räumen anwenden. Nicht auf heiße Oberflächen sprühen. Schutzhandschuhe (Nitril) bei längerem Hautkontakt.',
+    ba_gefahrfall: 'Dämpfe können mit Luft ein explosionsfähiges Gemisch bilden. Zündquellen fernhalten.',
+    ba_erste_hilfe: 'Augen: Mehrere Minuten mit Wasser spülen. Einatmen: Frischluft, bei Beschwerden Arzt.',
+    ba_entsorgung: 'Reste nicht in die Kanalisation gelangen lassen. Entsorgung gemäß lokalen Vorschriften.',
+    psa_gloves: 'Nitril, EN 374',
+  },
   kupferpaste: {
     previewToken: '',
     name: 'Kupferpaste HT Montage',
@@ -61,7 +94,7 @@ const MOCK_PREFILLS: Record<SdbPreviewExampleId, PrefillLike> = {
       'P261 Einatmen von Staub/Rauch vermeiden.\nP280 Schutzhandschuhe/Schutzkleidung tragen.',
     ba_schutzmassnahmen:
       'Arbeiten nur mit Absaugung oder Atemschutz. Handschuhe (Nitril). Hautkontakt mit Paste vermeiden.',
-    ba_gefahrfall: 'Feine Metallpartikel können bei Reibung entstehen — Einatmen vermeiden.',
+    ba_gefahrfall: 'Feine Metallpartikel können bei Reibung entstehen. Einatmen vermeiden.',
     ba_erste_hilfe: 'Haut: Abwaschen. Einatmen: Frischluft, bei Beschwerden Arzt.',
     ba_entsorgung: 'Reste als metallhaltiger Sonderabfall gemäß Betriebsbeauftragtem.',
     psa_gloves: 'Nitril, EN 374',
@@ -76,9 +109,9 @@ const MOCK_PREFILLS: Record<SdbPreviewExampleId, PrefillLike> = {
     p_statements:
       'P210 Von Hitze fernhalten.\nP243 Maßnahmen gegen statische Entladungen treffen.',
     ba_schutzmassnahmen: 'Explosionssichere Ausrüstung. Geschlossene Systeme bevorzugen.',
-    ba_gefahrfall: 'Dämpfe schwerer als Luft — Bodenbelüftung beachten.',
-    ba_erste_hilfe: 'Augen sofort spülen. Kein Erbrechen bei Verschlucken.',
-    ba_entsorgung: 'Abfallnummer gemäß AVV — gesammelt entsorgen.',
+    ba_gefahrfall: 'Dämpfe sind schwerer als Luft. Bodenbelüftung beachten.',
+    ba_erste_hilfe: 'Augen umgehend gründlich spülen. Kein Erbrechen bei Verschlucken.',
+    ba_entsorgung: 'Abfallnummer gemäß AVV. Gesammelt entsorgen.',
     psa_gloves: 'Nitril, EN 374',
   },
   epoxidharz2k: {
@@ -92,9 +125,9 @@ const MOCK_PREFILLS: Record<SdbPreviewExampleId, PrefillLike> = {
     p_statements:
       'P261 Einatmen von Nebel/Dampf vermeiden.\nP273 Freisetzung in die Umwelt vermeiden.',
     ba_schutzmassnahmen: 'Vollschutzanzug bei Spritznebel. Handschuhe aus Viton/Butyl.',
-    ba_gefahrfall: 'Bei Hautkontakt sofort abwaschen. Keine Lösemittel auf Haut.',
+    ba_gefahrfall: 'Bei Hautkontakt umgehend abwaschen. Keine Lösemittel auf Haut.',
     ba_erste_hilfe: 'Bei Hautrötung: Arzt. Kontaktallergie dokumentieren.',
-    ba_entsorgung: 'Ausgehärtetes Material als Reststoff — flüssige Komponenten getrennt.',
+    ba_entsorgung: 'Ausgehärtetes Material als Reststoff, flüssige Komponenten getrennt entsorgen.',
     psa_gloves: 'Viton, min. 0,7 mm',
   },
 };

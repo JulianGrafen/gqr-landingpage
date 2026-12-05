@@ -9,7 +9,7 @@ import { SDB_PREVIEW_EXAMPLES } from '@/config/sdb-preview-examples';
 const QUICK_EXAMPLE_LABEL = SDB_PREVIEW_EXAMPLES[0].label;
 
 export const SDB_MOBILE_FLOW_COPY = {
-  quickExamplePrimary: `Kein SDB am Handy? Beispiel-SDB (${QUICK_EXAMPLE_LABEL}) mit 1 Klick testen`,
+  quickExamplePrimary: `Kein SDB am Handy? Beispiel-SDB (${QUICK_EXAMPLE_LABEL}) testen`,
   lead: {
     title: 'Muster-BA & Desktop-Link an meine E-Mail senden',
     emailLabel: 'E-Mail-Adresse',

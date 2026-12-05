@@ -3,7 +3,8 @@
 import Link from 'next/link';
 import { GqrBrandLogo } from '@/components/GqrBrandLogo';
 import { APP_LOGIN_URL } from '@/config/aeo-config';
-import { HOME_HERO, HOME_NAVIGATION } from '@/config/home-sections/hero';
+import { HOME_CTA_MICROCOPY } from '@/config/home-sections/cta';
+import { HOME_NAVIGATION } from '@/config/home-sections/hero';
 import { SITE_NAV_PRICING_LINK } from '@/config/site-nav';
 import { useHeaderStickyCta } from '@/hooks/useHeaderStickyCta';
 import { SITE_HEADER_ELEMENT_ID } from '@/lib/marketing/sticky-header-cta';
@@ -98,7 +99,7 @@ export function SiteHeader() {
         <Link href={headerCtaHref} className="header-sticky-cta-bar__action">
           {headerCtaLabel} <span aria-hidden="true">→</span>
         </Link>
-        <p className="header-sticky-cta-bar__microcopy">{HOME_HERO.microcopy}</p>
+        <p className="header-sticky-cta-bar__microcopy">{HOME_CTA_MICROCOPY}</p>
       </div>
     </>
   );

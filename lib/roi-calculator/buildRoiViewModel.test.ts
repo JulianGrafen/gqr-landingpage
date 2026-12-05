@@ -3,6 +3,7 @@ import test from 'node:test';
 import { buildRoiViewModel } from '@/lib/roi-calculator/buildRoiViewModel';
 import {
   ROI_CLIENT_SLIDER,
+  ROI_HOURLY_RATE_SLIDER,
   ROI_KMU_HOURLY_RATE_EUR,
   ROI_SIFA_HOURLY_RATE_EUR,
   ROI_SUBSTANCE_SLIDER,
@@ -10,24 +11,37 @@ import {
 import { formatRoiDuration } from '@/lib/roi-calculator/formatDuration';
 import { resolveSoftwareTariff } from '@/lib/roi-calculator/resolveSoftwareTariff';
 
-test('KMU-Default: 35 Stoffe, KMU Pro, Personalkosten ohne ROI-Zeile', () => {
+test('KMU-Default: 30 SDBs bei 65 €/h, KMU Basis, Personalkosten ohne ROI-Zeile', () => {
   const view = buildRoiViewModel({
     mode: 'kmu',
     substancesPerScope: ROI_SUBSTANCE_SLIDER.kmuDefault,
     clientCount: ROI_CLIENT_SLIDER.default,
+    hourlyRateEur: ROI_HOURLY_RATE_SLIDER.kmuDefault,
   });
 
-  assert.equal(view.totalSubstances, 35);
-  assert.equal(view.totalSubstancesText, 'Gesamt: 35 Sicherheitsdatenblätter');
-  assert.equal(view.traditional.value, '11,7');
+  assert.equal(view.totalSubstances, 30);
+  assert.equal(view.totalSubstancesText, 'Gesamt: 30 Sicherheitsdatenblätter');
+  assert.equal(view.traditional.value, '10,0');
   assert.equal(view.traditional.unit, 'h');
-  assert.equal(view.digital.value, '1,8');
-  assert.equal(view.digital.unit, 'h');
-  assert.equal(view.savedHoursLabel, '9,9');
-  assert.equal(view.costLabel, 'Gesparte Personalkosten');
+  assert.equal(view.digital.value, '1,5');
+  assert.equal(view.savedHoursLabel, '8,5');
+  assert.equal(view.costEurFormatted, '553\u00a0€');
   assert.equal(view.costHint, `(bei ${ROI_KMU_HOURLY_RATE_EUR}\u00a0€/h)`);
   assert.equal(view.roiLine, null);
-  assert.equal(resolveSoftwareTariff({ mode: 'kmu', substancesPerScope: 35, clientCount: 1 }).yearlyPriceEur, 1188);
+});
+
+test('Stundensatz-Slider skaliert Personalkosten bis zum SiFa-Honorar (130 €/h)', () => {
+  const view = buildRoiViewModel({
+    mode: 'kmu',
+    substancesPerScope: ROI_SUBSTANCE_SLIDER.kmuDefault,
+    clientCount: ROI_CLIENT_SLIDER.default,
+    hourlyRateEur: ROI_HOURLY_RATE_SLIDER.max,
+  });
+
+  assert.equal(ROI_HOURLY_RATE_SLIDER.max, 130);
+  assert.equal(view.costEurFormatted, '1.105\u00a0€');
+  assert.equal(view.costHint, '(bei 130\u00a0€/h)');
+  assert.equal(view.roiLine, 'Software-Kosten: 588 €/Jahr · ROI: 1,9x');
 });
 
 test('KMU Basis bis 30 Stoffe, Pro ab 31', () => {
@@ -41,6 +55,7 @@ test('SiFa-Default: 25 x 15 = 375 SDBs, GHS-Zeiten in Stunden, ROI sichtbar', ()
     mode: 'sifa',
     substancesPerScope: ROI_SUBSTANCE_SLIDER.sifaDefault,
     clientCount: ROI_CLIENT_SLIDER.default,
+    hourlyRateEur: ROI_HOURLY_RATE_SLIDER.sifaDefault,
   });
 
   assert.equal(view.totalSubstances, 375);

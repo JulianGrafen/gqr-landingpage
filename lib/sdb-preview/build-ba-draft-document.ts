@@ -7,7 +7,7 @@ import { resolveStorageClassLabel } from '@/lib/sdb-preview/build-result-insight
 
 /**
  * Reines Datenmodell des BA-Entwurfs (Download-PDF), unabhängig vom Rendering.
- * Enthält nur, was die öffentliche Vorschau ohnehin liefert; Abschnitte 4–6 bleiben dem Gratis-Konto vorbehalten.
+ * Enthält nur, was die öffentliche Vorschau ohnehin liefert; Abschnitte 4 bis 6 bleiben dem Testzugang vorbehalten.
  * Gliederung wie das BA-PDF der App: „Gefahrstoffbezeichnung“ (eigenes Layout) + fünf Raster-Abschnitte.
  */
 
@@ -21,7 +21,7 @@ export type BaDraftSection = {
   emphasis?: string;
   /** Symbolspalte links (GHS-Piktogramme, Gebotszeichen). */
   symbols: BaDraftSymbol[];
-  /** `true` = Platzhalter, Inhalt erst im Gratis-Konto. */
+  /** `true` = Platzhalter, Inhalt erst im Testzugang. */
   locked: boolean;
 };
 

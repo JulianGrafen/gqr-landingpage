@@ -122,7 +122,7 @@ export function PricingSection({
           ))}
         </div>
 
-        {persona === 'sifa' ? <CustomerReferencesSection layout="pricing-sifa" /> : null}
+        {persona === 'sifa' ? <CustomerReferencesSection /> : null}
 
         <p className="mt-8 text-center text-xs leading-relaxed text-[#8fa4c0]">{PRICING_GRID_LEGAL_LINE}</p>
       </div>

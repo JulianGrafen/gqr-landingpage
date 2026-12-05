@@ -1,5 +1,5 @@
 /**
- * Lead-Magnet im SDB-Live-Ergebnis: E-Mail eingeben → BA-Entwurf (PDF) kostenlos herunterladen.
+ * Lead-Magnet im SDB-Live-Ergebnis: E-Mail eingeben → BA-Entwurf (PDF) herunterladen.
  * Compliance: Entwurf ausschließlich als „KI-gestützter Entwurf (gemäß TRGS 555)“ mit
  * Vorprüfung zur fachlichen Freigabe durch SiFa / Arbeitgeber (§ 14 GefStoffV) bezeichnen.
  */
@@ -7,10 +7,10 @@
 export const BA_DRAFT_LEAD_SOURCE = 'sdb-ba-entwurf-pdf';
 
 export const BA_DRAFT_COMPLIANCE_LINE =
-  'KI-gestützter Entwurf (gemäß TRGS 555) – Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).';
+  'KI-gestützter Entwurf (gemäß TRGS 555). Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).';
 
 export const BA_DRAFT_LEAD_COPY = {
-  eyebrow: 'Kostenloser Download',
+  eyebrow: 'Download',
   title: 'BA-Entwurf als PDF per E-Mail-Adresse sichern',
   emailLabel: 'E-Mail-Adresse für den Download',
   placeholder: 'name@firma.de',
@@ -20,10 +20,10 @@ export const BA_DRAFT_LEAD_COPY = {
   pdfError: 'Das PDF konnte gerade nicht erstellt werden. Bitte erneut versuchen.',
   successTitle: 'Ihr BA-Entwurf wird heruntergeladen.',
   successRetry: 'PDF erneut herunterladen',
-  /** Hinweis auf das Gratis-Konto — bleibt vor und nach dem Download sichtbar. */
+  /** Hinweis auf den Testzugang; bleibt vor und nach dem Download sichtbar. */
   accountHint:
-    'Abschnitte 4–6 (Gefahrfall, Erste Hilfe, Entsorgung) und den Notfall-QR-Code vervollständigen Sie im Gratis-Konto.',
-  accountCta: 'Gratis-Konto erstellen & BA vervollständigen',
+    'Abschnitte 4 bis 6 (Gefahrfall, Erste Hilfe, Entsorgung) und den Notfall-QR-Code vervollständigen Sie im Testzugang.',
+  accountCta: 'Testzugang starten & BA vervollständigen',
   privacyPrefix: 'Mit dem Download erhalten Sie gelegentlich Praxistipps zum Gefahrstoffmanagement. Abmeldung jederzeit.',
   privacyLinkLabel: 'Datenschutz',
   privacyHref: '/datenschutz/',
@@ -38,7 +38,7 @@ export const BA_DRAFT_PDF_COPY = {
   legalBasis: 'gem. § 14 GefStoffV',
   draftLabel: 'KI-gestützter Entwurf (gemäß TRGS 555)',
   watermark: 'ENTWURF',
-  qrPlaceholder: ['Notfall-QR-Code', 'im Gratis-Konto'],
+  qrPlaceholder: ['Notfall-QR-Code', 'im Testzugang'],
   meta: { responsible: 'Verantwortlich', area: 'Bereich', revision: 'Stand' },
   release: {
     date: 'Datum der Freigabe',
@@ -58,11 +58,11 @@ export const BA_DRAFT_PDF_COPY = {
     firstAid: 'Erste Hilfe',
     disposal: 'Sachgerechte Entsorgung',
   },
-  noHazardStatements: 'Keine H-Sätze im Sicherheitsdatenblatt erkannt – bitte fachlich prüfen.',
+  noHazardStatements: 'Keine H-Sätze im Sicherheitsdatenblatt erkannt. Bitte fachlich prüfen.',
   moreStatements: (count: number, kind: 'H' | 'P') =>
-    `+ ${count} weitere ${kind}-Sätze im Gratis-Konto`,
-  lockedSection: 'Wird im Gratis-Konto aus Ihrem Sicherheitsdatenblatt ergänzt.',
-  lockedSectionCta: '» Jetzt kostenlos im Gratis-Konto vervollständigen',
+    `+ ${count} weitere ${kind}-Sätze im Testzugang`,
+  lockedSection: 'Wird im Testzugang aus Ihrem Sicherheitsdatenblatt ergänzt.',
+  lockedSectionCta: '» Im Testzugang vervollständigen',
   createdOn: (date: string) => `Erstellt am ${date} mit gefahrstoff-qr.de`,
   pageLabel: (page: number, total: number) => `Seite ${page}/${total}`,
   fileName: (productSlug: string) => `BA-Entwurf-${productSlug || 'Gefahrstoff'}.pdf`,

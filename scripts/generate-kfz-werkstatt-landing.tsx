@@ -18,7 +18,6 @@ import { HomeHeroCopy } from '@/components/home/HomeHeroCopy';
 import { CeoGeminiClickPageMidCta } from '@/components/marketing/CeoGeminiClickPageMidCta';
 import { IndustryStaticLandingSections } from '@/components/loesungen/IndustryStaticLandingSections';
 import {
-  CEO_GEMINI_HOME_POST_HERO_CTA,
   CEO_GEMINI_KFZ_POST_HERO_CTA,
 } from '@/config/seo/ceo-gemini-cta-2026-11-27';
 import { AEO_CONTENT_UPDATED } from '@/config/aeo-config';
@@ -146,31 +145,18 @@ function trimPricingToProfessional(pageHtml: string): string {
 }
 
 /** Weniger Startseiten-Duplikat: kein Scroll-Story-Block, kein Umzugsservice, kein Lead-Magnet. */
-/** Startseiten-Mid-CTA aus index.html entfernen (Branche bekommt eigenes Band). */
-function stripHomePostHeroCta(pageHtml: string): string {
-  const headline = CEO_GEMINI_HOME_POST_HERO_CTA.headline.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return pageHtml.replace(
-    new RegExp(
-      `<section class="border-b border-white/\\[0\\.07\\] py-10 lg:py-14" aria-labelledby="striking-mid-cta-title">[\\s\\S]*?${headline}[\\s\\S]*?</section>\\s*`,
-    ),
-    '',
-  );
-}
-
 function trimKfzLandingBloat(pageHtml: string): string {
   let out = pageHtml.replace(/ <!-- EINSTIEGE -->[\s\S]*?<section id="funktionen"/, ' <!-- EINSTIEGE (Werkstatt: kompakt) -->\n <section id="funktionen"');
   out = out.replace(
     / <!-- ONBOARDING \/ MIGRATION -->[\s\S]*?<\/section>\s*\n\s*<!-- SIFA MULTI-MANDANT/,
     '\n <!-- SIFA MULTI-MANDANT',
   );
-  out = out.replace(/<!--AEO:MULTI_TENANT_SIFA-->[\s\S]*?<!--\/AEO:MULTI_TENANT_SIFA-->\s*\n?/, '');
+  out = out.replace(/<!--AEO:AUDIENCE_SPLIT-->[\s\S]*?<!--\/AEO:AUDIENCE_SPLIT-->\s*\n?/, '');
   out = out.replace(/ <!-- LEAD MAGNET -->[\s\S]*?<\/section>\s*\n/, '\n');
   out = out.replace(/ <!-- CTA[\s\S]*?\*\/\s*\n/, '\n');
   out = out.replaceAll('<a class="nav-link" href="#fuer-sifas">Für SiFas</a>', '');
   return out;
 }
-
-html = stripHomePostHeroCta(html);
 
 html = trimPricingToProfessional(html);
 

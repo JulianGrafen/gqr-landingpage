@@ -41,7 +41,7 @@ export type SdbLivePreviewDropzoneProps = {
    * selbst an anderer Stelle der Seite gerendert wird). Neuer Upload über `openFilePicker()`.
    */
   renderReadyState?: (teaser: SdbPreviewTeaser) => ReactNode;
-  /** Optionale Teilmenge der 1-Klick-Beispiel-SDBs. */
+  /** Optionale Teilmenge der Beispiel-SDBs. */
   exampleIds?: readonly SdbPreviewExampleId[];
 };
 
