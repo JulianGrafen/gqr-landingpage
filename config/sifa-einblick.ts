@@ -104,7 +104,7 @@ export const SIFA_HEADER_CTA: SifaCtaLink = {
 
 export const SIFA_HERO = {
   eyebrow: 'EINBLICK FÜR SELBSTSTÄNDIGE SIFAS & ARBEITSSCHUTZBÜROS',
-  headline: 'Vom SDB-PDF zum §-6-Kataster und 1-Seiten-BA-Entwurf (4:30 Min.)',
+  headline: 'Vom SDB zum Kataster in wenigen Klicks',
   subline:
     'Sehen Sie direkt an einem Praxisbeispiel, wie Gefahrstoffverzeichnis, TRGS-510-Prüfung, BA-Entwurf nach TRGS 555, QR-Etiketten und Mandantenwechsel aufgebaut sind.',
 } as const;
