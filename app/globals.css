@@ -1500,3 +1500,12 @@
     font-size: 0.8rem;
   }
 }
+
+/*
+ * Ablenkungsfreie Kampagnenseiten (z. B. /sifa-einblick/): Seite setzt `data-minimal-chrome`
+ * und bringt eigenen Minimal-Header/-Footer mit. Globales Site-Chrome aus app/layout.tsx
+ * wird rein per CSS ausgeblendet (Static Export, kein Layout-Flackern).
+ */
+body:has([data-minimal-chrome]) :is(#siteHeader, .site-footer, [data-header-sticky-cta]) {
+  display: none !important;
+}

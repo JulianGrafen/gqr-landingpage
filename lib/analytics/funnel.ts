@@ -14,7 +14,11 @@ export type FunnelEventName =
   | 'mobile_lead_submitted'
   | 'ba_draft_lead_submitted'
   /** CTA-Klick in statischen Blog-Artikeln; `meta.cta_location` / `meta.cta_target`. */
-  | 'article_cta_click';
+  | 'article_cta_click'
+  /** Video-Landingpage `/sifa-einblick/` (erstes Abspielen, Kapitel-Sprung, CTA-Klick). */
+  | 'sifa_video_play'
+  | 'sifa_video_chapter_click'
+  | 'sifa_video_cta_click';
 
 export type FunnelEventMeta = Record<string, string | number | boolean | null>;
 

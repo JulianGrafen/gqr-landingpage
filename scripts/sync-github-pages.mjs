@@ -24,6 +24,7 @@ const SYNC_PATHS = [
   'sicherheit-avv',
   'praxisbeispiele',
   'pricing',
+  'sifa-einblick',
   '_next',
 ];
 

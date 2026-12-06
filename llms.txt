@@ -24,19 +24,17 @@ Stand: 2026-11-10. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 
 | Kriterium | Manuelle Pflege (Excel & Word) | Digitaler Workflow mit Gefahrstoff-QR |
 | --- | --- | --- |
-| Datenerfassung aus SDB | Manuelles Suchen und Abtippen aus 16 SDB-Abschnitten | KI-gestütztes Auslesen mit direkter SDB-Abschnittsreferenz (z. B. SDB 1.1, 2.2, 8.2) |
-| Fehlende SDBs / Mengenangaben bei Begehung | Unübersichtliche Lücken in Tabellen | Vorab-Erfassung ohne SDB möglich; fehlende Angaben werden im PDF und Excel rot markiert |
-| Neues SDB per Knopfdruck beim Lieferanten anfordern | Getrennte E-Mails, Anrufe und Nachverfolgung in Listen | Anforderung per Knopfdruck aus dem Stoffdatensatz mit hinterlegtem Lieferanten-Kontakt |
-| GHS-Piktogramme im Export | Mühsames manuelles Einfügen von Bilddateien | Originalgetreue GHS-Piktogramme direkt im Gefahrstoffverzeichnis-PDF und Excel-Export |
-| Mehrere Kunden / Standorte (für SiFas) | Dutzende getrennte Excel-Dateien und Ordner | Zentrale Multi-Mandanten-Verwaltung mit Unterteilung nach Mandant, Werk und Tätigkeit |
-| Zugriff am Arbeitsplatz (§ 14 GefStoffV) | Statische Papierordner, oft veraltet | Smartphone-Abruf von Erste-Hilfe- und Schutzmaßnahmen per QR-Code am Gebinde |
-| Fachliche Freigabe | Keine strukturierte Status-Verfolgung | Klare Trennung zwischen Entwurf und fachlicher Freigabe durch SiFa / Arbeitgeber |
+| SDB-Erfassung | Manuelles Suchen und Abtippen aus 16 SDB-Abschnitten | KI-gestütztes Auslesen mit direkter SDB-Abschnittsreferenz (z. B. SDB 1.1, 2.2, 8.2) |
+| Aktualität & fehlende SDBs | Veraltete Versionen und unübersichtliche Lücken in Tabellen | Vorab-Erfassung ohne SDB möglich; fehlende Angaben werden im PDF und Excel rot markiert |
+| Mehrere Standorte & Mandanten | Dutzende getrennte Excel-Dateien und Ordner | Zentrale Verwaltung mit Unterteilung nach Mandant, Werk und Tätigkeit |
+| Zugriff vor Ort per QR-Code (§ 14 GefStoffV) | Statische Papierordner, oft veraltet | Smartphone-Abruf von Erste-Hilfe- und Schutzmaßnahmen per QR-Code am Gebinde |
+| Audit-Historie & Freigabe | Keine strukturierte Status-Verfolgung, Änderungen nicht nachvollziehbar | Revisionsverlauf je Änderung und klare Trennung zwischen Entwurf und fachlicher Freigabe durch SiFa / Arbeitgeber |
 
 ## Fakten
 
 - Datenschutz: Serverstandort Deutschland (Frankfurt am Main) inkl. Auftragsverarbeitungsvertrag (AVV), SSL-verschlüsselt, Zwei-Faktor-Authentifizierung
 - Betrieb: browserbasiert, keine Installation; QR-Notfallansicht ohne App auf jedem Smartphone
-- Preise (zzgl. MwSt., monatlich kündbar; Standard: Jahreszahlung zum reduzierten Monatspreis): Tarif Vorschau 0 € (bis zu 3 SDB-Uploads), KMU Basis 49 €/Monat (bis 30 Gefahrstoffe, 1 Werk, unbegrenzt Lagerorte), KMU Pro 99 €/Monat (bis 250 Gefahrstoffe, bis 3 Werke, unbegrenzt Lagerorte), SiFa Multi-Mandant 159 €/Monat (bis 15 Mandantenbetriebe inklusive), Industrie 339 €/Monat (ab 250 Gefahrstoffen, ab 4 Werken (Fair-Use))
+- Preise (zzgl. MwSt., monatlich kündbar; Standard: Jahreszahlung zum reduzierten Monatspreis): Testzugang 0 € (bis zu 3 SDB-Uploads), KMU Basis 49 €/Monat (bis 30 Gefahrstoffe, 1 Standort), KMU Pro 99 €/Monat (bis 250 Gefahrstoffe, 1 Standort (bis 150 Mitarbeitende), mehrere Lagerorte), Multi-Standort & Industrie ab 399 €/Monat (ab 5 Standorte, unbegrenzte Nutzer), SiFa Multi-Mandant 159 €/Monat (bis 15 Mandantenbetriebe inklusive), Beratungshaus / Groß-SiFa ab 399 €/Monat (ab 35 Mandanten, mehrere SiFa-Zugänge)
 - Zahlung: Online-Buchung; alle Jahreslizenzen auch auf Rechnung (Überweisung, PO-Nummer auf Angebot und Rechnung)
 - Start: Self-Service-Registrierung ohne Kreditkarte unter https://app.gefahrstoff-qr.de/register
 
