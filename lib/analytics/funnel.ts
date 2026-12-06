@@ -6,6 +6,7 @@
  * - Versand non-blocking per `fetch(..., { keepalive: true })`; Fehler werden verworfen.
  */
 import { APP_PUBLIC_API } from '@/config/app-endpoints';
+import { isInternalTraffic } from '@/lib/analytics/internal-traffic';
 
 export type FunnelEventName =
   | 'landing_view'
@@ -64,29 +65,57 @@ export function getDeviceType(): DeviceType {
   return window.matchMedia(`(max-width: ${MOBILE_MAX_WIDTH_PX}px)`).matches ? 'mobile' : 'desktop';
 }
 
-export function trackFunnelEvent(event: FunnelEventName, meta?: FunnelEventMeta): void {
-  if (typeof window === 'undefined' || typeof fetch !== 'function') return;
+function mergeFunnelMeta(meta: FunnelEventMeta | undefined): FunnelEventMeta | undefined {
+  const internalFlag = isInternalTraffic();
+  if (!internalFlag && !meta) return undefined;
+  return {
+    ...(meta ?? {}),
+    ...(internalFlag ? { is_internal: true } : {}),
+  };
+}
 
+function sendFunnelPayload(payload: FunnelEventPayload): void {
+  const url = APP_PUBLIC_API.funnelEvents;
+  const body = JSON.stringify(payload);
+
+  try {
+    if (typeof navigator !== 'undefined' && typeof navigator.sendBeacon === 'function') {
+      const blob = new Blob([body], { type: 'application/json' });
+      if (navigator.sendBeacon(url, blob)) return;
+    }
+  } catch {
+    // sendBeacon optional — fetch als Fallback.
+  }
+
+  try {
+    if (typeof fetch === 'function') {
+      void fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body,
+        keepalive: true,
+        credentials: 'omit',
+      }).catch(() => undefined);
+    }
+  } catch {
+    // Tracking darf den Funnel nie blockieren.
+  }
+}
+
+export function trackFunnelEvent(event: FunnelEventName, meta?: FunnelEventMeta): void {
+  if (typeof window === 'undefined') return;
+
+  const mergedMeta = mergeFunnelMeta(meta);
   const payload: FunnelEventPayload = {
     event,
     session_id: getFunnelSessionId(),
     device_type: getDeviceType(),
     page_path: window.location.pathname,
     occurred_at: new Date().toISOString(),
-    ...(meta ? { meta } : {}),
+    ...(mergedMeta ? { meta: mergedMeta } : {}),
   };
 
-  try {
-    void fetch(APP_PUBLIC_API.funnelEvents, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
-      keepalive: true,
-      credentials: 'omit',
-    }).catch(() => undefined);
-  } catch {
-    // Tracking darf den Funnel nie blockieren.
-  }
+  sendFunnelPayload(payload);
 }
 
 /**
