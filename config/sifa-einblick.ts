@@ -8,6 +8,7 @@
  * keine Gedankenstriche, nur live verfügbare Funktionen, konsequent „Sie“.
  */
 import { APP_REGISTER_URL, CONTACT_EMAIL } from '@/config/aeo-config';
+import { COMPANY } from '@/config/company';
 import { PRICING_PAGE_PATH } from '@/config/pricing-page-seo';
 
 export const SIFA_EINBLICK_PATH = '/sifa-einblick/' as const;
@@ -151,7 +152,7 @@ export const SIFA_FACT_CARDS: readonly FactCard[] = [
   },
   {
     title: 'Persönliche Rückfragen',
-    body: `Spezieller Mandantenfall, bestehender SDB-Altbestand oder Wunsch nach einer kurzen 10-Minuten-Durchsprache? Antworten Sie einfach direkt auf meine Nachricht oder schreiben Sie an ${CONTACT_EMAIL}.`,
+    body: `Spezieller Mandantenfall, bestehender SDB-Altbestand oder Wunsch nach einer kurzen 10-Minuten-Durchsprache? Antworten Sie einfach direkt auf meine Nachricht oder schreiben Sie an ${COMPANY.procurementEmail}.`,
   },
 ];
 

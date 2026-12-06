@@ -35,17 +35,6 @@ export const CEO_GEMINI_KFZ_POST_HERO_CTA: StrikingDistanceMidPageCtaCopy = {
   secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,
 };
 
-/** /pricing/: Hinweis vor Tab-Umschalter und Kauf. */
-export const CEO_GEMINI_PRICING_PRE_PURCHASE_CTA: StrikingDistanceMidPageCtaCopy = {
-  headline: 'Vor dem Tarif: SDB-Entwurf im Browser ansehen',
-  body:
-    'Ohne Abo starten: Lieferanten-PDF auf der Startseite hochladen und prüfen, ob Extraktion und TRGS-555-Entwurf zu Ihrem Prozess passen.',
-  primaryLabel: 'SDB-Live-Test auf der Startseite',
-  primaryHref: HOME_LIVE_DEMO_PATH,
-  secondaryLabel: 'SiFa-Tab direkt öffnen',
-  secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,
-};
-
 /** TRGS-510-Check: Band unter der Einleitung, vor dem Tool. */
 export const CEO_GEMINI_TRGS510_PRE_TOOL_CTA: StrikingDistanceMidPageCtaCopy = {
   headline: 'Lagerklassen-Check ergänzen: SDB-PDF testen',

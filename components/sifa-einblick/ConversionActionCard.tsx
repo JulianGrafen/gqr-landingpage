@@ -26,15 +26,10 @@ export function ConversionActionCard({ headline, body, primary, secondary, trust
       </div>
       <ul
         aria-label="Vertrauen und Datenschutz"
-        className="mt-5 flex list-none flex-col items-center justify-center gap-y-1.5 p-0 text-xs font-medium text-gqr-muted sm:flex-row sm:flex-wrap sm:gap-x-3 sm:text-sm"
+        className="mx-auto mt-5 grid w-full max-w-2xl list-none grid-cols-2 gap-x-4 gap-y-2 p-0 text-xs font-medium leading-snug text-gqr-muted min-[840px]:max-w-none min-[840px]:grid-cols-4 min-[840px]:gap-x-5 sm:text-sm"
       >
-        {trustPoints.map((point, index) => (
-          <li key={point} className="inline-flex items-center gap-3">
-            {index > 0 ? (
-              <span aria-hidden="true" className="hidden text-white/25 sm:inline">
-                ·
-              </span>
-            ) : null}
+        {trustPoints.map((point) => (
+          <li key={point} className="text-center text-balance">
             {point}
           </li>
         ))}
