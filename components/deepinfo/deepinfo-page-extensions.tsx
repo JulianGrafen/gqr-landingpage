@@ -8,6 +8,10 @@ import { SoftwareCategoryComparison } from '@/components/deepinfo/SoftwareCatego
 import { SOFTWARE_AEO_ANSWERS } from '@/config/wissen/software-category-comparison';
 import type { DeepinfoSlug } from '@/lib/wissen/deepinfo-loader';
 import type { DeepinfoFaqItem } from '@/lib/wissen/types';
+import {
+  KATASTER_ERSTELLEN_LASSEN_STRIKING,
+  UNTERWEISUNG_VORLAGE_STRIKING,
+} from '@/config/seo/striking-distance-2026-12-07';
 import { WISSEN_ONLINE_ERSTELLEN_STRIKING } from '@/config/seo/striking-distance-2026-11-30';
 
 /**
@@ -38,13 +42,7 @@ const WISSEN_KFZ_MID_CTA = {
   secondaryHref: '/loesungen/kfz-werkstatt/',
 } as const;
 
-const UNTERWEISUNG_MID_CTA = {
-  headline: 'Betriebsanweisung und Unterweisung aus dem SDB vorbereiten',
-  body: 'Laden Sie ein Sicherheitsdatenblatt in den Livetest und prüfen Sie den KI-gestützten Entwurf (TRGS 555) als Grundlage für Unterweisung und Verzeichnis. Die fachliche Freigabe bleibt beim Arbeitgeber.',
-  primaryLabel: 'Zur Dropzone auf der Startseite',
-  secondaryLabel: 'SiFa Multi-Mandant Preise',
-  secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,
-} as const;
+const UNTERWEISUNG_MID_CTA = UNTERWEISUNG_VORLAGE_STRIKING.midPageCta;
 
 const SUBSTITUTIONS_MID_CTA = {
   headline: 'Substitutionsprüfung mit belastbaren SDB-Daten vorbereiten',
@@ -57,7 +55,12 @@ const SUBSTITUTIONS_MID_CTA = {
 export const DEEPINFO_PAGE_EXTENSIONS: Partial<Record<DeepinfoSlug, Partial<DeepinfoPageExtension>>> = {
   'gefahrstoffkataster-was-muss-rein': buildArticleCroExtension(KATASTER_PFLICHTFELDER_ARTICLE_CRO),
   'gefahrstoffunterweisung-vorlage': {
-    sectionsAfterComparison: <StrikingDistanceMidPageCta copy={UNTERWEISUNG_MID_CTA} variant="wissen" />,
+    sectionsBeforeComparison: <StrikingDistanceMidPageCta copy={UNTERWEISUNG_MID_CTA} variant="wissen" />,
+  },
+  'gefahrstoffkataster-erstellen-lassen': {
+    sectionsBeforeComparison: (
+      <StrikingDistanceMidPageCta copy={KATASTER_ERSTELLEN_LASSEN_STRIKING.midPageCta} variant="wissen" />
+    ),
   },
   'substitutionspruefung-vorlage': {
     sectionsAfterComparison: <StrikingDistanceMidPageCta copy={SUBSTITUTIONS_MID_CTA} variant="wissen" />,

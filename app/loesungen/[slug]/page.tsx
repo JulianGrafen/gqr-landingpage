@@ -19,8 +19,9 @@ import { buildBreadcrumbSchema } from '@/lib/seo/build-breadcrumb-schema';
 import { buildFaqPageSchema } from '@/lib/seo/build-faq-page-schema';
 import { buildIndustryBreadcrumbs } from '@/lib/seo/build-industry-seo';
 import { buildIndustrySeoMetaWithStriking } from '@/lib/seo/resolve-loesungen-striking-seo';
-import { LOESUNGEN_STRIKING_OVERRIDES_2026_11_30 } from '@/config/seo/striking-distance-2026-11-30';
+import { LoesungenStrikingVorteilProse } from '@/components/loesungen/LoesungenStrikingVorteilProse';
 import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
+import { getLoesungenStrikingOverride } from '@/lib/seo/loesungen-striking-overrides';
 import { buildMetadata } from '@/lib/seo/buildMetadata';
 import type { JsonLdObject } from '@/lib/seo/serialize-json-ld';
 
@@ -60,6 +61,7 @@ export default function IndustryPage({ params }: PageProps) {
   if (!data) notFound();
 
   const funnelDropzoneFirst = data.sifaFunnelDropzoneFirst === true && data.showSdbPreview;
+  const strikingOverride = getLoesungenStrikingOverride(data.slug);
 
   return (
     <main className={PSEO_PAGE_MAIN}>
@@ -82,11 +84,8 @@ export default function IndustryPage({ params }: PageProps) {
 
       <IndustryPseoSections data={data} />
 
-      {LOESUNGEN_STRIKING_OVERRIDES_2026_11_30[data.slug]?.midPageCta ? (
-        <StrikingDistanceMidPageCta
-          copy={LOESUNGEN_STRIKING_OVERRIDES_2026_11_30[data.slug]!.midPageCta}
-          variant="wissen"
-        />
+      {strikingOverride?.midPageCta ? (
+        <StrikingDistanceMidPageCta copy={strikingOverride.midPageCta} variant="wissen" />
       ) : null}
 
       <section
@@ -122,7 +121,9 @@ export default function IndustryPage({ params }: PageProps) {
           </h2>
           <p className="mt-6 text-lg font-semibold leading-relaxed text-slate-800">{data.spezifischerVorteil}</p>
           <p className="mt-6 leading-relaxed text-slate-600">{data.handwerkAbsatz}</p>
-          {data.slug === 'geruestbau' ? (
+          {strikingOverride?.vorteilProse ? (
+            <LoesungenStrikingVorteilProse paragraphs={strikingOverride.vorteilProse} />
+          ) : data.slug === 'geruestbau' ? (
             <p className="mt-6 text-sm leading-relaxed text-slate-600">
               Verzeichnis und Betriebsanweisungen starten Sie mit dem{' '}
               <Link href="/" className="font-semibold text-teal-700 underline underline-offset-2">

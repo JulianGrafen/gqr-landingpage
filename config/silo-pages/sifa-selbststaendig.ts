@@ -3,15 +3,15 @@ import type { HeroCopy } from '@/config/home-sections/hero';
 import type { SeoFaqItem } from '@/lib/seo/seo-faq-types';
 import { SIFA_MANDANT_INCLUDED, SIFA_MANDANT_EXTENSION_LABEL } from '@/config/sifa-mandant-pricing';
 import { SIFA_SELBSTSTAENDIG_DIR } from '@/config/static-redirects';
+import { SIFA_SELBSTSTAENDIG_STRIKING } from '@/config/seo/striking-distance-2026-12-07';
 
 /** ASCII-Slug; die alte Umlaut-URL leitet per Stub weiter (`config/static-redirects.ts`). */
 export const SIFA_SELBSTSTAENDIG_PATH = `/${SIFA_SELBSTSTAENDIG_DIR}/` as const;
 
 export const SIFA_SELBSTSTAENDIG = {
   path: SIFA_SELBSTSTAENDIG_PATH,
-  metaTitle: 'Gefahrstoff Software für SiFas: Multi-Mandant & Kataster',
-  metaDescription:
-    'Alle Mandanten in einer App: SDB-Import, Gefahrstoffverzeichnis nach § 6 GefStoffV, TRGS-555-Entwürfe und QR-Codes. SiFa-Tarif ab 189 €/Monat.',
+  metaTitle: SIFA_SELBSTSTAENDIG_STRIKING.metaTitle,
+  metaDescription: SIFA_SELBSTSTAENDIG_STRIKING.metaDescription,
   staticHero: {
     eyebrow: 'Multi-Mandant für externe Sicherheitsfachkräfte',
     headline: 'Gefahrstoffverzeichnis für alle Mandanten',

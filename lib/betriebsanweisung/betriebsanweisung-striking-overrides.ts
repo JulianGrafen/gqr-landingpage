@@ -4,6 +4,7 @@ import {
   type BetriebsanweisungStrikingOverride,
 } from '@/config/seo/striking-distance-2026-11-23';
 import { BETRIEBSANWEISUNG_STRIKING_OVERRIDES_2026_11_30 } from '@/config/seo/striking-distance-2026-11-30';
+import { BETRIEBSANWEISUNG_STRIKING_OVERRIDES_2026_12_07 } from '@/config/seo/striking-distance-2026-12-07';
 
 export type { BetriebsanweisungStrikingOverride };
 
@@ -12,6 +13,7 @@ export const BETRIEBSANWEISUNG_STRIKING_OVERRIDES: Partial<
 > = {
   ...BETRIEBSANWEISUNG_STRIKING_OVERRIDES_2026_11_23,
   ...BETRIEBSANWEISUNG_STRIKING_OVERRIDES_2026_11_30,
+  ...BETRIEBSANWEISUNG_STRIKING_OVERRIDES_2026_12_07,
 };
 
 export function getBetriebsanweisungStrikingOverride(
