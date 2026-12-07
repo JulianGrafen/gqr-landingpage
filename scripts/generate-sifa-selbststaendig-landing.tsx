@@ -8,6 +8,9 @@ import { HomeFaqItems } from '@/components/home/HomeFaqItems';
 import { HomeFaqSelfServeFooter } from '@/components/home/HomeFaqSelfServeFooter';
 import { HomeHeroCopy } from '@/components/home/HomeHeroCopy';
 import { AEO_CONTENT_UPDATED } from '@/config/aeo-config';
+import { LoesungenStrikingVorteilProse } from '@/components/loesungen/LoesungenStrikingVorteilProse';
+import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
+import { SIFA_SELBSTSTAENDIG_STRIKING } from '@/config/seo/striking-distance-2026-12-07';
 import { SIFA_SELBSTSTAENDIG } from '@/config/silo-pages/sifa-selbststaendig';
 import { SIFA_SELBSTSTAENDIG_DIR } from '@/config/static-redirects';
 import { buildBreadcrumbSchema } from '@/lib/seo/build-breadcrumb-schema';
@@ -59,6 +62,25 @@ html = html
 html = html.replace(
   / <!-- LEAD MAGNET -->[\s\S]*?<\/section>\s*\n/,
   '\n',
+);
+
+const strikingProseMarkup = renderToStaticMarkup(
+  <div className="border-t border-white/[0.07] bg-[#0a1628] py-8">
+    <div className="mx-auto max-w-[1160px] px-4 text-sm text-[#8fa4c0] sm:px-6 lg:px-10">
+      <LoesungenStrikingVorteilProse
+        variant="dark"
+        paragraphs={[{ segments: SIFA_SELBSTSTAENDIG_STRIKING.proseSegments }]}
+      />
+    </div>
+  </div>,
+);
+const strikingMidCtaMarkup = renderToStaticMarkup(
+  <StrikingDistanceMidPageCta copy={SIFA_SELBSTSTAENDIG_STRIKING.midPageCta} variant="wissen" />,
+);
+
+html = html.replace(
+  '<section id="fuer-sifas"',
+  `${strikingProseMarkup}\n${strikingMidCtaMarkup}\n<section id="fuer-sifas"`,
 );
 
 html = html.replace(
