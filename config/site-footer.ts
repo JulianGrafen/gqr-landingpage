@@ -34,7 +34,6 @@ export const FOOTER_RESOURCE_LINKS = [
   { label: 'Etikettensoftware Gefahrstoffe', href: '/etikettensoftware-gefahrstoffe/' },
   { label: 'Blog', href: '/blog/' },
   { label: 'Excel-Vorlage', href: '/gefahrstoffverzeichnis-excel-vorlage/' },
-  { label: 'TRGS-510-Checker', href: '/trgs-510-zusammenlagerungs-check/' },
   { label: 'Excel vs. Software', href: '/gefahrstoffkataster-excel-vorlage/' },
 ] as const satisfies readonly FooterLink[];
 
