@@ -38,6 +38,22 @@ function isSkippedDir(name: string): boolean {
   return SKIP_DIR_NAMES.has(name);
 }
 
+/**
+ * GitHub Pages serves legacy Branchen-Blogposts as flat `blog/slug.html` only.
+ * Trailing-slash URLs 404 when no `blog/slug/index.html` exists.
+ */
+export function flatLegacyBlogSitemapLoc(root: string, filePath: string): string | null {
+  const rel = path.relative(root, filePath).split(path.sep).join('/');
+  const match = /^blog\/([^/]+)\.html$/.exec(rel);
+  if (!match || match[1] === 'index') return null;
+
+  const slug = match[1];
+  const dirIndex = path.join(root, 'blog', slug, 'index.html');
+  if (fs.existsSync(dirIndex)) return null;
+
+  return normalizeSitemapLoc(`${SITE_URL}/${rel}`);
+}
+
 function walkHtmlFiles(dir: string, root: string, out: string[] = []): string[] {
   if (!fs.existsSync(dir)) return out;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -62,16 +78,8 @@ export function defaultLocFromFile(root: string, filePath: string): string | nul
     return pathnameToLoc(`/${dir}/`);
   }
 
-  if (rel.startsWith('blog/') && rel.endsWith('.html') && !rel.endsWith('/index.html')) {
-    const base = rel.slice('blog/'.length, -'.html'.length);
-    const legacyHtml = path.join(root, 'blog', `${base}.html`);
-    if (fs.existsSync(legacyHtml)) {
-      const html = fs.readFileSync(legacyHtml, 'utf8');
-      const meta = parsePageMeta(html);
-      if (meta.canonical) return meta.canonical;
-    }
-    return normalizeSitemapLoc(`${SITE_URL}/${rel}`);
-  }
+  const flatBlogLoc = flatLegacyBlogSitemapLoc(root, filePath);
+  if (flatBlogLoc) return flatBlogLoc;
 
   if (rel.endsWith('/index.html') === false && rel.endsWith('.html')) {
     return normalizeSitemapLoc(`${SITE_URL}/${rel}`);
@@ -141,10 +149,8 @@ export function discoverSitemapEntries(root: string = process.cwd()): SitemapUrl
     const relFile = path.relative(root, filePath).split(path.sep).join('/');
     const lastmod = gitLastmodIsoDate(root, relFile, FALLBACK_LASTMOD);
 
-    let loc: string | null = meta.canonical;
-    if (!loc) {
-      loc = defaultLocFromFile(root, filePath);
-    }
+    let loc: string | null =
+      flatLegacyBlogSitemapLoc(root, filePath) ?? meta.canonical ?? defaultLocFromFile(root, filePath);
     if (!loc) continue;
 
     const deployFile = resolveDeployFile(root, loc);
