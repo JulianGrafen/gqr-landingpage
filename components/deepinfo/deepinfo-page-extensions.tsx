@@ -13,6 +13,7 @@ import {
   UNTERWEISUNG_VORLAGE_STRIKING,
 } from '@/config/seo/striking-distance-2026-12-07';
 import { WISSEN_ONLINE_ERSTELLEN_STRIKING } from '@/config/seo/striking-distance-2026-11-30';
+import { KATASTER_WAS_MUSS_REIN_STRIKING } from '@/config/seo/striking-distance-2026-12-14';
 
 /**
  * Seitenspezifische Erweiterungen der generischen Deepinfo-Vorlage (Single Responsibility:
@@ -53,7 +54,12 @@ const SUBSTITUTIONS_MID_CTA = {
 } as const;
 
 export const DEEPINFO_PAGE_EXTENSIONS: Partial<Record<DeepinfoSlug, Partial<DeepinfoPageExtension>>> = {
-  'gefahrstoffkataster-was-muss-rein': buildArticleCroExtension(KATASTER_PFLICHTFELDER_ARTICLE_CRO),
+  'gefahrstoffkataster-was-muss-rein': {
+    ...buildArticleCroExtension(KATASTER_PFLICHTFELDER_ARTICLE_CRO),
+    sectionsBeforeComparison: (
+      <StrikingDistanceMidPageCta copy={KATASTER_WAS_MUSS_REIN_STRIKING.midPageCta} variant="wissen" />
+    ),
+  },
   'gefahrstoffunterweisung-vorlage': {
     sectionsBeforeComparison: <StrikingDistanceMidPageCta copy={UNTERWEISUNG_MID_CTA} variant="wissen" />,
   },

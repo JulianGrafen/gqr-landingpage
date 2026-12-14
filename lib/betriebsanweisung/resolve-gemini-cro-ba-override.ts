@@ -16,6 +16,10 @@ import {
   GEMINI_CRO_BA_OVERRIDES_2026_12_07,
   GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_07,
 } from '@/config/seo/gemini-cro-2026-12-07';
+import {
+  GEMINI_CRO_BA_OVERRIDES_2026_12_14,
+  GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_14,
+} from '@/config/seo/gemini-cro-2026-12-14';
 import { fitDescription, fitTitle } from '@/lib/seo/buildMetadata';
 
 export type ResolvedBetriebsanweisungGeminiCroOverride = GeminiCroBetriebsanweisungOverride &
@@ -27,7 +31,9 @@ export function getBetriebsanweisungGeminiCroOverride(
   const legacy = GEMINI_CRO_BA_OVERRIDES[slug];
   const page = GEMINI_CRO_BA_OVERRIDES_2026_11_27[slug];
   const linksOnly =
-    GEMINI_CRO_BA_OVERRIDES_2026_12_07[slug] ?? GEMINI_CRO_BA_OVERRIDES_2026_11_30[slug];
+    GEMINI_CRO_BA_OVERRIDES_2026_12_14[slug] ??
+    GEMINI_CRO_BA_OVERRIDES_2026_12_07[slug] ??
+    GEMINI_CRO_BA_OVERRIDES_2026_11_30[slug];
   if (!legacy && !page && !linksOnly) return undefined;
   return { ...legacy, ...page, ...linksOnly } as ResolvedBetriebsanweisungGeminiCroOverride;
 }
@@ -36,7 +42,9 @@ function resolveGeminiCroTitleCandidates(
   slug: HazardousSubstanceSlug,
 ): readonly string[] | undefined {
   const serpOnly =
-    GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_07[slug] ?? GEMINI_CRO_BA_SERP_OVERRIDES_2026_11_30[slug];
+    GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_14[slug] ??
+    GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_07[slug] ??
+    GEMINI_CRO_BA_SERP_OVERRIDES_2026_11_30[slug];
   if (serpOnly?.titleCandidates.length) return serpOnly.titleCandidates;
   const page = GEMINI_CRO_BA_OVERRIDES_2026_11_27[slug];
   if (page?.titleCandidates.length) return page.titleCandidates;
@@ -55,6 +63,7 @@ export function resolveBetriebsanweisungGeminiCroDescription(
   slug: HazardousSubstanceSeoEntry['slug'] | HazardousSubstanceSlug,
 ): string | undefined {
   const serpOnly =
+    GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_14[slug as HazardousSubstanceSlug] ??
     GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_07[slug as HazardousSubstanceSlug] ??
     GEMINI_CRO_BA_SERP_OVERRIDES_2026_11_30[slug as HazardousSubstanceSlug];
   if (!serpOnly?.descriptionCandidates.length) return undefined;

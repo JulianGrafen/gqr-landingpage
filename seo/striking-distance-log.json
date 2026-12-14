@@ -1,7 +1,7 @@
 {
-  "campaignDate": "2026-12-07",
-  "gscPeriod": "2026-11-07 bis 2026-12-04",
-  "pullRequest": "https://github.com/JulianGrafen/gqr-landingpage/pull/68",
+  "campaignDate": "2026-12-14",
+  "gscPeriod": "2026-11-14 bis 2026-12-11",
+  "pullRequest": "https://github.com/JulianGrafen/gqr-landingpage/pull/71",
   "pages": [
     {
       "url": "/loesungen/kfz-werkstatt/",
@@ -401,6 +401,36 @@
       "bucket": "link-spender",
       "optimized": true,
       "notes": "Nur interne Links, SERP unverändert"
+    },
+    {
+      "url": "/betriebsanweisung/bremsenreiniger-trgs-555/",
+      "source": "striking-distance",
+      "campaignDate": "2026-12-14",
+      "gscPeriod": "2026-11-14 bis 2026-12-11",
+      "baseline": { "position": 7.0, "impressions": 18, "ctrPercent": 0 },
+      "previousTitle": "Betriebsanweisung Bremsenreiniger (TRGS 555): Muster & PDF",
+      "newTitle": "Betriebsanweisung Bremsenreiniger TRGS 555: Kfz Muster SDB",
+      "optimized": true
+    },
+    {
+      "url": "/wissen/gefahrstoffkataster-was-muss-rein/",
+      "source": "striking-distance",
+      "campaignDate": "2026-12-14",
+      "gscPeriod": "2026-11-14 bis 2026-12-11",
+      "baseline": { "position": 14.4, "impressions": 7, "ctrPercent": 0 },
+      "previousTitle": "Gefahrstoffkataster — was muss rein? Pflichtfelder und Praxis-Check",
+      "newTitle": "Gefahrstoffkataster was muss rein: Pflichtfelder Praxis",
+      "optimized": true
+    },
+    {
+      "url": "/betriebsanweisung/ammoniumbifluorid-trgs-555/",
+      "source": "striking-distance",
+      "campaignDate": "2026-12-14",
+      "gscPeriod": "2026-11-14 bis 2026-12-11",
+      "baseline": { "position": 10.4, "impressions": 5, "ctrPercent": 0 },
+      "previousTitle": "Betriebsanweisung Ammoniumbifluorid (TRGS 555): Muster & PDF",
+      "newTitle": "Betriebsanweisung Ammoniumbifluorid TRGS 555: Muster SDB",
+      "optimized": true
     }
   ],
   "skipped": [
@@ -442,7 +472,14 @@
     { "url": "/wissen/gefahrstoffverzeichnis-online-erstellen/", "reason": "in den letzten 21 Tagen optimiert" },
     { "url": "/wissen/gefahrstoffmanagement-software/", "reason": "in den letzten 21 Tagen optimiert" },
     { "url": "/loesungen/geruestbau/", "reason": "in den letzten 21 Tagen optimiert" },
-    { "url": "/betriebsanweisung/ammoniumbifluorid-trgs-555/", "reason": "Top-8-Limit (10,8/5/0 %)" },
-    { "url": "/betriebsanweisung/holzschutzmittel-trgs-555/", "reason": "Top-8-Limit (5,2/5/0 %)" }
+    { "url": "/betriebsanweisung/holzschutzmittel-trgs-555/", "reason": "Top-8-Limit (5,2/5/0 %)" },
+    {
+      "url": "/gefahrstoff-software-sicherheitsfachkraft-selbst%C3%A4ndig/",
+      "reason": "Umlaut-URL ist Redirect-Stub auf /gefahrstoff-software-sicherheitsfachkraft-selbststaendig/ (2026-12-07 optimiert)"
+    },
+    { "url": "/loesungen/shk-betrieb/", "reason": "Bucket B 2026-12-14: im Log < 21 Tage" },
+    { "url": "/wissen/", "reason": "Bucket B 2026-12-14: im Log < 21 Tage" },
+    { "url": "/blog/kfz-werkstatt-gefahrstoff-blog.html", "reason": "Bucket B 2026-12-14: im Log < 21 Tage" },
+    { "url": "/betriebsanweisung/ultraschallreinigungsmittel-trgs-555/", "reason": "Bucket B 2026-12-14: im Log < 21 Tage (nur Links)" }
   ]
 }
