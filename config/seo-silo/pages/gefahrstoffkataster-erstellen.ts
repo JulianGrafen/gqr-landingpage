@@ -32,6 +32,10 @@ export const KATASTER_ERSTELLEN_STEPS: SeoSiloStep[] = [
  'Auf Basis des Verzeichnisses bewerten Sie Exposition, Mengen, Verwendungsart, Schutzmaßnahmen und Substitution. Das Verzeichnis allein ist keine GB — aber ohne aktuelles Verzeichnis ist die GB nicht belastbar.',
  gqrHint:
  'Strukturierte Stoffdaten aus dem Kataster als GB-Grundlage — weniger Excel-Fragmente, klarer Sicherheitsdatenblatt-Bezug.',
+ relatedLink: {
+ href: '/wissen/substitutionspruefung-vorlage/',
+ label: 'Substitutionsprüfung nach TRGS 600: Vorlage zum Ausfüllen',
+ },
  },
  {
  id: 'lagerung',
@@ -42,6 +46,10 @@ export const KATASTER_ERSTELLEN_STEPS: SeoSiloStep[] = [
  'Lagerklassen zuordnen und Zusammenlagerung prüfen. Konflikte zwischen Stoffen im selben Regal sind ein häufiger Mangel bei Feuerwehr- und Umweltbegehungen — Excel erkennt sie nicht zuverlässig.',
  gqrHint:
  'Hinweise zu Lagerkonflikten pro Lagerort mit Regeltext — statt manueller Matrix.',
+ relatedLink: {
+ href: '/trgs-510-zusammenlagerungs-check/',
+ label: 'Zusammenlagerung nach TRGS 510 kostenlos prüfen',
+ },
  },
  {
  id: 'ba',
@@ -70,9 +78,9 @@ export const KATASTER_ERSTELLEN_SILO_CONFIG: SeoSiloPageConfig = {
  path: KATASTER_ERSTELLEN_SILO_PATH,
  intent: 'how-to-guide',
  seo: {
- title: 'Gefahrstoffkataster erstellen: § 6, TRGS 510 & 555 | GQR',
+ title: 'Gefahrstoffkataster erstellen & anlegen: 6 Schritte (2026)',
  description:
- 'Gefahrstoffkataster erstellen: Verzeichnis nach § 6 GefStoffV, Lagerung TRGS 510 und BA-Entwurf TRGS 555. Schrittfolge mit Livetest-SDB auf der Startseite.',
+ 'Gefahrstoffkataster anlegen in 6 Schritten: Verzeichnis nach § 6 GefStoffV, Gefährdungsbeurteilung, Lagerung nach TRGS 510, BA und Unterweisung.',
  ogImageAlt:
  'Gefahrstoffkataster erstellen — Schrittfolge von Verzeichnis bis Unterweisung mit Gefahrstoff-QR',
  canonicalPath: KATASTER_ERSTELLEN_SILO_PATH,

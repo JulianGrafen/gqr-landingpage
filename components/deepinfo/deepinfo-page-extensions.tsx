@@ -46,8 +46,8 @@ const WISSEN_KFZ_MID_CTA = {
 const UNTERWEISUNG_MID_CTA = UNTERWEISUNG_VORLAGE_STRIKING.midPageCta;
 
 const SUBSTITUTIONS_MID_CTA = {
-  headline: 'Substitutionsprüfung mit belastbaren SDB-Daten vorbereiten',
-  body: 'Laden Sie ein Sicherheitsdatenblatt in den Livetest und prüfen Sie den KI-gestützten Entwurf als Grundlage für Ihre dokumentierte Abwägung. Die fachliche Freigabe bleibt beim Arbeitgeber.',
+  headline: 'Verzeichnis, Sicherheitsdatenblätter und Prüfungen an einem Ort',
+  body: 'Gefahrstoff-QR verwaltet Gefahrstoffverzeichnis, SDB-Versionen und Ihre Dokumentation zentral. Laden Sie ein Sicherheitsdatenblatt in den Livetest und prüfen Sie den KI-gestützten Entwurf als Grundlage für die Abwägung. Die fachliche Freigabe bleibt beim Arbeitgeber.',
   primaryLabel: 'Zur Dropzone auf der Startseite',
   secondaryLabel: 'SiFa Multi-Mandant Preise',
   secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,

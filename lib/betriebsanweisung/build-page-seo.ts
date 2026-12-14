@@ -1,6 +1,9 @@
 import {
   BA_OG_IMAGE_ALT,
   BA_SERP_DESCRIPTION_CANDIDATES,
+  BA_SERP_FROZEN_DESCRIPTION_CANDIDATES,
+  BA_SERP_FROZEN_SLUGS,
+  BA_SERP_FROZEN_TITLE_CANDIDATES,
   BA_SERP_TITLE_CANDIDATES,
 } from '@/config/betriebsanweisung/serp-snippet';
 import type { HazardousSubstanceSeoEntry } from '@/config/betriebsanweisung/types';
@@ -31,7 +34,8 @@ export function buildBetriebsanweisungPath(entry: HazardousSubstanceSeoEntry): `
 export function buildBetriebsanweisungTitle(entry: HazardousSubstanceSeoEntry): string {
   const geminiTitle = resolveBetriebsanweisungGeminiCroTitle(entry.slug);
   if (geminiTitle) return geminiTitle;
-  return fitTitle(BA_SERP_TITLE_CANDIDATES.map((candidate) => candidate(entry.substanceName)));
+  const candidates = BA_SERP_FROZEN_SLUGS.has(entry.slug) ? BA_SERP_FROZEN_TITLE_CANDIDATES : BA_SERP_TITLE_CANDIDATES;
+  return fitTitle(candidates.map((candidate) => candidate(entry.substanceName)));
 }
 
 /**
@@ -41,7 +45,10 @@ export function buildBetriebsanweisungTitle(entry: HazardousSubstanceSeoEntry): 
 export function buildBetriebsanweisungMetaDescription(entry: HazardousSubstanceSeoEntry): string {
   const geminiDescription = resolveBetriebsanweisungGeminiCroDescription(entry.slug);
   if (geminiDescription) return geminiDescription;
-  return fitDescription(BA_SERP_DESCRIPTION_CANDIDATES.map((candidate) => candidate(entry.substanceName)));
+  const candidates = BA_SERP_FROZEN_SLUGS.has(entry.slug)
+    ? BA_SERP_FROZEN_DESCRIPTION_CANDIDATES
+    : BA_SERP_DESCRIPTION_CANDIDATES;
+  return fitDescription(candidates.map((candidate) => candidate(entry.substanceName)));
 }
 
 /** Eingabe für `buildMetadata` — Title, Description und Canonical aus einer Quelle. */

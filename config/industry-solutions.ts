@@ -117,9 +117,9 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  // - diese Seite: kommerzieller Intent „Gefahrstoff-Software / Lösung Kfz“
  // - /wissen/gefahrstoffverzeichnis-muster-kfz-werkstatt/: informatorischer Muster-/Pflicht-Check,
  //   verlinkt per InternalSolutionBanner oben und unten hierher.
- metaTitle: 'Gefahrstoff-Software Kfz-Werkstatt: Kataster & QR-Codes',
+ metaTitle: 'Gefahrstoff-Software für Kfz-Werkstätten: Kostenlos testen',
  metaDescription:
- 'Schluss mit Excel-Chaos in der Werkstatt: Sicherheitsdatenblätter für Bremsenreiniger, Öle & Lacke per PDF einlesen und QR-Codes an den Schrank hängen.',
+ 'Software für Kfz-Werkstätten: SDB von Bremsenreiniger und Öl hochladen, Verzeichnis und Betriebsanweisungen prüfen, QR-Codes anbringen. Kostenlos testen.',
  staticHero: {
  eyebrow: 'Gefahrstoff-Software für Kfz-Werkstätten',
  headline: 'Gefahrstoff­kataster, Betriebs­anweisungen & QR-Codes',
@@ -236,7 +236,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  handwerkAbsatz:
  'Werkstätten arbeiten oft mit vielen Herstellern und schnellen Produktwechseln. Wenn Sicherheitsdatenblätter nicht zeitnah in Verzeichnis und betriebliche Unterweisung einfließen, entstehen Lücken bei Prüfungen. KI-gestützte Extraktion aus dem PDF reduziert den manuellen Aufwand bei H- und P-Sätzen sowie Schutzmaßnahmen.',
  brancheGenitiv: 'Werkstatt',
- blogPostHref: '/blog/kfz-gefahrstoff-excel/',
+ blogPostHref: '/wissen/gefahrstoffverzeichnis-muster-kfz-werkstatt/',
  showSdbPreview: true,
  },
  schreinerei: {

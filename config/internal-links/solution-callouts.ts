@@ -95,22 +95,6 @@ export const KFZ_BETRIEBSANWEISUNG_CALLOUTS: Partial<Record<HazardousSubstanceSl
 
 /** Redaktionelle Seiten (Blog, Wissen), adressiert über ihren kanonischen Pfad. */
 export const EDITORIAL_SOLUTION_CALLOUTS: Readonly<Record<string, SolutionCalloutDefinition>> = {
-  '/blog/kfz-gefahrstoff-excel/': {
-    targetIndustry: KFZ,
-    rendering: 'static-html',
-    slots: {
-      primary: {
-        eyebrow: KFZ_EYEBROW,
-        body: 'Statt Excel-Vorlage: Sicherheitsdatenblätter hochladen, KI-gestützte Entwürfe für Verzeichnis und Betriebsanweisungen prüfen und QR-Codes an Schrank und Hebebühne anbringen.',
-        anchorText: 'Excel ablösen: Gefahrstoffkataster & QR-Codes für die Kfz-Werkstatt',
-      },
-      closing: {
-        eyebrow: KFZ_EYEBROW,
-        body: 'Bremsenreiniger, Öle, Frostschutz und Batteriesäure in einem Kataster nach § 6 GefStoffV, mit Betriebsanweisungen nach TRGS 555 am Arbeitsplatz.',
-        anchorText: 'Komplettes Gefahrstoffkataster & QR-Codes für die Kfz-Werkstatt erstellen',
-      },
-    },
-  },
   '/wissen/gefahrstoffverzeichnis-muster-kfz-werkstatt/': {
     targetIndustry: KFZ,
     rendering: 'next',

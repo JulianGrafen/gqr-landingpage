@@ -16,6 +16,8 @@ export type StaticRedirect = {
 };
 
 const BLOG_INDEX = '/blog/' as const;
+const KFZ_SOLUTION_PAGE = '/loesungen/kfz-werkstatt/' as const;
+const KFZ_MUSTER_PAGE = '/wissen/gefahrstoffverzeichnis-muster-kfz-werkstatt/' as const;
 
 /** Alte Umlaut-URL der SiFa-Landingpage (Ziel: ASCII-Slug). */
 export const SIFA_SELBSTSTAENDIG_LEGACY_DIR = 'gefahrstoff-software-sicherheitsfachkraft-selbstständig';
@@ -58,6 +60,23 @@ export const STATIC_REDIRECTS: readonly StaticRedirect[] = [
     sourceFile: 'blog/2026-01-11-sturm-frost-starkregen-sonderpruefung.html',
     target: BLOG_INDEX,
     label: 'Gefahrstoff-Blog',
+  },
+
+  // KFZ-Blogartikel: kommerzielle Absicht → Lösungsseite, Muster/Excel-Absicht → Wissensseite (GSC-Audit 12/2026).
+  {
+    sourceFile: 'blog/kfz-werkstatt-gefahrstoff-blog.html',
+    target: KFZ_SOLUTION_PAGE,
+    label: 'Gefahrstoffmanagement für Kfz-Werkstätten',
+  },
+  {
+    sourceFile: 'blog/kfz-werkstatt-gefahrstoff-blog/index.html',
+    target: KFZ_SOLUTION_PAGE,
+    label: 'Gefahrstoffmanagement für Kfz-Werkstätten',
+  },
+  {
+    sourceFile: 'blog/kfz-gefahrstoff-excel/index.html',
+    target: KFZ_MUSTER_PAGE,
+    label: 'Gefahrstoffverzeichnis Muster für Kfz-Werkstätten',
   },
 
   // SiFa-Landingpage: Umlaut-URL → ASCII-URL.

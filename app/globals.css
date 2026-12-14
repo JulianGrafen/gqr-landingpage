@@ -923,6 +923,159 @@
     }
   }
 
+  /* Druckbare Formular-Vorlage (Wissensseiten, z. B. Substitutionsprüfung) */
+  .gqr-print-form {
+    margin: var(--space-md) 0;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-surface);
+    padding: 1.25rem;
+  }
+
+  .gqr-print-form__title {
+    margin: 0;
+    font-size: var(--text-lg);
+    font-weight: 800;
+    color: var(--color-text);
+  }
+
+  .gqr-print-form__intro,
+  .gqr-print-form__hint,
+  .gqr-print-form__footnote {
+    margin: 0.35rem 0 0;
+    font-size: var(--text-xs);
+    color: var(--color-muted);
+  }
+
+  .gqr-print-form__section {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .gqr-print-form__section-title {
+    margin: 0 0 0.5rem;
+    font-size: var(--text-sm);
+    font-weight: 700;
+    color: var(--color-text);
+  }
+
+  .gqr-print-form__field {
+    margin: 0.75rem 0 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+
+  .gqr-print-form__label {
+    display: block;
+    padding: 0;
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+  }
+
+  .gqr-print-form__input {
+    display: block;
+    width: 100%;
+    margin-top: 0.35rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    font-size: var(--text-sm);
+    resize: vertical;
+  }
+
+  .gqr-print-form__input:focus {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 1px;
+  }
+
+  .gqr-print-form__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin-top: 0.35rem;
+  }
+
+  .gqr-print-form__option {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: var(--text-sm);
+    color: var(--color-text);
+    cursor: pointer;
+  }
+
+  .gqr-print-form__option input {
+    accent-color: var(--color-accent);
+  }
+
+  .gqr-print-form__footnote {
+    margin-top: 1.25rem;
+  }
+
+  .gqr-print-form__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    align-items: center;
+    margin-top: 1.25rem;
+  }
+
+  .gqr-print-form__reset {
+    background: none;
+    border: 0;
+    padding: 0;
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  @media print {
+    /* PrintTemplateButton: nur das markierte Formular drucken (Vorfahren bleiben als Rahmen sichtbar). */
+    html.gqr-print-scoped body *:not(:has(.gqr-print-target)):not(.gqr-print-target):not(.gqr-print-target *) {
+      display: none !important;
+    }
+
+    .gqr-print-form {
+      margin: 0;
+      border: 0;
+      padding: 0;
+      background: #fff;
+      color: #000;
+    }
+
+    .gqr-print-form__title,
+    .gqr-print-form__section-title,
+    .gqr-print-form__label,
+    .gqr-print-form__option,
+    .gqr-print-form__intro,
+    .gqr-print-form__hint,
+    .gqr-print-form__footnote {
+      color: #111;
+    }
+
+    .gqr-print-form__section {
+      border-top-color: #ccc;
+      break-inside: avoid;
+    }
+
+    .gqr-print-form__input {
+      background: #fff;
+      border-color: #999;
+      color: #000;
+      resize: none;
+    }
+
+    .gqr-print-form__actions {
+      display: none !important;
+    }
+  }
+
   .gqr-post-section {
     margin-top: var(--space-lg);
     padding-top: var(--space-lg);

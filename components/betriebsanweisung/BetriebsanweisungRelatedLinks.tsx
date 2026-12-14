@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { BA_CONTAINER, BA_PROSE } from '@/components/betriebsanweisung/ba-page-layout';
+import { BA_STORAGE_CHECK_LINK } from '@/config/betriebsanweisung/industry-slug-mapping';
 import type { HazardousSubstanceSeoEntry } from '@/config/betriebsanweisung/types';
 import type { IndustrySolution } from '@/config/industry-solutions';
 
@@ -9,7 +10,7 @@ type Props = {
   industrySolutions: readonly IndustrySolution[];
 };
 
-/** Interne Verlinkung: Stoffe mit ähnlichen Einsatzbranchen + passende Branchenlösungen + Hub. */
+/** Interne Verlinkung: ähnliche Stoffe, TRGS-510-Check, passende Branchenlösungen und Hub. */
 export function BetriebsanweisungRelatedLinks({ substanceName, relatedEntries, industrySolutions }: Props) {
   return (
     <section
@@ -36,6 +37,17 @@ export function BetriebsanweisungRelatedLinks({ substanceName, relatedEntries, i
               </li>
             ))}
           </ul>
+        </div>
+
+        <div className={`${BA_PROSE} space-y-2 border-t border-white/[0.07] pt-10`}>
+          <h3 className="m-0 text-base font-bold text-[#f0f6ff] sm:text-lg">Lagerung nach TRGS 510</h3>
+          <p className="m-0 text-sm leading-relaxed text-[#8fa4c0]">{BA_STORAGE_CHECK_LINK.description}</p>
+          <Link
+            href={BA_STORAGE_CHECK_LINK.href}
+            className="inline-block text-sm font-semibold text-[#ff6b35] no-underline hover:underline"
+          >
+            {BA_STORAGE_CHECK_LINK.label(substanceName)} →
+          </Link>
         </div>
 
         {industrySolutions.length > 0 ? (

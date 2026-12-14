@@ -48,3 +48,23 @@ export interface DeepinfoPage {
   meta: DeepinfoPageMeta;
   mdxSource: string;
 }
+
+/** Druckbare Browser-Vorlage (Formularfelder) auf Wissensseiten. */
+export type PrintableTemplateField =
+  | { kind: 'text' | 'date'; id: string; label: string; hint?: string }
+  | { kind: 'textarea'; id: string; label: string; hint?: string; rows?: number }
+  | { kind: 'checkboxes' | 'radio'; id: string; label: string; hint?: string; options: readonly string[] };
+
+export type PrintableTemplateSection = {
+  id: string;
+  title: string;
+  fields: readonly PrintableTemplateField[];
+};
+
+export type PrintableTemplate = {
+  id: string;
+  title: string;
+  intro: string;
+  sections: readonly PrintableTemplateSection[];
+  footnote: string;
+};

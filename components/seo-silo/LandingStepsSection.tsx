@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { SeoSiloStep } from '@/config/seo-silo/types';
 
 type LandingStepsSectionProps = {
@@ -53,6 +54,14 @@ export function LandingStepsSection({
                     <span className="font-semibold text-gqr-trust">Mit GQR: </span>
                     {step.gqrHint}
                   </p>
+                ) : null}
+                {step.relatedLink ? (
+                  <Link
+                    href={step.relatedLink.href}
+                    className="mt-3 inline-block text-sm font-semibold text-gqr-accent no-underline hover:underline"
+                  >
+                    {step.relatedLink.label} →
+                  </Link>
                 ) : null}
               </div>
             </li>

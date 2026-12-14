@@ -1,6 +1,7 @@
 import type { MDXComponents } from 'mdx/types';
 import type { ReactNode } from 'react';
 import { ExpertCallout } from '@/components/expert-blog/ExpertCallout';
+import { SubstitutionPruefungVorlage } from '@/components/deepinfo/PrintableTemplateForm';
 import { UnterweisungVorlagePrintChecklist } from '@/components/deepinfo/UnterweisungVorlagePrintChecklist';
 
 function DarkCallout({ title, children }: { title: string; children: ReactNode }) {
@@ -15,4 +16,5 @@ function DarkCallout({ title, children }: { title: string; children: ReactNode }
 export const deepinfoMdxComponents: MDXComponents = {
   Callout: DarkCallout,
   UnterweisungVorlagePrintChecklist,
+  SubstitutionPruefungVorlage,
 };

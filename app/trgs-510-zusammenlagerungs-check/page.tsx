@@ -5,6 +5,7 @@ import { Trgs510AudienceCards } from '@/components/trgs510/Trgs510AudienceCards'
 import { Trgs510CheckTool } from '@/components/trgs510/Trgs510CheckTool';
 import { CeoGeminiClickPageMidCta } from '@/components/marketing/CeoGeminiClickPageMidCta';
 import { Trgs510FaqItems } from '@/components/trgs510/Trgs510FaqItems';
+import { Trgs510UsageGuide } from '@/components/trgs510/Trgs510UsageGuide';
 import { CEO_GEMINI_TRGS510_PRE_TOOL_CTA } from '@/config/seo/ceo-gemini-cta-2026-11-27';
 import { TRGS510_SEO_FAQ } from '@/config/trgs510/trgs510-seo-faq';
 import { SITE_URL } from '@/config/site-seo';
@@ -13,12 +14,12 @@ import { buildTrgs510PageSchemas } from '@/lib/trgs510/build-trgs510-page-schema
 const PAGE_PATH = '/trgs-510-zusammenlagerungs-check/';
 const canonical = `${SITE_URL}${PAGE_PATH}`;
 
-const SEO_TITLE = 'TRGS 510 Zusammenlagerungs-Check: Lagerklassen prüfen';
+const SEO_TITLE = 'TRGS 510 Zusammenlagerung prüfen: Kostenloser Online-Check';
 const SEO_DESCRIPTION =
-  'TRGS 510 Zusammenlagerung Tabelle interaktiv prüfen: Lagerklassen auswählen, Ampel-Ergebnis erhalten und den Check mit Gefahrstoff-QR automatisieren.';
+  'Zwei Lagerklassen wählen und sofort sehen, ob die Zusammenlagerung nach TRGS 510 erlaubt, eingeschränkt oder separat nötig ist. Kostenlos, ohne Login.';
 
 export const metadata: Metadata = {
-  title: SEO_TITLE,
+  title: { absolute: SEO_TITLE },
   description: SEO_DESCRIPTION,
   alternates: { canonical },
   openGraph: {
@@ -94,6 +95,7 @@ export default function Trgs510ZusammenlagerungsCheckPage() {
         >
           <div className="mx-auto max-w-5xl">
             <Trgs510CheckTool />
+            <Trgs510UsageGuide />
             <Trgs510AudienceCards />
           </div>
         </section>

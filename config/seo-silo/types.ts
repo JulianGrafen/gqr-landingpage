@@ -34,6 +34,8 @@ export interface SeoSiloStep {
   description: string;
   regulatoryRef?: string;
   gqrHint?: string;
+  /** Optionaler Vertiefungslink auf eine interne Ratgeber- oder Tool-Seite. */
+  relatedLink?: { href: `/${string}`; label: string };
 }
 
 /** Hero-Bereich */

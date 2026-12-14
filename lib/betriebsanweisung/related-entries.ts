@@ -1,4 +1,5 @@
 import { INDUSTRY_SOLUTION_KEYWORDS } from '@/config/betriebsanweisung/industry-solution-keywords';
+import { BA_INDUSTRY_SLUG_MAPPING } from '@/config/betriebsanweisung/industry-slug-mapping';
 import type { HazardousSubstanceSeoEntry } from '@/config/betriebsanweisung/types';
 import { getAllIndustries, type IndustrySolution } from '@/config/industry-solutions';
 
@@ -44,12 +45,25 @@ export function findRelatedEntries(
     .map(({ candidate }) => candidate);
 }
 
-/** Branchen-Landingpages, die zu den typischen Einsatzbranchen des Stoffs passen. */
+function isExplicitlyMapped(industry: IndustrySolution, entry: HazardousSubstanceSeoEntry): boolean {
+  const mappedSlugs: readonly string[] = BA_INDUSTRY_SLUG_MAPPING[industry.slug] ?? [];
+  return mappedSlugs.includes(entry.slug);
+}
+
+/**
+ * Branchen-Landingpages zum Stoff: explizit gemappte Branchen zuerst,
+ * danach Treffer über die typischen Einsatzbranchen (Stichwort-Zuordnung).
+ */
 export function findMatchingIndustrySolutions(entry: HazardousSubstanceSeoEntry): IndustrySolution[] {
   const labels = entry.typicalIndustries.map((label) => label.toLowerCase());
-  return getAllIndustries().filter((industry) =>
-    INDUSTRY_SOLUTION_KEYWORDS[industry.slug].some((keyword) =>
-      labels.some((label) => label.includes(keyword)),
-    ),
+  const industries = getAllIndustries();
+  const mapped = industries.filter((industry) => isExplicitlyMapped(industry, entry));
+  const byKeyword = industries.filter(
+    (industry) =>
+      !isExplicitlyMapped(industry, entry) &&
+      INDUSTRY_SOLUTION_KEYWORDS[industry.slug].some((keyword) =>
+        labels.some((label) => label.includes(keyword)),
+      ),
   );
+  return [...mapped, ...byKeyword];
 }

@@ -39,9 +39,9 @@ export const FOOTER_RESOURCE_LINKS = [
 
 export const FOOTER_LEGAL_LINKS: readonly FooterLink[] = [
   ...toFooterLinks(getDecisionPagesForFooterColumn('legal')),
-  { label: 'Impressum', href: '/impressum' },
-  { label: 'Datenschutz', href: '/datenschutz' },
-  { label: 'AGB', href: '/agb' },
+  { label: 'Impressum', href: '/impressum/' },
+  { label: 'Datenschutz', href: '/datenschutz/' },
+  { label: 'AGB', href: '/agb/' },
 ];
 
 export const FOOTER_INDUSTRY_LINKS = [
