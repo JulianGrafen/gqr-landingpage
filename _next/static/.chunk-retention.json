@@ -1,6 +1,8 @@
 {
   "9HTCc87-M2leKlEhcTa2b/_buildManifest.js": "2026-12-11",
   "9HTCc87-M2leKlEhcTa2b/_ssgManifest.js": "2026-12-11",
+  "CfWzTbTnCL7DIJUWGNqIb/_buildManifest.js": "2026-12-14",
+  "CfWzTbTnCL7DIJUWGNqIb/_ssgManifest.js": "2026-12-14",
   "chunks/117-d5c442e9e55b2c07.js": "2026-12-14",
   "chunks/261.b3f0b27ba314758a.js": "2026-12-14",
   "chunks/346-3e7614761651cd0f.js": "2026-12-14",
@@ -56,6 +58,7 @@
   "chunks/app/trgs-510-zusammenlagerungs-check/page-5cfa316dbd7c4708.js": "2026-12-14",
   "chunks/app/wissen/[slug]/page-22517a3e988a7d0b.js": "2026-12-14",
   "chunks/app/wissen/[slug]/page-dd56264871d25e56.js": "2026-12-14",
+  "chunks/app/wissen/[slug]/page-dfc946c25f27f60e.js": "2026-12-14",
   "chunks/app/wissen/gefahrstoffkataster-erstellen/page-4ba8edeb268c534e.js": "2026-12-14",
   "chunks/app/wissen/gefahrstoffkataster-erstellen/page-a292b4916a66a880.js": "2026-12-14",
   "chunks/app/wissen/page-01f30ec54083d0a6.js": "2026-12-14",
@@ -78,5 +81,7 @@
   "OYYGiWu4aVdfDCyt1iDXD/_buildManifest.js": "2026-12-14",
   "OYYGiWu4aVdfDCyt1iDXD/_ssgManifest.js": "2026-12-14",
   "sBOrtmp99J_xzPrRQOEqu/_buildManifest.js": "2026-12-10",
-  "sBOrtmp99J_xzPrRQOEqu/_ssgManifest.js": "2026-12-10"
+  "sBOrtmp99J_xzPrRQOEqu/_ssgManifest.js": "2026-12-10",
+  "zfu5S1pqpI6jIPAlMbSdZ/_buildManifest.js": "2026-12-14",
+  "zfu5S1pqpI6jIPAlMbSdZ/_ssgManifest.js": "2026-12-14"
 }
