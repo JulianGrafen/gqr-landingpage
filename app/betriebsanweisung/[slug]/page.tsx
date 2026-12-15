@@ -162,7 +162,6 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
         ) : null}
 
         <BetriebsanweisungRelatedLinks
-          slug={entry.slug as HazardousSubstanceSlug}
           substanceName={entry.substanceName}
           relatedEntries={relatedEntries}
           industrySolutions={industrySolutions}

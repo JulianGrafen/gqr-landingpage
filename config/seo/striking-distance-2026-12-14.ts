@@ -5,12 +5,6 @@ import type { BetriebsanweisungStrikingSeoOverride } from '@/config/seo/striking
 export const STRIKING_DISTANCE_CAMPAIGN_DATE = '2026-12-14' as const;
 export const STRIKING_DISTANCE_GSC_PERIOD = '2026-11-14 bis 2026-12-11' as const;
 
-/** Bucket A: keine internen Links auf den TRGS-510-Checker (Vorgabe). */
-export const BETRIEBSANWEISUNG_SLUGS_WITHOUT_TRGS510_CHECK_LINK = [
-  'bremsenreiniger-trgs-555',
-  'ammoniumbifluorid-trgs-555',
-] as const satisfies readonly HazardousSubstanceSlug[];
-
 export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_14: Partial<
   Record<HazardousSubstanceSlug, BetriebsanweisungStrikingSeoOverride>
 > = {
