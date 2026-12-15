@@ -28,19 +28,11 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_12_14: Partial<
         label: 'Bremsenreiniger im Kfz-Gefahrstoffverzeichnis',
       },
       { href: '/', label: 'Gefahrstoffverzeichnis und Livetest auf der Startseite' },
-      {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Sprays und Öle getrennt lagern: TRGS 510 prüfen',
-      },
     ],
   },
   'ammoniumbifluorid-trgs-555': {
     lowerThirdProseLinks: [
       { href: '/', label: 'Gefahrstoff-QR und Kataster auf der Startseite' },
-      {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Säuren und Laugen in der Lagerung prüfen',
-      },
       {
         href: '/wissen/gefahrstoffkataster-erstellen/',
         label: 'Schrittfolge Gefahrstoffkataster nach § 6 GefStoffV',
