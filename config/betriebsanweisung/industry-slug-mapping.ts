@@ -18,10 +18,3 @@ export const BA_INDUSTRY_SLUG_MAPPING: Partial<Record<IndustrySlug, readonly Haz
   ],
   'shk-betrieb': ['kaeltemittel-trgs-555', 'heizoel-el-trgs-555'],
 };
-
-/** Standard-Hinweis unter jeder Betriebsanweisung: Lagerung des Stoffs nach TRGS 510 prüfen. */
-export const BA_STORAGE_CHECK_LINK = {
-  href: '/trgs-510-zusammenlagerungs-check/',
-  label: (substanceName: string) => `Zusammenlagerung von ${substanceName} nach TRGS 510 prüfen`,
-  description: 'Lagerklassen auswählen und sofort sehen, ob Zusammenlagerung erlaubt, eingeschränkt oder nur separat möglich ist.',
-} as const;
