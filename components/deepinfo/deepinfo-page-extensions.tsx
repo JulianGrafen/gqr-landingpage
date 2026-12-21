@@ -14,6 +14,7 @@ import {
 } from '@/config/seo/striking-distance-2026-12-07';
 import { WISSEN_ONLINE_ERSTELLEN_STRIKING } from '@/config/seo/striking-distance-2026-11-30';
 import { KATASTER_WAS_MUSS_REIN_STRIKING } from '@/config/seo/striking-distance-2026-12-14';
+import { WISSEN_KFZ_MUSTER_STRIKING_2026_12_21 } from '@/config/seo/striking-distance-2026-12-21';
 
 /**
  * Seitenspezifische Erweiterungen der generischen Deepinfo-Vorlage (Single Responsibility:
@@ -34,14 +35,6 @@ export interface DeepinfoPageExtension {
   /** SoftwareApplication-JSON-LD ausgeben (Seiten des Clusters "Gefahrstoffmanagement Software"). */
   includeSoftwareApplicationSchema: boolean;
 }
-
-const WISSEN_KFZ_MID_CTA = {
-  headline: 'Gefahrstoffverzeichnis Kfz-Werkstatt digital aufsetzen',
-  body: 'Statt nur ein Muster auszufüllen: SDB-PDF hochladen, Entwurf für Verzeichnis und Betriebsanweisungen prüfen und QR-Codes an Schrank und Hebebühne planen. Kostenloser Einstieg ohne Verkaufsgespräch.',
-  primaryLabel: 'Livetest auf der Startseite öffnen',
-  secondaryLabel: 'Zur Kfz-Werkstatt-Lösung',
-  secondaryHref: '/loesungen/kfz-werkstatt/',
-} as const;
 
 const UNTERWEISUNG_MID_CTA = UNTERWEISUNG_VORLAGE_STRIKING.midPageCta;
 
@@ -73,7 +66,7 @@ export const DEEPINFO_PAGE_EXTENSIONS: Partial<Record<DeepinfoSlug, Partial<Deep
   },
   'gefahrstoffverzeichnis-muster-kfz-werkstatt': {
     sectionsBeforeComparison: (
-      <StrikingDistanceMidPageCta copy={WISSEN_KFZ_MID_CTA} variant="wissen" />
+      <StrikingDistanceMidPageCta copy={WISSEN_KFZ_MUSTER_STRIKING_2026_12_21.midPageCta} variant="wissen" />
     ),
   },
   'gefahrstoffverzeichnis-online-erstellen': {
