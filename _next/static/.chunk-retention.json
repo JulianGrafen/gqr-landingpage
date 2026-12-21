@@ -8,6 +8,7 @@
   "chunks/853-1c92b4637eb4a0b5.js": "2026-12-21",
   "chunks/853-2e36c3d270210fb0.js": "2026-12-21",
   "chunks/853-881753a4874c8b27.js": "2026-12-21",
+  "chunks/853-a87428ad9e5f7827.js": "2026-12-21",
   "chunks/853-ad11a56c3a03e14f.js": "2026-12-15",
   "chunks/933.dff5dcf5a316aea1.js": "2026-12-21",
   "chunks/950-adfe2c6e951b0303.js": "2026-12-21",
@@ -66,6 +67,7 @@
   "chunks/pages/_error-7ba65e1336b92748.js": "2026-12-21",
   "chunks/polyfills-42372ed130431b0a.js": "2026-12-21",
   "chunks/webpack-26cd0bdcf66f121e.js": "2026-12-15",
+  "chunks/webpack-ede439e65ab217f7.js": "2026-12-21",
   "chunks/webpack-f417310a95858930.js": "2026-12-21",
   "css/3eb55ad0493274fe.css": "2026-12-21",
   "css/fb8b305e45d0bbe7.css": "2026-12-21",
@@ -78,5 +80,7 @@
   "qHVRiFJTYdkDdNsEgc4Wg/_buildManifest.js": "2026-12-21",
   "qHVRiFJTYdkDdNsEgc4Wg/_ssgManifest.js": "2026-12-21",
   "QNtac6NE3ALHyKGSiM-QK/_buildManifest.js": "2026-12-21",
-  "QNtac6NE3ALHyKGSiM-QK/_ssgManifest.js": "2026-12-21"
+  "QNtac6NE3ALHyKGSiM-QK/_ssgManifest.js": "2026-12-21",
+  "Ym8Fw2kUpL0QsK3inyrZD/_buildManifest.js": "2026-12-21",
+  "Ym8Fw2kUpL0QsK3inyrZD/_ssgManifest.js": "2026-12-21"
 }

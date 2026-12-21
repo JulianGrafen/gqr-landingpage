@@ -46,10 +46,6 @@ export function GefahrstoffkatasterErstellenSiloPage() {
  <Link href="/#live-demo" className="gqr-link">
  Livetest auf der Startseite
  </Link>
- . Lagerkonflikte prüfen Sie mit dem{' '}
- <Link href="/trgs-510-zusammenlagerungs-check/" className="gqr-link">
- TRGS-510-Zusammenlagerungs-Check
- </Link>
  . Für Werkstätten bündelt die{' '}
  <Link href="/loesungen/kfz-werkstatt/" className="gqr-link">
  Kfz-Werkstatt-Lösung

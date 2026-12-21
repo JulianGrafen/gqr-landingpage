@@ -1348,7 +1348,6 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  primaryCta: { href: '/#live-demo', label: 'SDB hochladen und Entwurf prüfen' },
  heroSecondaryLinks: [
  { label: 'Startseite', href: '/' },
- { label: 'TRGS-510-Checker', href: '/trgs-510-zusammenlagerungs-check/' },
  { label: 'Gefahrstoffmanagement Software', href: '/wissen/gefahrstoffmanagement-software/' },
  ],
  heroLeadParagraphs: [

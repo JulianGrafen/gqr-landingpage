@@ -46,10 +46,6 @@ export const KATASTER_ERSTELLEN_STEPS: SeoSiloStep[] = [
  'Lagerklassen zuordnen und Zusammenlagerung prüfen. Konflikte zwischen Stoffen im selben Regal sind ein häufiger Mangel bei Feuerwehr- und Umweltbegehungen — Excel erkennt sie nicht zuverlässig.',
  gqrHint:
  'Hinweise zu Lagerkonflikten pro Lagerort mit Regeltext — statt manueller Matrix.',
- relatedLink: {
- href: '/trgs-510-zusammenlagerungs-check/',
- label: 'Zusammenlagerung nach TRGS 510 kostenlos prüfen',
- },
  },
  {
  id: 'ba',

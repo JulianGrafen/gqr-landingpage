@@ -26,9 +26,9 @@ export const WISSEN_HUB_ACTION_PANEL: readonly WissenHubActionCard[] = [
     href: HOME_LIVE_DEMO_HREF,
   },
   {
-    title: 'Lagerklassen prüfen',
-    description: 'TRGS-510-Zusammenlagerungs-Check öffnen',
-    href: '/trgs-510-zusammenlagerungs-check/',
+    title: 'Kataster Schrittfolge',
+    description: 'Gefahrstoffkataster systematisch aufbauen',
+    href: '/wissen/gefahrstoffkataster-erstellen/',
   },
   {
     title: 'Mehrere Betriebe betreuen',

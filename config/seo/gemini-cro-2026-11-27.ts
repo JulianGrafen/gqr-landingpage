@@ -54,10 +54,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_27: Partial<
     },
     lowerThirdProseLinks: [
       {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Lagerung mit Ölen und Reinigern nach TRGS 510 prüfen',
-      },
-      {
         href: '/loesungen/shk-betrieb/',
         label: 'Gefahrstoffmanagement im SHK- und Kältebetrieb',
       },

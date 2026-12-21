@@ -38,11 +38,8 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
       return (
         <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
           <p>
-            Aceton wird oft gemeinsam mit Lackierstoffen gelagert. Prüfen Sie die{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              Zusammenlagerung nach TRGS 510
-            </Link>{' '}
-            bevor Sie Entzündbare im Werkstattschrank abstellen. Das Gefahrstoffverzeichnis nach § 6 GefStoffV verknüpft
+            Aceton wird oft gemeinsam mit Lackierstoffen gelagert. Prüfen Sie die Zusammenlagerung nach TRGS 510, bevor
+            Sie Entzündbare im Werkstattschrank abstellen. Das Gefahrstoffverzeichnis nach § 6 GefStoffV verknüpft
             Mengen, Arbeitsplatz und SDB-Bezug.
           </p>
           <p>
@@ -88,13 +85,7 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             </Link>
             .
           </p>
-          <p>
-            Lagern Sie Druckgasflaschen getrennt von Entzündbaren: Hilfreich ist der{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              TRGS-510-Zusammenlagerungs-Check
-            </Link>
-            .
-          </p>
+          <p>Lagern Sie Druckgasflaschen getrennt von Entzündbaren und halten Sie die TRGS-510-Lagerklassen im Blick.</p>
         </div>
       );
     case 'kaliumpermanganat-trgs-555':
@@ -102,11 +93,7 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
         <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
           <p>
             Oxidationsmittel wie {substanceName} gehören in Gefahrstoffverzeichnis und Gefährdungsbeurteilung.
-            Zusammenlagerung prüfen Sie mit dem{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              TRGS-510-Hinweis zu Lagerklassen
-            </Link>
-            .
+            Zusammenlagerung prüfen Sie anhand der TRGS-510-Lagerklassen im Verzeichnis.
           </p>
           <p>
             Betriebsanweisungen und Verzeichnis pflegen Sie zentral über{' '}
@@ -140,11 +127,7 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             <Link href="/loesungen/kfz-werkstatt/" className={LINK_CLASS}>
               Werkstatt-Software mit Kataster und QR-Codes
             </Link>{' '}
-            sowie dem{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              Check zur Lagerung von Grundierung und Verdünnung
-            </Link>
-            .
+            inklusive TRGS-510-Hinweisen zur Lagerung von Grundierung und Verdünnung.
           </p>
           <p>
             Für alle Produkte der Werkstatt:{' '}
@@ -159,11 +142,8 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
       return (
         <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
           <p>
-            Acryllacke werden oft neben Verdünnung und Grundierung gelagert. Prüfen Sie die{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              Zusammenlagerung nach TRGS 510
-            </Link>{' '}
-            für Lackierbereiche und dokumentieren Sie Entzündbare im{' '}
+            Acryllacke werden oft neben Verdünnung und Grundierung gelagert. Prüfen Sie die Zusammenlagerung nach TRGS
+            510 für Lackierbereiche und dokumentieren Sie Entzündbare im{' '}
             <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
               Gefahrstoffverzeichnis auf der Startseite
             </a>
@@ -190,11 +170,7 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             hilft, Verzeichnis und Betriebsanweisungen zusammenzuführen.
           </p>
           <p>
-            Lagern Sie Scheuermilch getrennt von Säuren und Oxidationsmitteln:{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              TRGS-510-Lagercheck
-            </Link>{' '}
-            und{' '}
+            Lagern Sie Scheuermilch getrennt von Säuren und Oxidationsmitteln gemäß TRGS 510 und{' '}
             <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
               Livetest mit eigenem SDB
             </a>
@@ -214,11 +190,8 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             .
           </p>
           <p>
-            Bei mehreren Reinigungsstoffen prüfen Sie die{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              Lagerung nach TRGS 510
-            </Link>{' '}
-            und pflegen Betriebsanweisungen parallel im Kataster.
+            Bei mehreren Reinigungsstoffen prüfen Sie die Lagerung nach TRGS 510 und pflegen Betriebsanweisungen parallel
+            im Kataster.
           </p>
         </div>
       );
@@ -237,11 +210,7 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
               SDB-Livetest auf der Startseite
             </a>{' '}
-            und prüfen Sie die{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              Zusammenlagerung von Ölen und Entzündbaren
-            </Link>
-            .
+            und prüfen Sie die Zusammenlagerung von Ölen und Entzündbaren nach TRGS 510.
           </p>
         </div>
       );
@@ -260,11 +229,7 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
               Gefahrstoff-QR als Kataster-Software
             </a>{' '}
-            und prüfen Lagerkonflikte mit dem{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              TRGS-510-Hinweis
-            </Link>
-            .
+            und dokumentieren Lagerkonflikte mit TRGS-510-Hinweisen im Verzeichnis.
           </p>
         </div>
       );
@@ -279,11 +244,8 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             mit Verweis auf das jeweilige Sicherheitsdatenblatt.
           </p>
           <p>
-            Entzündbare im Schrank lagern Sie nur nach Prüfung im{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              TRGS-510-Zusammenlagerungs-Check
-            </Link>
-            . Den Entwurf für Verzeichnis und Betriebsanweisung starten Sie auf der{' '}
+            Entzündbare im Schrank lagern Sie nur nach Prüfung der TRGS-510-Zusammenlagerung. Den Entwurf für Verzeichnis
+            und Betriebsanweisung starten Sie auf der{' '}
             <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
               Gefahrstoff-QR-Startseite
             </a>
@@ -302,11 +264,7 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             mit SDB-Upload und TRGS-555-Entwurf zur fachlichen Prüfung.
           </p>
           <p>
-            Wer Zement neben Reinigern oder Säuren lagert, prüft die{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              Zusammenlagerung nach TRGS 510
-            </Link>
-            . In der{' '}
+            Wer Zement neben Reinigern oder Säuren lagert, prüft die Zusammenlagerung nach TRGS 510. In der{' '}
             <Link href="/loesungen/kfz-werkstatt/" className={LINK_CLASS}>
               Kfz-Werkstatt-Lösung
             </Link>{' '}
@@ -318,11 +276,8 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
       return (
         <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
           <p>
-            Toluol wird oft gemeinsam mit Lackierprodukten eingesetzt. Prüfen Sie die{' '}
-            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
-              Lagerung nach TRGS 510
-            </Link>{' '}
-            und dokumentieren Sie Entzündbare im{' '}
+            Toluol wird oft gemeinsam mit Lackierprodukten eingesetzt. Prüfen Sie die Lagerung nach TRGS 510 und
+            dokumentieren Sie Entzündbare im{' '}
             <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
               Gefahrstoffverzeichnis auf der Startseite
             </a>

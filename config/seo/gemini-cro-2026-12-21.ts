@@ -29,10 +29,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_12_21: Partial<
         label: 'Gefahrstoffkataster für Reinigungsbetriebe',
       },
       { href: '/', label: 'Livetest für Verzeichnis und Betriebsanweisungen' },
-      {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Reiniger und Säuren getrennt lagern: TRGS 510',
-      },
     ],
   },
 };
