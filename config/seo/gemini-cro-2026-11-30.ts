@@ -36,10 +36,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_30: Partial<
 > = {
   'salzsaeure-trgs-555': {
     lowerThirdProseLinks: [
-      {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Säuren und Laugen getrennt lagern: TRGS 510 prüfen',
-      },
       HOME_MARKETING_CONTEXT_LINKS.gefahrstoffverzeichnisSoftware,
       {
         href: '/loesungen/kfz-werkstatt/',

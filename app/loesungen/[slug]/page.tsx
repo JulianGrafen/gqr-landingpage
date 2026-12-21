@@ -129,13 +129,6 @@ export default function IndustryPage({ params }: PageProps) {
               <Link href="/" className="font-semibold text-teal-700 underline underline-offset-2">
                 Livetest auf der Startseite
               </Link>
-              , Lagerkonflikte prüfen Sie im{' '}
-              <Link
-                href="/trgs-510-zusammenlagerungs-check/"
-                className="font-semibold text-teal-700 underline underline-offset-2"
-              >
-                TRGS-510-Zusammenlagerungs-Check
-              </Link>
               . Mobil auf der Baustelle hilft die{' '}
               <Link
                 href="/wissen/gefahrstoffkataster-erstellen/"

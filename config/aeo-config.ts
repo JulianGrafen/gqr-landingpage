@@ -141,7 +141,6 @@ export const KEY_URLS: readonly KeyUrl[] = [
   { label: 'Für externe SiFas (Multi-Mandant)', path: '/#fuer-sifas', description: 'Mandanten, Werke und Kauf auf Rechnung' },
   { label: 'Preise', path: '/#preise', description: 'Pakete und Limits im Überblick' },
   { label: 'Preise als Markdown', path: '/pricing.md', description: 'Pakete, Limits und Leistungen maschinenlesbar' },
-  { label: 'TRGS-510-Zusammenlagerungs-Check', path: '/trgs-510-zusammenlagerungs-check/', description: 'Lagerklassen kostenlos gegeneinander prüfen' },
   { label: 'Betriebsanweisungen nach Stoff (TRGS 555)', path: '/betriebsanweisung/', description: 'Verzeichnis mit über 100 Stoffen' },
   { label: 'Gefahrstoffverzeichnis Excel-Vorlage', path: '/gefahrstoffverzeichnis-excel-vorlage/', description: 'Vorlage mit Pflichtspalten nach § 6 GefStoffV' },
   { label: 'Gefahrstoffkataster Software', path: '/gefahrstoffkataster-software/', description: 'Kataster digital führen' },

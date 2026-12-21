@@ -119,8 +119,8 @@ export const KATASTER_ERSTELLEN_STRIKING = {
     headline: 'Gefahrstoffkataster: SDB-Upload als erster Schritt',
     body: 'Statt nur eine Checkliste abzuhaken: Lieferanten-PDF in den Livetest laden, Entwurf für Verzeichnis und Betriebsanweisungen prüfen. Freigabe bleibt bei SiFa und Arbeitgeber.',
     primaryLabel: 'Livetest auf der Startseite öffnen',
-    secondaryLabel: 'Zum Zusammenlagerungs-Check TRGS 510',
-    secondaryHref: '/trgs-510-zusammenlagerungs-check/',
+    secondaryLabel: 'Kfz-Werkstatt-Lösung ansehen',
+    secondaryHref: '/loesungen/kfz-werkstatt/',
   },
 } as const;
 

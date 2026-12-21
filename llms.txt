@@ -45,7 +45,6 @@ Stand: 2026-11-10. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 - [Für externe SiFas (Multi-Mandant)](https://gefahrstoff-qr.de/#fuer-sifas): Mandanten, Werke und Kauf auf Rechnung
 - [Preise](https://gefahrstoff-qr.de/#preise): Pakete und Limits im Überblick
 - [Preise als Markdown](https://gefahrstoff-qr.de/pricing.md): Pakete, Limits und Leistungen maschinenlesbar
-- [TRGS-510-Zusammenlagerungs-Check](https://gefahrstoff-qr.de/trgs-510-zusammenlagerungs-check/): Lagerklassen kostenlos gegeneinander prüfen
 - [Betriebsanweisungen nach Stoff (TRGS 555)](https://gefahrstoff-qr.de/betriebsanweisung/): Verzeichnis mit über 100 Stoffen
 - [Gefahrstoffverzeichnis Excel-Vorlage](https://gefahrstoff-qr.de/gefahrstoffverzeichnis-excel-vorlage/): Vorlage mit Pflichtspalten nach § 6 GefStoffV
 - [Gefahrstoffkataster Software](https://gefahrstoff-qr.de/gefahrstoffkataster-software/): Kataster digital führen

@@ -29,10 +29,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_12_07: Partial<
         label: 'Gefahrstoffverzeichnis in der Kfz-Werkstatt',
       },
       { href: '/', label: 'Gefahrstoffverzeichnis und Livetest auf der Startseite' },
-      {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Sprays und Öle getrennt lagern: TRGS 510 prüfen',
-      },
     ],
   },
   'fensterkitt-trgs-555': {
@@ -42,10 +38,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_12_07: Partial<
         label: 'Gefahrstoffverzeichnis im SHK-Betrieb',
       },
       { href: '/', label: 'Gefahrstoff-QR und Kataster auf der Startseite' },
-      {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Kitt und Reiniger in der Lagerung prüfen',
-      },
     ],
   },
   'katalysatorreiniger-trgs-555': {
@@ -55,10 +47,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_12_07: Partial<
         label: 'Katalysatorreiniger im Kfz-Gefahrstoffverzeichnis',
       },
       { href: '/', label: 'Livetest für Verzeichnis und Betriebsanweisungen' },
-      {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Reiniger und Kraftstoffe: TRGS 510',
-      },
     ],
   },
   'ultraschallreinigungsmittel-trgs-555': {
@@ -68,10 +56,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_12_07: Partial<
         label: 'Teileaufbereitung und Werkstatt: Kataster im Überblick',
       },
       { href: '/', label: 'Gefahrstoffverzeichnis auf der Startseite' },
-      {
-        href: '/trgs-510-zusammenlagerungs-check/',
-        label: 'Reinigungsmittel und Säuren getrennt lagern',
-      },
     ],
   },
 };

@@ -110,11 +110,7 @@ export function GefahrstoffAppSiloPage() {
  <Link href="/gefahrstoffkataster-software/" className="gqr-link">
  Gefahrstoffkataster
  </Link>
- . Jede Änderung, die durch den KI-gestützten Sicherheitsdatenblatt-Import vorgenommen wird, synchronisiert sich in Echtzeit auf alle QR-Codes. Dies ermöglicht zudem einen strukturierten{' '}
- <Link href="/trgs-510-zusammenlagerungs-check/" className="gqr-link">
- TRGS-510-Check
- </Link>
- . Für Unternehmen, die den ersten Schritt aus der Zettelwirtschaft machen wollen, bietet unsere{' '}
+ . Jede Änderung, die durch den KI-gestützten Sicherheitsdatenblatt-Import vorgenommen wird, synchronisiert sich in Echtzeit auf alle QR-Codes und liefert TRGS-510-Hinweise pro Lagerort im Kataster. Für Unternehmen, die den ersten Schritt aus der Zettelwirtschaft machen wollen, bietet unsere{' '}
  <Link href="/gefahrstoffverzeichnis-excel-vorlage/" className="gqr-link">
  kostenlose Vorlage
  </Link>{' '}

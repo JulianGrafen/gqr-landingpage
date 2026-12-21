@@ -84,21 +84,18 @@ export const LOESUNGEN_SHK_STRIKING: LoesungenStrikingOverride = {
     headline: 'SHK-Betrieb: SDB-Entwürfe für Wagen, Lager und Montage',
     body: 'Monteure wechseln Gebinde im Transporter. PDF hochladen, Entwurf für Verzeichnis und Betriebsanweisung prüfen. Livetest ohne Login auf der Startseite.',
     primaryLabel: 'SDB-Livetest auf der Startseite öffnen',
-    secondaryLabel: 'TRGS-510-Lagerung prüfen',
-    secondaryHref: '/trgs-510-zusammenlagerungs-check/',
+    secondaryLabel: 'Gefahrstoffkataster Schrittfolge',
+    secondaryHref: '/wissen/gefahrstoffkataster-erstellen/',
   },
   vorteilProse: [
     {
       segments: [
         { kind: 'text', value: 'Verzeichnis und Betriebsanweisungen starten Sie mit dem ' },
         { kind: 'link', href: '/', label: 'Livetest auf der Startseite' },
-        { kind: 'text', value: '. Lagerkonflikte bei Klebern und Säuren prüfen Sie im ' },
         {
-          kind: 'link',
-          href: '/trgs-510-zusammenlagerungs-check/',
-          label: 'Zusammenlagerungs-Check nach TRGS 510',
+          kind: 'text',
+          value: '. Lagerkonflikte bei Klebern und Säuren dokumentieren Sie im Verzeichnis mit TRGS-510-Hinweisen pro Lagerort.',
         },
-        { kind: 'text', value: '.' },
       ],
     },
   ],
@@ -121,13 +118,10 @@ export const LOESUNGEN_SIFA_MANDANTEN_STRIKING: LoesungenStrikingOverride = {
       segments: [
         { kind: 'text', value: 'Für Werkstätten im Mandantenportfolio bündelt die ' },
         { kind: 'link', href: '/loesungen/kfz-werkstatt/', label: 'Kfz-Werkstatt-Lösung' },
-        { kind: 'text', value: ' Verzeichnis und QR-Codes. Lagerfragen klären Sie mit dem ' },
         {
-          kind: 'link',
-          href: '/trgs-510-zusammenlagerungs-check/',
-          label: 'TRGS-510-Zusammenlagerungs-Check',
+          kind: 'text',
+          value: ' Verzeichnis und QR-Codes. Lagerfragen ordnen Sie im Kataster mit TRGS-510-Hinweisen je Mandant.',
         },
-        { kind: 'text', value: '.' },
       ],
     },
   ],
@@ -183,12 +177,9 @@ export const SIFA_SELBSTSTAENDIG_STRIKING = {
     { kind: 'link' as const, href: '/loesungen/kfz-werkstatt/', label: 'Kfz-Werkstatt-Lösung' },
     { kind: 'text' as const, value: '. Das ' },
     { kind: 'link' as const, href: '/', label: 'Gefahrstoffverzeichnis auf der Startseite' },
-    { kind: 'text' as const, value: ' testen Sie mit eigenen PDFs. Lagerkonflikte prüfen Sie im ' },
     {
-      kind: 'link' as const,
-      href: '/trgs-510-zusammenlagerungs-check/',
-      label: 'TRGS-510-Zusammenlagerungs-Check',
+      kind: 'text' as const,
+      value: ' testen Sie mit eigenen PDFs. Lagerkonflikte dokumentieren Sie im Kataster mit TRGS-510-Hinweisen je Mandant.',
     },
-    { kind: 'text' as const, value: '.' },
   ],
 } as const;
