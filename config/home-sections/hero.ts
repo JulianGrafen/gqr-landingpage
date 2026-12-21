@@ -1,6 +1,7 @@
 import { APP_LOGIN_URL } from '@/config/aeo-config';
 import { AUDIENCE_SPLIT_ANCHOR_ID } from '@/config/home-sections/audience-split';
-import { HOME_PRICING_CTA, HOME_PRIMARY_CTA, type HomeCtaLink } from '@/config/home-sections/cta';
+import { HOME_PRIMARY_CTA, type HomeCtaLink } from '@/config/home-sections/cta';
+import { PRICING_PAGE_PATH } from '@/config/pricing-page-seo';
 import { SITE_NAV_PRICING_LINK } from '@/config/site-nav';
 
 /**
@@ -64,7 +65,16 @@ export const HOME_HERO = {
     'TRGS-510-Zusammenlagerung & QR-Etiketten ohne Login vor Ort',
     'Für Einzelbetriebe, Mehrstandort-Träger & externe SiFas',
   ],
-  ctaRow: { primary: HOME_PRIMARY_CTA, secondary: HOME_PRICING_CTA },
+  ctaRow: {
+    primary: {
+      label: 'Eigenes SDB-PDF im Browser testen',
+      href: LIVE_DEMO_HREF,
+    },
+    secondary: {
+      label: 'Preise ansehen',
+      href: PRICING_PAGE_PATH,
+    },
+  },
   trustLine: 'Hosting Frankfurt (EU) · AVV Art. 28 DSGVO · Kauf auf Rechnung',
   /** Nutzen-Bullets für pSEO-Heros (`config/programmatic-seo/defaults.ts`, Betriebsanweisung). */
   benefitBullets: [

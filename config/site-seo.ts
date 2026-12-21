@@ -29,10 +29,10 @@ export function resolveMarketingHomeHref(): string {
  */
 export const HOME_SEO: SeoMetaInput = {
   path: '/',
-  title: 'Gefahrstoffmanagement Software: Kataster & BA aus SDB-PDF',
-  socialTitle: 'Gefahrstoffmanagement Software: Kataster & BA aus SDB-PDF',
+  title: 'Gefahrstoffmanagement & Chemikalienkataster Software',
+  socialTitle: 'Gefahrstoffmanagement & Chemikalienkataster Software',
   description:
-    'Gefahrstoffmanagement Software für KMU & SiFas: SDB-PDF hochladen, Gefahrstoffverzeichnis & TRGS-555-Betriebsanweisung sofort erhalten. Ohne Login testen.',
+    'SDB-PDFs hochladen: unterstützt beim §-6-Gefahrstoffverzeichnis, TRGS-510-Lagerprüfung und BA-Entwürfen nach TRGS 555. Mit QR-Etiketten für KMU und SiFas.',
   ogImageAlt: 'Gefahrstoff-QR: KI-gestütztes digitales Gefahrstoffverzeichnis',
   ogType: 'website',
 };

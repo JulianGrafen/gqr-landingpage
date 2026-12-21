@@ -180,6 +180,18 @@
     },
     {
       "url": "/",
+      "source": "gemini-cro",
+      "campaignDate": "2026-12-21",
+      "gscPeriod": "2026-11-21 bis 2026-12-18",
+      "baseline": { "position": 39.8, "impressions": 1008, "ctrPercent": 2.98 },
+      "previousTitle": "Gefahrstoffmanagement Software: Kataster & BA aus SDB-PDF",
+      "previousDescription": "Gefahrstoffmanagement Software für KMU & SiFas: SDB-PDF hochladen, Gefahrstoffverzeichnis & TRGS-555-Betriebsanweisung sofort erhalten. Ohne Login testen.",
+      "newTitle": "Gefahrstoffmanagement & Chemikalienkataster Software",
+      "newDescription": "SDB-PDFs hochladen: unterstützt beim §-6-Gefahrstoffverzeichnis, TRGS-510-Lagerprüfung und BA-Entwürfen nach TRGS 555. Mit QR-Etiketten für KMU und SiFas.",
+      "optimized": true
+    },
+    {
+      "url": "/",
       "source": "ceo-gemini-cta",
       "campaignDate": "2026-11-27",
       "gscPeriod": "2026-10-28 bis 2026-11-24",

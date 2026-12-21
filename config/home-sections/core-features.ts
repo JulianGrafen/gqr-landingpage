@@ -30,7 +30,7 @@ export const CORE_FEATURES = {
   sectionId: 'funktionen',
   headlineId: 'funktionenHeadline',
   eyebrow: 'Produkt',
-  headline: 'Vom Sicherheitsdatenblatt zum prüffähigen Gefahrstoffverzeichnis',
+  headline: 'Vom Sicherheitsdatenblatt zum digitalen Chemikalienkataster',
   lead: 'Alles, was Betriebe und SiFas für Verzeichnis, Lager und Notfall brauchen, in einer Datenbasis.',
   appShowcase: {
     src: '/images/app-screenshot-dashboard.png',
