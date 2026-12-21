@@ -268,6 +268,75 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
           </p>
         </div>
       );
+    case 'waschbenzin-trgs-555':
+      return (
+        <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
+          <p>
+            Waschbenzin steht in vielen Werkstätten neben Bremsenreiniger und Lacklösern. Führen Sie solche Stoffe im{' '}
+            <Link href="/loesungen/kfz-werkstatt/" className={LINK_CLASS}>
+              Gefahrstoffverzeichnis der Kfz-Werkstatt
+            </Link>{' '}
+            mit Verweis auf das jeweilige Sicherheitsdatenblatt.
+          </p>
+          <p>
+            Entzündbare im Schrank lagern Sie nur nach Prüfung im{' '}
+            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
+              TRGS-510-Zusammenlagerungs-Check
+            </Link>
+            . Den Entwurf für Verzeichnis und Betriebsanweisung starten Sie auf der{' '}
+            <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
+              Gefahrstoff-QR-Startseite
+            </a>
+            .
+          </p>
+        </div>
+      );
+    case 'zement-trgs-555':
+      return (
+        <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
+          <p>
+            Zement und andere Baustoffe gehören ins Verzeichnis nach § 6 GefStoffV. Den strukturierten Aufbau unterstützt{' '}
+            <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
+              Gefahrstoff-QR auf der Startseite
+            </a>{' '}
+            mit SDB-Upload und TRGS-555-Entwurf zur fachlichen Prüfung.
+          </p>
+          <p>
+            Wer Zement neben Reinigern oder Säuren lagert, prüft die{' '}
+            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
+              Zusammenlagerung nach TRGS 510
+            </Link>
+            . In der{' '}
+            <Link href="/loesungen/kfz-werkstatt/" className={LINK_CLASS}>
+              Kfz-Werkstatt-Lösung
+            </Link>{' '}
+            bündeln Sie auch Lackier- und Reinigerstoffe.
+          </p>
+        </div>
+      );
+    case 'toluol-trgs-555':
+      return (
+        <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#c8d4e6]">
+          <p>
+            Toluol wird oft gemeinsam mit Lackierprodukten eingesetzt. Prüfen Sie die{' '}
+            <Link href="/trgs-510-zusammenlagerungs-check/" className={LINK_CLASS}>
+              Lagerung nach TRGS 510
+            </Link>{' '}
+            und dokumentieren Sie Entzündbare im{' '}
+            <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
+              Gefahrstoffverzeichnis auf der Startseite
+            </a>
+            .
+          </p>
+          <p>
+            In der{' '}
+            <Link href="/loesungen/kfz-werkstatt/" className={LINK_CLASS}>
+              Gefahrstoff-Lösung für Werkstätten
+            </Link>{' '}
+            verknüpfen Sie Lösemittel mit Betriebsanweisungen und QR-Codes am Arbeitsplatz.
+          </p>
+        </div>
+      );
     default:
       return null;
   }
@@ -285,6 +354,9 @@ const STRIKING_PROSE_SLUGS = [
   'klarspueler-trgs-555',
   'mineraloel-trgs-555',
   'bremsfluessigkeit-trgs-555',
+  'waschbenzin-trgs-555',
+  'zement-trgs-555',
+  'toluol-trgs-555',
 ] as const satisfies readonly HazardousSubstanceSlug[];
 
 export function hasBetriebsanweisungStrikingProse(slug: string): slug is HazardousSubstanceSlug {
