@@ -10,6 +10,8 @@
   *::before,
   *::after {
     box-sizing: border-box;
+    /* Wie Tailwind-Preflight: `border`-Utilities setzen nur die Breite, Stil und Farbe kommen von hier. */
+    border: 0 solid var(--color-border);
   }
 
   :root {
@@ -147,7 +149,7 @@
   }
 
   .gqr-card {
-    @apply rounded-[1.25rem] border border-white/[0.08] bg-gqr-raised/80 p-6 transition duration-200;
+    @apply rounded-[1.25rem] border border-white/[0.08] bg-gqr-surface/60 p-6 transition duration-200;
   }
 
   .gqr-card:hover {
@@ -159,12 +161,12 @@
   }
 
   .gqr-content-panel {
-    @apply rounded-2xl border border-white/[0.08] bg-gqr-raised/60 p-6 sm:p-8 lg:p-10;
+    @apply rounded-2xl border border-white/[0.08] bg-gqr-surface/60 p-6 sm:p-8 lg:p-10;
   }
 
   /** Kompakte Karten im 5-Spalten-Grid (Betriebsanweisung Quick Facts). */
   .ba-quickfacts-card {
-    @apply rounded-2xl border border-white/[0.08] bg-[#162340]/60 p-4 sm:p-5;
+    @apply rounded-2xl border border-white/[0.08] bg-gqr-surface/60 p-4 sm:p-5;
   }
 
   .ba-quickfacts-grid .ba-quickfacts-card {
@@ -368,7 +370,7 @@
   }
 
   .gqr-btn-secondary {
-    @apply inline-flex min-h-[52px] items-center justify-center rounded-xl border border-white/20 px-6 py-3 text-sm font-bold text-gqr-text no-underline transition hover:border-white/35 hover:bg-white/[0.06];
+    @apply inline-flex min-h-[52px] items-center justify-center rounded-xl border border-white/20 bg-transparent px-6 py-3 text-sm font-bold text-gqr-text no-underline transition hover:border-white/35 hover:bg-white/[0.06];
   }
 
   .gqr-brand-logo {

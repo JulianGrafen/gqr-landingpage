@@ -18,7 +18,7 @@ export function ExpertHeading({
   title,
   subtitle,
   align = 'left',
-  tone = 'light',
+  tone = 'dark',
 }: ExpertHeadingProps) {
   const alignCls = align === 'center' ? 'text-center mx-auto' : '';
   const titleCls = tone === 'dark' ? 'text-gqr-text' : 'text-slate-900';

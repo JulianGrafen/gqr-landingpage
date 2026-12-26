@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect } from 'react';
 import { HOME_SECTION_STYLES as styles } from '@/components/home/home-section-styles';
 import { PricingTierCard } from '@/components/pricing/PricingTierCard';
 import {
@@ -10,6 +10,7 @@ import {
   PRICING_SECTION_MARKETING,
   type PricingAudienceId,
 } from '@/lib/pricing-config';
+import { useBillingThumb } from '@/lib/pricing/use-billing-thumb';
 import { usePricingUrlState } from '@/lib/pricing/use-pricing-url-state';
 import { CustomerReferencesSection } from '@/components/marketing/CustomerReferencesSection';
 
@@ -40,7 +41,7 @@ export function PricingSection({
   const marketing = PRICING_SECTION_MARKETING;
   const { persona, billing, setPersona, setBilling } = usePricingUrlState(initialPersona);
   const plans = getPricingPlansForAudience(persona);
-  const billingSwitchRef = useRef<HTMLDivElement>(null);
+  const billingSwitchRef = useBillingThumb(billing);
 
   useEffect(() => {
     const el = document.getElementById(sectionId);
@@ -49,16 +50,6 @@ export function PricingSection({
     el.setAttribute('data-pricing-hydrated', 'true');
     document.documentElement.classList.remove('pricing-url-tab-sifa');
   }, [billing, sectionId]);
-
-  useEffect(() => {
-    const switchEl = billingSwitchRef.current;
-    if (!switchEl) return;
-    const thumb = switchEl.querySelector<HTMLElement>('.pricing-billing__thumb');
-    const active = switchEl.querySelector<HTMLElement>('.pricing-billing__option.is-active');
-    if (!thumb || !active) return;
-    thumb.style.width = `${active.offsetWidth}px`;
-    thumb.style.left = `${active.offsetLeft}px`;
-  }, [billing, persona]);
 
   const body = (
     <div className={styles.container}>

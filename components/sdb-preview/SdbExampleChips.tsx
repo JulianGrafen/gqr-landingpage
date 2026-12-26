@@ -37,7 +37,7 @@ const CLASS_NAMES_BY_VARIANT: Record<SdbPreviewVariant, ExampleChipClassNames> =
     label: 'mb-2 text-sm font-semibold text-[#c8d4e6]',
     grid: 'grid grid-cols-2 gap-2',
     button:
-      'group flex items-start gap-2 rounded-xl border border-white/12 bg-white/[0.04] px-3 py-2.5 text-left text-sm font-semibold text-[#c8d4e6] transition hover:border-[#ff6b35]/60 hover:bg-[#ff6b35]/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff6b35]/60 disabled:cursor-not-allowed disabled:opacity-50',
+      'group flex items-start gap-2 rounded-xl border border-white/12 bg-white/[0.04] px-2.5 py-2.5 text-left text-[0.8rem] font-semibold text-[#c8d4e6] transition sm:px-3 sm:text-sm hover:border-[#ff6b35]/60 hover:bg-[#ff6b35]/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff6b35]/60 disabled:cursor-not-allowed disabled:opacity-50',
     icon: 'mt-0.5 h-4 w-4 shrink-0 text-[#8fa4c0] transition group-hover:text-[#ff6b35]',
   },
 };
@@ -63,7 +63,7 @@ export function SdbExampleChips({ variant, disabled, onSelect, exampleIds }: Pro
             onClick={() => onSelect(ex.id)}
           >
             <FileText className={classNames.icon} strokeWidth={2} aria-hidden="true" />
-            <span className="min-w-0">
+            <span className="min-w-0 hyphens-auto [overflow-wrap:anywhere]">
               <span className="block">{ex.label}</span>
               {variant === 'next' ? (
                 <span className="mt-0.5 block text-xs font-normal text-[#8fa4c0]">{ex.description}</span>

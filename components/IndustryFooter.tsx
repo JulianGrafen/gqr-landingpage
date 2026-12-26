@@ -32,6 +32,7 @@ import {
   PanelTop,
   Accessibility,
 } from 'lucide-react';
+import { HOME_SECTION_STYLES as styles } from '@/components/home/home-section-styles';
 import { getAllIndustries, type IndustrySlug } from '@/config/industry-solutions';
 
 const ICONS: Record<IndustrySlug, LucideIcon> = {
@@ -67,62 +68,41 @@ const ICONS: Record<IndustrySlug, LucideIcon> = {
   orthopaedietechnik: Accessibility,
 };
 
-/**
- * Branchen-Grid — Branchenname + Link zum jeweiligen Blog-Artikel.
- */
+/** Branchenübersicht: Name führt zur Branchenlösung, Zweitlink zum Fachartikel. */
 export function IndustryFooter() {
- const industries = getAllIndustries();
-
- return (
- <section
- className="border-t border-slate-200/80 bg-slate-200/90 px-4 py-14 sm:px-6 lg:px-8 lg:py-16"
- aria-labelledby="industry-footer-heading"
- >
- <div className="mx-auto max-w-[1160px]">
- <h2
- id="industry-footer-heading"
- className="text-center text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
- >
- Maßgeschneiderte Lösungen für Ihre Branche
- </h2>
- <p className="mx-auto mt-3 max-w-2xl text-center text-sm leading-relaxed text-slate-600 sm:text-base">
- Lesen Sie im Blog, wie Gefahrstoff-QR in Ihrer Branche bei
- GefStoffV, Sicherheitsdatenblatt und Betriebsanweisungen hilft.
- </p>
-
- <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" role="list">
- {industries.map((item) => {
- const Icon = ICONS[item.slug];
- return (
- <li key={item.slug}>
- <div className="flex h-full flex-col rounded-2xl border border-slate-300/80 bg-white p-5 shadow-sm">
- <span
- className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-slate-100 text-slate-800"
- aria-hidden
- >
- <Icon className="h-6 w-6" strokeWidth={1.75} />
- </span>
- <span className="mt-4 text-base font-bold text-slate-900">
- {item.label}
- </span>
-          <Link
-           href={`/loesungen/${item.slug}/`}
-           className="mt-4 text-sm font-semibold text-[#ff6b35] no-underline transition hover:underline"
-          >
-           Branchen-Landingpage
-          </Link>
-          <Link
-           href={item.blogPostHref}
-           className="mt-2 text-xs font-medium text-slate-500 no-underline transition hover:text-[#ff6b35] hover:underline"
-          >
-           Mehr im Blog &amp; Wissen
-          </Link>
- </div>
- </li>
- );
- })}
- </ul>
- </div>
- </section>
- );
+  return (
+    <section className={styles.sectionRaised} aria-labelledby="industry-footer-heading">
+      <div className={styles.container}>
+        <h2 id="industry-footer-heading" className={`m-0 text-center ${styles.headline}`}>
+          Gefahrstoffmanagement nach Branche
+        </h2>
+        <ul className="m-0 mt-10 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3" role="list">
+          {getAllIndustries().map((item) => {
+            const Icon = ICONS[item.slug];
+            return (
+              <li
+                key={item.slug}
+                className="flex items-center gap-3 rounded-xl border border-white/[0.08] bg-[#0f1e35]/60 px-4 py-3"
+              >
+                <Icon className="h-5 w-5 shrink-0 text-teal-300" strokeWidth={1.75} aria-hidden />
+                <Link
+                  href={`/loesungen/${item.slug}/`}
+                  className="min-w-0 flex-1 text-sm font-semibold text-[#f0f6ff] no-underline hover:underline"
+                >
+                  {item.label}
+                </Link>
+                <Link
+                  href={item.blogPostHref}
+                  className="shrink-0 text-xs text-[#8fa4c0] no-underline hover:text-[#f0f6ff] hover:underline"
+                  aria-label={`Fachartikel: ${item.label}`}
+                >
+                  Fachartikel
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
 }

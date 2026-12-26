@@ -3,6 +3,8 @@ import type { ReactNode } from 'react';
 import type { SeoSiloPageConfig } from '@/config/seo-silo/types';
 import { buildBreadcrumbSchema } from '@/lib/seo/build-breadcrumb-schema';
 import { buildLandingSchemaBundle } from '@/lib/seo/build-landing-schema';
+import { ComplianceAssuranceSection } from '@/components/compliance/ComplianceAssuranceSection';
+import { RegulationStripSection } from '@/components/compliance/RegulationStrip';
 import { LandingCtaBand } from '@/components/seo-silo/LandingCtaBand';
 import { LandingFaqSection } from '@/components/seo-silo/LandingFaqSection';
 import { LandingFeatureGrid } from '@/components/seo-silo/LandingFeatureGrid';
@@ -78,6 +80,8 @@ export function LandingPageWrapper({
 
       {heroSlot ?? <LandingHeroSection {...config.hero} />}
 
+      <RegulationStripSection />
+
       {config.features ? (
         <LandingFeatureGrid
           sectionTitle={config.features.sectionTitle}
@@ -87,6 +91,8 @@ export function LandingPageWrapper({
       ) : null}
 
       {children}
+
+      <ComplianceAssuranceSection />
 
       <LandingFaqSection faq={config.faq} />
 

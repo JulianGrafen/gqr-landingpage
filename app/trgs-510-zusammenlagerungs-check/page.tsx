@@ -102,16 +102,16 @@ export default function Trgs510ZusammenlagerungsCheckPage() {
           </div>
         </section>
 
-        <section className="border-b border-[#e5e7eb] bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <section className="border-b border-white/[0.07] px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
           <div className="mx-auto max-w-5xl">
             <div className="max-w-3xl">
               <p className="text-xs font-bold uppercase tracking-wider text-[#ff6b35] sm:text-sm">
                 Praxis & Hintergrund
               </p>
-              <h2 className="mt-2 text-2xl font-black tracking-tight text-slate-900 sm:text-3xl">
+              <h2 className="mt-2 text-2xl font-black tracking-tight text-[#f0f6ff] sm:text-3xl">
                 Lagerklassen prüfen statt TRGS-510-Tabelle manuell durchsuchen
               </h2>
-              <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+              <p className="mt-4 text-base leading-relaxed text-[#8fa4c0] sm:text-lg">
                 Wer Gefahrstoffe zusammenlagern will, muss Lagerklassen korrekt zuordnen
                 und die Matrix der TRGS 510 auswerten. Dieser Zusammenlagerungs-Check
                 macht die Prüfung schneller verständlich, ohne die fachliche
@@ -125,13 +125,13 @@ export default function Trgs510ZusammenlagerungsCheckPage() {
                 return (
                   <article
                     key={card.title}
-                    className="rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm"
+                    className="rounded-2xl border border-white/[0.08] bg-[#0f1e35]/60 p-6"
                   >
                     <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#ff6b35]/12 text-[#ff6b35]">
                       <Icon className="h-5 w-5" aria-hidden />
                     </div>
-                    <h3 className="mt-5 text-lg font-bold text-slate-900">{card.title}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-600">{card.text}</p>
+                    <h3 className="mt-5 text-lg font-bold text-[#f0f6ff]">{card.title}</h3>
+                    <p className="mt-3 text-sm leading-relaxed text-[#8fa4c0]">{card.text}</p>
                   </article>
                 );
               })}
@@ -140,11 +140,11 @@ export default function Trgs510ZusammenlagerungsCheckPage() {
         </section>
 
         <section
-          className="border-b border-[#e5e7eb] bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
+          className="border-b border-white/[0.07] px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
           aria-labelledby="trgs510-faq-heading"
         >
           <div className="mx-auto max-w-3xl">
-            <h2 id="trgs510-faq-heading" className="text-2xl font-black tracking-tight text-slate-900 sm:text-3xl">
+            <h2 id="trgs510-faq-heading" className="text-2xl font-black tracking-tight text-[#f0f6ff] sm:text-3xl">
               Häufige Fragen zum Zusammenlagerungs-Check
             </h2>
             <Trgs510FaqItems items={TRGS510_SEO_FAQ} />

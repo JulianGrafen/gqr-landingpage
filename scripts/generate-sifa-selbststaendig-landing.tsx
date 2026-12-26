@@ -68,7 +68,7 @@ const strikingProseMarkup = renderToStaticMarkup(
   <div className="border-t border-white/[0.07] bg-[#0a1628] py-8">
     <div className="mx-auto max-w-[1160px] px-4 text-sm text-[#8fa4c0] sm:px-6 lg:px-10">
       <LoesungenStrikingVorteilProse
-        variant="dark"
+        variant="card"
         paragraphs={[{ segments: SIFA_SELBSTSTAENDIG_STRIKING.proseSegments }]}
       />
     </div>

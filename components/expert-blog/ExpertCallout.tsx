@@ -7,7 +7,7 @@ type ExpertCalloutProps = {
 /**
  * Hervorgehobener Realismus-/Hinweis-Block (Expert-Ton).
  */
-export function ExpertCallout({ title, children, tone = 'light' }: ExpertCalloutProps) {
+export function ExpertCallout({ title, children, tone = 'dark' }: ExpertCalloutProps) {
   const isDark = tone === 'dark';
 
   return (

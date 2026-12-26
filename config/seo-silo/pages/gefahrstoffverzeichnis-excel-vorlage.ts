@@ -118,7 +118,7 @@ export const EXCEL_VORLAGE_COMPARISON = {
  rows: [
  {
  criterion: 'Sicherheitsdatenblatt-Historie & Nachweisführung mit Revisionsverlauf',
- manual: 'Dateiversionen auf Laufwerk — keine gerichtsfeste Änderungskette',
+ manual: 'Dateiversionen auf Laufwerk — kein durchgängiger Änderungsverlauf',
  gqr: 'Aktivitätsprotokoll: wer, wann, welche Sicherheitsdatenblatt-Felder geändert hat',
  },
  {

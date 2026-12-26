@@ -73,7 +73,7 @@ export function MobileLeadCapture({ draftToken, previewToken, className = '' }: 
             if (state === 'error') setState('idle');
           }}
           disabled={state === 'submitting'}
-          className="min-h-[48px] min-w-0 flex-1 rounded-xl border border-white/15 bg-[#0a1628]/70 px-3 text-base text-[#f0f6ff] placeholder:text-[#8fa4c0] focus:border-[#2dd4bf]/50 focus:outline-none focus:ring-2 focus:ring-[#2dd4bf]/25 disabled:opacity-60"
+          className="min-h-[48px] w-0 min-w-0 flex-1 rounded-xl border border-white/15 bg-[#0a1628]/70 px-3 text-base text-[#f0f6ff] placeholder:text-[#8fa4c0] focus:border-[#2dd4bf]/50 focus:outline-none focus:ring-2 focus:ring-[#2dd4bf]/25 disabled:opacity-60"
         />
         <button
           type="submit"

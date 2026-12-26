@@ -36,7 +36,7 @@ export const HOME_FOUNDER_TRUST = {
       },
       {
         title: 'Serverstandort Frankfurt (AWS/Supabase EU)',
-        description: 'Hosting in Deutschland inkl. vorab unterzeichnetem AVV nach Art. 28 DSGVO.',
+        description: 'Hosting in Deutschland mit AVV nach Art. 28 DSGVO.',
       },
       {
         title: 'Jederzeitiger Export',

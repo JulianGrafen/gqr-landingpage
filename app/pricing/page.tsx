@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { ComplianceAssuranceSection } from '@/components/compliance/ComplianceAssuranceSection';
 import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
 import { PricingPageHeader } from '@/components/pricing/PricingPageHeader';
 import { PricingSectionClient } from '@/components/pricing/PricingSectionClient';
@@ -14,6 +15,7 @@ export default function PricingPage() {
     <div className="bg-[#0a1628] py-6 text-[#f0f6ff] antialiased">
       <PricingPageHeader />
       <PricingSectionClient />
+      <ComplianceAssuranceSection />
       <StrikingDistanceMidPageCta copy={PRICING_STRIKING_2026_12_21.midPageCta} variant="wissen" />
       <PricingStrikingContext />
     </div>

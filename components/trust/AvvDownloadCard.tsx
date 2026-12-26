@@ -41,7 +41,7 @@ export function AvvDownloadCard({
           <path d="m9 15 3 3 3-3" />
         </svg>
         <div className="min-w-0">
-          <h3 className="text-lg font-bold text-gqr-text">{title}</h3>
+          <h3 className="hyphens-auto text-lg font-bold text-gqr-text [overflow-wrap:anywhere]">{title}</h3>
           <p className="mt-1 text-sm leading-relaxed text-gqr-muted">{description}</p>
           {isPdfAvailable ? null : (
             <p className="mt-3 text-sm leading-relaxed text-gqr-soft" role="note">
