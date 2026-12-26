@@ -1,4 +1,4 @@
-@import url('./styles/pricing-section-controls.css');
+@import url('./styles/pricing-section-controls.css?v=2');
 
 /* ============================================================
    Gefahrstoff-QR — Landingpage Styles
@@ -71,6 +71,8 @@
 
 /* ── Reset ──────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* Wie Tailwind-Preflight: `border`-Utilities setzen nur die Breite, Stil und Farbe kommen von hier. */
+*, *::before, *::after { border: 0 solid var(--color-border); }
 html {
   overflow-x: hidden;
   scroll-behavior: smooth;
@@ -5144,6 +5146,48 @@ a.roi-card__cta:focus-visible {
   cursor: not-allowed;
 }
 
+/* React-Inseln nutzen .gqr-cta-primary (app/globals.css); statische Seiten brauchen dieselbe Optik */
+.gqr-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  max-width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.07);
+  color: #f0f6ff;
+  font-family: inherit;
+  font-weight: 800;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.gqr-cta-primary:hover {
+  border-color: rgba(255, 255, 255, 0.58);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.gqr-cta-primary--md {
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+}
+
+/* Schmale Displays: lange Stoffnamen (z. B. Flächendesinfektion) dürfen nicht aus dem Knopf ragen */
+@media (max-width: 480px) {
+  .sdb-live-preview-examples__btn {
+    padding-inline: 0.5rem;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+  }
+
+  .sdb-live-preview-examples__icon {
+    min-width: 0.85rem;
+    width: 0.85rem;
+  }
+}
+
 .sdb-live-preview-processing {
   display: flex;
   flex-direction: column;
@@ -5770,20 +5814,6 @@ body.trial-modal-open {
     font-size: clamp(1.45rem, 6vw, 2rem);
   }
 
-  .pricing-tier-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    overflow-x: visible;
-    padding-top: 0.75rem;
-  }
-
-  .pricing-tier-grid > article {
-    width: 100%;
-    max-width: 26rem;
-    margin-inline: auto;
-  }
-
   :root {
     --zigzag-media-min-h: clamp(150px, 44vw, 220px);
     --zigzag-media-max-h: min(68vw, 300px);
@@ -5805,26 +5835,6 @@ body.trial-modal-open {
 
   .zigzag-row__content {
     padding-inline: 0.1rem;
-  }
-}
-
-@media (max-width: 899px) and (min-width: 600px) {
-  .pricing-tier-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem;
-    width: 100%;
-    max-width: none;
-    margin-inline: 0;
-  }
-
-  .pricing-tier-grid.pricing-tier-grid--core {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .pricing-tier-grid > article {
-    max-width: none;
-    width: 100%;
   }
 }
 
@@ -6296,6 +6306,10 @@ body.trial-modal-open {
   line-height: inherit;
 }
 
+.sds-hero__buy-row + .sds-hero__microcopy {
+  margin-top: 1rem;
+}
+
 .sds-hero__microcopy {
   font-size: clamp(0.875rem, 1.2vw, 1rem);
   line-height: 1.5;
@@ -6334,64 +6348,6 @@ body.trial-modal-open {
 }
 
 /* Startseite: kompakter Normen- & Datenschutz-Streifen unter dem Hero (Look der früheren Regelwerk-Badges) */
-.home-trust-strip {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: stretch;
-  gap: clamp(0.75rem, 2vw, 1.15rem);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.home-trust-strip__item {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.35rem;
-  min-height: 5.5rem;
-  padding: clamp(0.9rem, 2vw, 1.2rem) clamp(0.75rem, 1.8vw, 1.1rem);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 1rem;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
-  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.6);
-  text-align: center;
-  overflow: hidden;
-}
-
-.home-trust-strip__item::before {
-  content: '';
-  position: absolute;
-  inset: 0 22% auto;
-  height: 2px;
-  border-radius: 0 0 2px 2px;
-  background: linear-gradient(90deg, transparent, rgba(45, 212, 191, 0.85), transparent);
-}
-
-.home-trust-strip__code {
-  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
-  font-weight: 800;
-  line-height: 1.25;
-  color: #5eead4;
-  font-variant-numeric: lining-nums;
-  -webkit-font-smoothing: antialiased;
-}
-
-.home-trust-strip__label {
-  font-size: clamp(0.8rem, 1.4vw, 0.9rem);
-  font-weight: 500;
-  line-height: 1.4;
-  color: #8fa4c0;
-}
-
-@media (min-width: 1024px) {
-  .home-trust-strip {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-
 /* Muster-BA (TRGS 555): gerastertes A4-Blatt, formatfüllend ohne Leerraum */
 .output-preview-a4 {
   margin: 0;

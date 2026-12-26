@@ -68,7 +68,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  id: 'verzeichnis',
  title: '§ 6 GefStoffV Verzeichnis & Export',
  description:
- 'Durchsuchbares Kataster mit Filter, KMR-Hinweisen und One-Click-Export — Beweislast umkehren bei der nächsten Begehung.',
+ 'Durchsuchbares Kataster mit Filter, KMR-Hinweisen und Export als PDF und Excel für die nächste Begehung.',
  },
  {
  id: 'trgs510',

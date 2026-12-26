@@ -34,6 +34,7 @@ import { buildBetriebsanweisungFaqItems } from '@/lib/betriebsanweisung/build-su
 import { findMatchingIndustrySolutions, findRelatedEntries } from '@/lib/betriebsanweisung/related-entries';
 import { buildMetadata } from '@/lib/seo/buildMetadata';
 import { getBetriebsanweisungSolutionCallout } from '@/lib/seo/internalLinks';
+import { RegulationStripSection } from '@/components/compliance/RegulationStrip';
 import { LegalSourcesSection } from '@/components/seo/LegalSourcesSection';
 import { BETRIEBSANWEISUNG_SOURCE_IDS } from '@/config/legal/legal-sources';
 import { InternalSolutionBanner } from '@/components/seo/InternalSolutionBanner';
@@ -98,6 +99,8 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
           />
         </div>
       </section>
+
+      <RegulationStripSection />
 
       <BetriebsanweisungSdbUploadProvider
         slug={entry.slug}

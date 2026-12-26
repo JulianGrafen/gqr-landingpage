@@ -20,7 +20,7 @@ export function ComparisonTable({
   rightColumnTitle,
   rows,
   caption = 'Vergleich der Ansätze',
-  tone = 'light',
+  tone = 'dark',
 }: ComparisonTableProps) {
   const isDark = tone === 'dark';
   const border = isDark ? 'border-white/10' : 'border-slate-200';

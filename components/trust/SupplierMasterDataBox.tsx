@@ -50,7 +50,7 @@ export function SupplierMasterDataBox({ title, description, copyAllLabel, fields
 
   return (
     <section className="gqr-content-panel" aria-labelledby="supplier-master-data-title">
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+      <div className="flex flex-col gap-4 sm:items-start">
         <div>
           <h3 id="supplier-master-data-title" className="text-lg font-bold text-gqr-text">
             {title}
@@ -66,15 +66,15 @@ export function SupplierMasterDataBox({ title, description, copyAllLabel, fields
         </button>
       </div>
 
-      <dl className="mt-6 divide-y divide-white/[0.08] border-y border-white/[0.08]">
+      <dl className="m-0 mt-6 divide-y divide-white/[0.08] border-y border-white/[0.08]">
         {fields.map((field) => (
-          <div key={field.label} className="grid gap-1 py-3 sm:grid-cols-[14rem_minmax(0,1fr)_auto] sm:items-center sm:gap-4">
+          <div key={field.label} className="grid gap-1 py-3 sm:grid-cols-[8rem_minmax(0,1fr)_auto] sm:items-center sm:gap-4">
             <dt className="text-xs font-bold uppercase tracking-wider text-gqr-muted">{field.label}</dt>
-            <dd className="m-0 select-all break-words font-semibold text-gqr-text">{field.value}</dd>
+            <dd className="m-0 min-w-0 select-all break-words font-semibold text-gqr-text">{field.value}</dd>
             <dd className="m-0">
               <button
                 type="button"
-                className="text-sm font-semibold text-gqr-trust hover:underline"
+                className="cursor-pointer bg-transparent p-0 text-sm font-semibold text-gqr-trust hover:underline"
                 onClick={() => copy(field.label, field.value)}
                 aria-label={`${field.label} kopieren`}
               >

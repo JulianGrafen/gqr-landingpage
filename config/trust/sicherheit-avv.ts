@@ -13,7 +13,7 @@ export const SICHERHEIT_AVV_PAGE: TrustPageConfig = {
   seo: {
     title: 'Sicherheit & AVV: Fakten für Datenschutz und Einkauf',
     description:
-      'Hosting in der EU, Mandantentrennung per RLS, kein KI-Training mit Kundendaten. AVV als PDF ohne Formular, Kauf auf Rechnung mit PO-Nummer.',
+      'Hosting in der EU, Mandantentrennung per RLS, kein KI-Training mit Kundendaten. AVV auf Anfrage per E-Mail, Kauf auf Rechnung mit PO-Nummer.',
     ogImageAlt: 'Faktenblatt zu Hosting, Datenschutz und Auftragsverarbeitung bei Gefahrstoff-QR',
   },
   breadcrumbLabel: 'Sicherheit & AVV',
@@ -21,13 +21,13 @@ export const SICHERHEIT_AVV_PAGE: TrustPageConfig = {
     eyebrow: 'Datenschutz, Hosting & Einkauf',
     h1: 'Sicherheit, AVV und Bestellung auf Rechnung',
     answer:
-      'Gefahrstoff-QR verarbeitet Kundendaten in EU-Rechenzentren, trennt Mandanten auf Datenbankebene und nutzt hochgeladene Sicherheitsdatenblätter nicht für KI-Training. Den Auftragsverarbeitungsvertrag nach Art. 28 DSGVO laden Sie hier ohne Formular herunter. Jahreslizenzen sind auf Rechnung bestellbar, mit Ihrer PO-Nummer auf Angebot und Rechnung.',
+      'Gefahrstoff-QR verarbeitet Kundendaten in EU-Rechenzentren, trennt Mandanten auf Datenbankebene und nutzt hochgeladene Sicherheitsdatenblätter nicht für KI-Training. Den Auftragsverarbeitungsvertrag nach Art. 28 DSGVO erhalten Sie auf Anfrage per E-Mail. Jahreslizenzen sind auf Rechnung bestellbar, mit Ihrer PO-Nummer auf Angebot und Rechnung.',
   },
   faq: [
     {
-      question: 'Müssen wir für den AVV unsere E-Mail-Adresse angeben?',
+      question: 'Wie erhalten wir den AVV?',
       answer:
-        'Nein. Der Auftragsverarbeitungsvertrag steht auf dieser Seite als PDF zum direkten Download bereit. Wenn Sie ein von uns unterzeichnetes Exemplar für Ihre Unterlagen benötigen, fordern Sie es per E-Mail an.',
+        'Per E-Mail über den Knopf auf dieser Seite. Sie erhalten den Auftragsverarbeitungsvertrag nach Art. 28 DSGVO mit technischen und organisatorischen Maßnahmen und Subprozessor-Liste, auf Wunsch von uns unterzeichnet.',
     },
     {
       question: 'Können wir ohne Kreditkarte bestellen?',
@@ -42,7 +42,7 @@ export const SICHERHEIT_AVV_PAGE: TrustPageConfig = {
   ],
   closingCta: {
     headline: 'Interne Freigabe vorbereiten',
-    body: 'Fordern Sie ein formelles PDF-Angebot für Ihre Budgetfreigabe an oder starten Sie direkt mit der kostenlosen TarifVorschau.',
+    body: 'Fordern Sie ein formelles PDF-Angebot für Ihre Budgetfreigabe an oder starten Sie direkt mit dem kostenlosen Testzugang.',
     primary: {
       label: 'PDF-Angebot anfordern',
       href: buildCompanyMailto(COMPANY.procurementEmail, 'Angebotsanfrage Gefahrstoff-QR'),
@@ -52,7 +52,7 @@ export const SICHERHEIT_AVV_PAGE: TrustPageConfig = {
     note: 'Angebot innerhalb von 24 Stunden an Werktagen. Ausschließlich für Unternehmen (§ 14 BGB).',
   },
   datePublished: '2026-11-19',
-  dateModified: '2026-11-19',
+  dateModified: '2026-12-26',
 };
 
 export const FACT_SHEET_SECTION = {
@@ -101,7 +101,7 @@ export const FACT_SHEET: FactTable = {
     },
     {
       label: 'Rechtsgrundlage',
-      values: ['Auftragsverarbeitung nach Art. 28 DSGVO; AVV als PDF auf dieser Seite.'],
+      values: ['Auftragsverarbeitung nach Art. 28 DSGVO; AVV auf Anfrage per E-Mail.'],
     },
     {
       label: 'Datenexport',
@@ -113,8 +113,8 @@ export const FACT_SHEET: FactTable = {
 export const AVV_SECTION = {
   id: 'avv',
   eyebrow: 'Auftragsverarbeitungsvertrag',
-  title: 'AVV herunterladen, ohne Formular',
-  intro: 'Für Datenschutzbeauftragte und Einkauf: das aktuelle Muster direkt als PDF.',
+  title: 'AVV für Ihre Unterlagen anfordern',
+  intro: 'Für Datenschutzbeauftragte und Einkauf, auf Wunsch unterzeichnet.',
 } as const;
 
 /** Öffentlicher Pfad; die Datei liegt in public/downloads/. */
@@ -124,11 +124,11 @@ export const AVV_DOWNLOAD = {
   title: 'Auftragsverarbeitungsvertrag (AVV) nach Art. 28 DSGVO',
   description: 'Inklusive technischer und organisatorischer Maßnahmen (TOM) und Subprozessor-Liste.',
   primaryLabel: 'AVV als PDF herunterladen',
-  secondaryLabel: 'Unterzeichneten AVV für Ihre Akte anfordern',
+  secondaryLabel: 'AVV per E-Mail anfordern',
   secondaryHref: buildCompanyMailto(COMPANY.procurementEmail, 'AVV-Anforderung Gefahrstoff-QR'),
   /** Angezeigt, solange public/downloads/gefahrstoff-qr-avv.pdf noch nicht hinterlegt ist. */
   pendingNotice:
-    'Die PDF-Fassung wird gerade aktualisiert. Fordern Sie den AVV bis dahin per E-Mail an;',
+    'Der Versand erfolgt als PDF an Ihre geschäftliche E-Mail-Adresse.',
 } as const;
 
 export const PROCUREMENT_SECTION = {

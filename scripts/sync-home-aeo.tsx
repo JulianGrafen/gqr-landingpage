@@ -26,6 +26,7 @@ import { HeroSdbSupplierHint } from '@/components/home/HeroSdbSupplierHint';
 import { HomeNavigation } from '@/components/home/HomeNavigation';
 import { HomeFaqExpertToggle } from '@/components/home/HomeFaqExpertToggle';
 import { HomeFounderTrustSection } from '@/components/home/HomeFounderTrustSection';
+import { ComplianceAssuranceSection } from '@/components/compliance/ComplianceAssuranceSection';
 import { HomePricingSection } from '@/components/home/HomePricingSection';
 import { EnterpriseSiteFooter } from '@/components/site/EnterpriseSiteFooter';
 import { LANDING_HOME_PURCHASE_FAQ, LANDING_HOME_SEO_FAQ } from '@/config/landing-home-seo-faq';
@@ -98,6 +99,7 @@ const updatedHtml = replaceMarkedBlocks(html, {
   HERO_COPY: () => renderHtml(<HomeHeroCopy />),
   HERO_SDB_SUPPLIER_HINT: () => renderHtml(<HeroSdbSupplierHint />),
   PAIN_SOLUTION: () => renderHtml(<PainSolutionSection />),
+  COMPLIANCE_ASSURANCE: () => renderHtml(<ComplianceAssuranceSection />),
   SOCIAL_PROOF: () => renderHtml(<SocialProofSection />),
   HEAD_META: () => renderStaticHeadMeta(HOME_SEO),
   WEBPAGE_JSONLD: () =>
@@ -112,7 +114,7 @@ const updatedHtml = replaceMarkedBlocks(html, {
 
 const PRICING_BOOTSTRAP_TAG =
   '<script src="/scripts/pricing-persona-bootstrap.js?v=1"></script>';
-const PRICING_SCRIPT_TAG = '<script src="/scripts/pricing-section.js?v=5" defer></script>';
+const PRICING_SCRIPT_TAG = '<script src="/scripts/pricing-section.js?v=6" defer></script>';
 const LEGACY_PRICING_SCRIPTS =
   /\s*<script src="\/scripts\/pricing-billing\.js(?:\?v=\d+)?" defer><\/script>\s*<script src="\/scripts\/pricing-tier-features\.js" defer><\/script>/;
 

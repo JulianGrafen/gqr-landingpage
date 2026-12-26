@@ -252,7 +252,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  </section>
 
  <section
- className="border-b border-slate-200 bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
+ className="border-b border-white/[0.07] px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
  aria-labelledby="excel-muster-heading"
  >
  <div className="mx-auto max-w-3xl">
@@ -262,21 +262,21 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  title="Gefahrstoffverzeichnis Excel Muster"
  subtitle="Ein Muster in Excel oder als exportierbare Liste gibt Orientierung für Spalten, die in Audits oft nachgefragt werden — von Stoffbezeichnung über Kennzeichnung bis zur Quelle des Sicherheitsdatenblatt. Eine Vorlage ersetzt aber weder die fachliche Bewertung noch eine belastbare Historie von Änderungen."
  />
- <div className="mt-8 space-y-4 leading-relaxed text-slate-600">
+ <div className="mt-8 space-y-4 leading-relaxed text-[#8fa4c0]">
  <p>
  Nutzen Sie eine{' '}
- <strong className="font-semibold text-slate-800">
+ <strong className="font-semibold text-[#f0f6ff]">
  Gefahrstoffverzeichnis Vorlage Excel kostenlos
  </strong>{' '}
  oder ein internes{' '}
- <strong className="font-semibold text-slate-800">
+ <strong className="font-semibold text-[#f0f6ff]">
  Gefahrstoffverzeichnis Muster
  </strong>
  , um Konsens im Team zu schaffen: Welche Mindestfelder pflegen
  wir? Wer trägt die Verantwortung bei neuen Lieferanten? Sobald die
  Struktur steht, wird der Engpass sichtbar — nämlich die
  wiederkehrende{' '}
- <strong className="font-semibold text-slate-800">
+ <strong className="font-semibold text-[#f0f6ff]">
  Sicherheitsdatenblatt Extraktion
  </strong>{' '}
  für jede Produktaktualisierung.
@@ -285,7 +285,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  Genau hier lohnt der Vergleich: dauerhaft manuell oder einmalig
  Software einführen, die Rohdaten zuverlässig aus dem PDF liest
  und Ihre Freigabeprozesse unterstützt. Beides ist mit{' '}
- <strong className="font-semibold text-slate-800">
+ <strong className="font-semibold text-[#f0f6ff]">
  Gefahrstoffliste Lösungen
  </strong>{' '}
  vereinbar — entscheidend ist die Transparenz für Prüfer und
@@ -304,7 +304,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  </section>
 
  <section
- className="border-b border-slate-200 bg-slate-100 px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
+ className="border-b border-white/[0.07] bg-[#0f1e35]/50 px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
  aria-labelledby="pain-heading"
  >
  <div className="mx-auto max-w-[1160px]">
@@ -374,7 +374,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  </section>
 
  <section
- className="border-b border-slate-200 bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
+ className="border-b border-white/[0.07] px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
  aria-labelledby="compare-heading"
  >
  <div className="mx-auto max-w-[1160px]">
@@ -395,7 +395,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  </section>
 
  <section
- className="border-b border-slate-200 bg-slate-100 px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
+ className="border-b border-white/[0.07] bg-[#0f1e35]/50 px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
  aria-labelledby="app-vorteile-heading"
  >
  <div className="mx-auto max-w-3xl">
@@ -405,17 +405,17 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  title="Vorteile einer Gefahrstoff-App oder -Software"
  subtitle="Wenn der Katalog wächst, zählen Wiederholbarkeit, Geschwindigkeit und Nachweisbarkeit — nicht nur die Tabellenoptik."
  />
- <ul className="mt-8 list-none space-y-4 text-slate-600">
+ <ul className="mt-8 list-none space-y-4 text-[#8fa4c0]">
  <li className="flex gap-3">
  <span
  className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#ff6b35]"
  aria-hidden
  />
  <span>
- <strong className="text-slate-800">Sicherheitsdatenblatt-Extraktion</strong> statt
+ <strong className="text-[#f0f6ff]">Sicherheitsdatenblatt-Extraktion</strong> statt
  handschriftlichem Übertrag — konsistentere Entwurfsdaten
  Stammdaten für Ihr{' '}
- <strong className="text-slate-800">Gefahrstoffkataster</strong>
+ <strong className="text-[#f0f6ff]">Gefahrstoffkataster</strong>
  .
  </span>
  </li>
@@ -426,7 +426,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  />
  <span>
  Weniger Suchzeit bei{' '}
- <strong className="text-slate-800">
+ <strong className="text-[#f0f6ff]">
  Gefahrstoffliste Lösungen
  </strong>{' '}
  im Schichtbetrieb; Informationen bleiben am Einsatzort nutzbar.
@@ -450,7 +450,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  <span>
  Kombinierbar mit Ihrem bestehenden Mentalmodell: viele Teams
  behalten eine{' '}
- <strong className="text-slate-800">
+ <strong className="text-[#f0f6ff]">
  Gefahrstoffverzeichnis Vorlage Excel
  </strong>{' '}
  für Ad-hoc-Exporte, pflegen die „Wahrheit“ aber zentral.
@@ -472,7 +472,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  </section>
 
  <section
- className="border-b border-slate-200 bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
+ className="border-b border-white/[0.07] px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
  aria-labelledby="truth-heading"
  >
  <div className="mx-auto max-w-3xl">

@@ -10,7 +10,7 @@ type ExpertCardProps = {
  */
 export function ExpertCard({ title, children, index }: ExpertCardProps) {
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/90 p-6 shadow-sm transition hover:border-slate-300 hover:shadow-md sm:p-7">
+    <article className="flex h-full flex-col rounded-2xl border border-white/[0.08] bg-gqr-surface/60 p-6">
       <div className="flex items-start gap-3">
         {index != null ? (
           <span
@@ -20,9 +20,9 @@ export function ExpertCard({ title, children, index }: ExpertCardProps) {
             {index}
           </span>
         ) : null}
-        <h3 className="text-lg font-bold leading-snug text-slate-900">{title}</h3>
+        <h3 className="text-lg font-bold leading-snug text-gqr-text">{title}</h3>
       </div>
-      <div className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-[0.9375rem] [&_strong]:font-semibold [&_strong]:text-slate-800">
+      <div className="mt-4 text-sm leading-relaxed text-gqr-muted sm:text-[0.9375rem] [&_strong]:font-semibold [&_strong]:text-gqr-soft">
         {children}
       </div>
     </article>

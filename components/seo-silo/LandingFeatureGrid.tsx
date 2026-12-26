@@ -28,14 +28,14 @@ export function LandingFeatureGrid({
           ) : null}
         </div>
 
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-2 lg:gap-6" role="list">
+        <ul className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-2 lg:gap-6" role="list">
           {items.map((feature) => (
             <li
               key={feature.id}
-              className="gqr-card gqr-card--flat flex flex-col gap-3 p-6 sm:p-7"
+              className="gqr-card gqr-card--flat flex flex-col gap-2 p-6"
             >
-              <h3 className="text-lg font-bold text-gqr-text">{feature.title}</h3>
-              <p className="text-sm leading-relaxed text-gqr-muted">{feature.description}</p>
+              <h3 className="m-0 text-lg font-bold text-gqr-text">{feature.title}</h3>
+              <p className="m-0 text-sm leading-relaxed text-gqr-muted">{feature.description}</p>
             </li>
           ))}
         </ul>

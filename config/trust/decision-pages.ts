@@ -23,7 +23,7 @@ const STATIC_DECISION_PAGES: readonly DecisionPageLink[] = [
     href: SICHERHEIT_AVV_PATH,
     navLabel: 'Sicherheit & AVV',
     teaserTitle: 'Kauf auf Rechnung & AVV',
-    teaserText: 'AVV direkt als PDF, Bestellung mit PO-Nummer, Lieferanten-Stammdaten zum Kopieren.',
+    teaserText: 'AVV auf Anfrage, Bestellung mit PO-Nummer, Lieferanten-Stammdaten zum Kopieren.',
     footerColumn: 'legal',
   },
 ];
