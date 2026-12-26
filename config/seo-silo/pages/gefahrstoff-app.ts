@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import type { SeoSiloPageConfig } from '@/config/seo-silo/types';
 
 export const GEFAHrstoff_APP_SILO_PATH = '/gefahrstoff-app/';
@@ -26,7 +27,7 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  proofLine:
  'Pflicht aus TRGS 400: Beschäftigte müssen wirksam informiert werden — nicht irgendwann, sondern am Arbeitsplatz. Wer im Ernstfall erst Ordner sucht, verliert Sekunden mit Haftungsfolgen.',
  primaryCta: {
- label: 'GQR kostenlos testen',
+ label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  },
@@ -122,7 +123,7 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  subline:
  'Testen Sie QR-Notfallpass und mobile Stoffansicht mit Ihren realen Gebinden.',
  primaryCta: {
- label: 'Jetzt kostenlos starten',
+ label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  },

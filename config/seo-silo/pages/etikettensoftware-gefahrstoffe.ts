@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
 import type { SeoSiloPageConfig } from '@/config/seo-silo/types';
 
@@ -30,7 +31,7 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
       'Wer Reiniger in Sprühflaschen umfüllt oder Lösemittel in Laborflaschen abfüllt, muss das neue Gebinde kennzeichnen. Gefahrstoff-QR übernimmt Signalwort, GHS-Piktogramme sowie H- und P-Sätze aus dem Sicherheitsdatenblatt des Lieferanten und erstellt daraus ein druckfertiges Etikett nach TRGS 201, mit QR-Code zur Notfallansicht.',
     proofLine:
       'TarifVorschau ohne Kreditkarte, bis zu 3 SDB-Uploads. Dauerhaft aktive QR-Codes ab KMU Basis.',
-    primaryCta: { label: 'Kostenlos testen', href: APP_REGISTER_URL, external: true },
+    primaryCta: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL, external: true },
     secondaryCta: { label: 'Für externe SiFas', href: '#fuer-sifas', external: false },
     trustBullets: [
       'Drei Formate: 62 × 29 mm, DIN A7, DIN A6',
@@ -102,7 +103,7 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
   closingCta: {
     headline: 'Das nächste Umfüllgebinde mit Etikett aus dem SDB kennzeichnen',
     subline: 'Testen Sie den Etiketten-Workflow mit einem Sicherheitsdatenblatt aus Ihrem Betrieb.',
-    primaryCta: { label: 'Kostenlos testen', href: APP_REGISTER_URL, external: true },
+    primaryCta: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL, external: true },
     disclaimer: 'Unverbindlich · Keine Kreditkarte · Angebot ausschließlich für Unternehmen (§ 14 BGB)',
   },
 };
@@ -180,14 +181,14 @@ export const ETIKETTEN_INTENT_CARDS = {
       eyebrow: 'KMU, Werkstatt, Produktion, Gebäudereinigung',
       title: 'Ihr Betrieb, Ihre Gebinde',
       body: 'Sie kennzeichnen Umfüllgebinde an einem Standort. KMU Basis umfasst bis zu 30 Gefahrstoffe mit Verzeichnis nach § 6 GefStoffV, BA-Entwürfen nach TRGS 555, Etiketten und aktiver QR-Notfallansicht. 49 €/Monat bei Jahreszahlung, monatlich zahlbar 59 € — jeweils zzgl. MwSt.',
-      cta: { label: 'Kostenlos testen', href: APP_REGISTER_URL },
+      cta: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL },
     },
     {
       id: 'sifa',
       eyebrow: 'Externe Fachkräfte für Arbeitssicherheit & Ingenieurbüros',
       title: 'Etiketten für jeden Kundenbetrieb getrennt',
       body: 'Sie betreuen mehrere Betriebe. Im Tarif SiFa Multi-Mandant führen Sie jeden Kunden als eigenen Mandanten mit Werken und Tätigkeiten. Etiketten, Verzeichnis und Betriebsanweisungen bleiben strikt getrennt. 15 Mandanten sind inklusive. 159 €/Monat bei Jahreszahlung, monatlich zahlbar 189 €, auf Wunsch per Rechnung — jeweils zzgl. MwSt.',
-      cta: { label: 'Als SiFa starten', href: APP_REGISTER_URL },
+      cta: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL },
     },
   ] satisfies IntentPitchCard[],
 } as const;

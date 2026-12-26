@@ -53,7 +53,7 @@ export function HomeFounderTrustSection() {
             </a>
           </article>
 
-          <section id={dataTrust.anchorId} className="scroll-mt-28 lg:col-span-3" aria-labelledby={dataTrust.headlineId}>
+          <section id={dataTrust.anchorId} className={`scroll-mt-28 lg:col-span-3 ${styles.redundantOnMobile}`} aria-labelledby={dataTrust.headlineId}>
             <h3 id={dataTrust.headlineId} className={`${styles.eyebrow} text-center lg:text-left`}>
               {dataTrust.title}
             </h3>

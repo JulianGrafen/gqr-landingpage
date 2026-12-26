@@ -11,7 +11,7 @@ export function ExcelComparisonSection() {
   const { columnLabels } = EXCEL_COMPARISON;
 
   return (
-    <section id={EXCEL_COMPARISON.sectionId} className={styles.section} aria-labelledby={HEADLINE_ID}>
+    <section id={EXCEL_COMPARISON.sectionId} className={`${styles.section} ${styles.redundantOnMobile}`} aria-labelledby={HEADLINE_ID}>
       <div className={styles.container}>
         <header className={styles.header}>
           <p className={styles.eyebrow}>{EXCEL_COMPARISON.eyebrow}</p>

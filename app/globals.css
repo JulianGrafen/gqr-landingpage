@@ -433,6 +433,29 @@
       inset 0 1px 0 rgba(255, 255, 255, 0.2);
   }
 
+  /* Primär-CTA: Marken-Orange (1:1 mit style.css) */
+  .gqr-cta-primary {
+    color: var(--cta-orange-fg) !important;
+    border-color: var(--cta-orange-border);
+    background: var(--cta-orange-gradient);
+    box-shadow: 0 10px 24px rgba(227, 84, 32, 0.32);
+  }
+
+  .gqr-cta-primary:hover {
+    color: var(--cta-orange-fg) !important;
+    border-color: var(--cta-orange-border);
+    background: var(--cta-orange-gradient);
+    filter: brightness(1.06);
+    box-shadow: 0 12px 28px rgba(227, 84, 32, 0.4);
+  }
+
+  .gqr-cta-secondary--compact {
+    padding: 0.625rem 1rem;
+    min-height: 40px;
+    font-size: 0.875rem;
+    font-weight: 800;
+  }
+
   .gqr-cta-secondary--md {
     min-height: 48px;
     padding: 0.75rem 1.25rem;
@@ -1417,6 +1440,25 @@
     }
   }
 
+  /* Handy: Linklisten zweispaltig, halbiert die Höhe der Fußzeile */
+  @media (max-width: 767px) {
+    .site-footer__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.75rem 1rem;
+    }
+
+    .site-footer__brand {
+      grid-column: 1 / -1;
+    }
+
+    .site-footer__link-list--industry,
+    .site-footer__link-list--ba-samples {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 1rem;
+    }
+  }
+
   /* Glas-CTAs (Primär + Outline) & Sekundärlink: 1:1 Auszug aus style.css */
   .btn-cta-orange,
   .btn-glass-outline,
@@ -1469,6 +1511,14 @@
     background: rgba(255, 255, 255, 0.12);
     color: #fff !important;
     transform: translateY(-2px);
+  }
+
+  .btn-cta-orange,
+  .btn-cta-orange:hover {
+    color: var(--cta-orange-fg) !important;
+    border-color: var(--cta-orange-border);
+    background: var(--cta-orange-gradient);
+    box-shadow: 0 10px 24px rgba(227, 84, 32, 0.32);
   }
 
   .btn-cta-orange--block,

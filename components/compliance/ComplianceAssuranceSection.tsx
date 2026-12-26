@@ -9,7 +9,7 @@ function ResponsibilitySteps() {
   return (
     <ol className="m-0 mt-5 list-none p-0">
       {copy.steps.map((step, index) => (
-        <li key={step.title} className={`grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-3 py-4 ${ROW}`}>
+        <li key={step.title} className={`grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-3 py-3 sm:py-4 ${ROW}`}>
           <span className="text-sm font-bold tabular-nums leading-6 text-teal-300" aria-hidden="true">
             {index + 1}
           </span>
@@ -30,8 +30,8 @@ function EvidenceList() {
   return (
     <dl className="m-0 mt-5">
       {copy.evidence.map((item) => (
-        <div key={item.label} className={`grid gap-x-4 gap-y-1 py-3 sm:grid-cols-[10rem_minmax(0,1fr)] ${ROW}`}>
-          <dt className="text-sm font-semibold leading-relaxed text-[#f0f6ff]">{item.label}</dt>
+        <div key={item.label} className={`grid grid-cols-[6.5rem_minmax(0,1fr)] gap-x-3 gap-y-1 py-2.5 sm:gap-x-4 sm:py-3 sm:grid-cols-[10rem_minmax(0,1fr)] ${ROW}`}>
+          <dt className="text-sm hyphens-auto font-semibold leading-relaxed text-[#f0f6ff] [overflow-wrap:anywhere]">{item.label}</dt>
           <dd className="m-0 text-sm leading-relaxed text-[#8fa4c0]">{item.description}</dd>
         </div>
       ))}

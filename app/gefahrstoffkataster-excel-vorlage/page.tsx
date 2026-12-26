@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JsonLd } from '@/components/seo/JsonLd';
@@ -234,7 +235,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  href={REGISTER_HREF}
  className="gqr-cta-primary gqr-cta-primary--lg mt-8 inline-flex"
  >
- Jetzt kostenlos testen &amp; Sicherheitsdatenblatt-Auto-Check
+ {REGISTER_CTA_LABEL}
  </Link>
  </div>
  <div className="flex justify-center lg:justify-end">
@@ -297,7 +298,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  href={REGISTER_HREF}
  className="gqr-cta-primary gqr-cta-primary--md inline-flex text-center"
  >
- Jetzt kostenlos testen &amp; Sicherheitsdatenblatt-Auto-Check
+ {REGISTER_CTA_LABEL}
  </Link>
  </div>
  </div>
@@ -526,7 +527,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  <LeadMagnetCta
  title="Excel-Einstieg behalten — Automatisierung dazu nutzen"
  body="Starten Sie kostenlos: Struktur wie bei einer Vorlage, plus automatische Übernahme aus echten Sicherheitsdatenblätter. Keine Kreditkarte."
- ctaLabel="Jetzt kostenlos testen & Sicherheitsdatenblatt-Auto-Check"
+ ctaLabel={REGISTER_CTA_LABEL}
  />
  <p className="mt-10 text-center text-sm text-[#8fa4c0]">
  <Link

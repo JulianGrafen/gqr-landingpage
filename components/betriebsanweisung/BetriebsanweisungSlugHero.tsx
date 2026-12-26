@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import Link from 'next/link';
 import { BA_PILL_LIST, BA_PROSE } from '@/components/betriebsanweisung/ba-page-layout';
@@ -64,7 +65,7 @@ export function BetriebsanweisungSlugHero({
           </a>
         ) : (
           <Link href={registerUrl} className="gqr-cta-secondary gqr-cta-secondary--md inline-flex justify-center">
-            Kostenlos registrieren
+            {REGISTER_CTA_LABEL}
           </Link>
         )}
       </div>

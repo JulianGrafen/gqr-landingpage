@@ -3,6 +3,7 @@
  * Konsument: app/sicherheit-avv/page.tsx
  * Firmenangaben ausschließlich aus config/company.ts.
  */
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
 import { buildCompanyMailto, COMPANY, formatCompanyAddressLine } from '@/config/company';
 import { SICHERHEIT_AVV_PATH } from '@/config/trust/decision-pages';
@@ -48,7 +49,7 @@ export const SICHERHEIT_AVV_PAGE: TrustPageConfig = {
       href: buildCompanyMailto(COMPANY.procurementEmail, 'Angebotsanfrage Gefahrstoff-QR'),
       external: true,
     },
-    secondary: { label: 'Kostenlos starten', href: APP_REGISTER_URL, external: true },
+    secondary: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL, external: true },
     note: 'Angebot innerhalb von 24 Stunden an Werktagen. Ausschließlich für Unternehmen (§ 14 BGB).',
   },
   datePublished: '2026-11-19',

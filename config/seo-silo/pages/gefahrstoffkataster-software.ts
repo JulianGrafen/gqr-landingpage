@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import type { SeoSiloPageConfig } from '@/config/seo-silo/types';
 
 export const KATASTER_SOFTWARE_SILO_PATH = '/gefahrstoffkataster-software/';
@@ -26,7 +27,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  proofLine:
  'Rechenbeispiel: 50 Stoffe × 20 Minuten manuelles Abtippen = über 16 Stunden Ersterfassung, dazu die laufende Pflege.',
  primaryCta: {
- label: 'GQR kostenlos testen',
+ label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  },
@@ -128,7 +129,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  subline:
  'Testen Sie GQR mit Ihren echten Sicherheitsdatenblätter — und vergleichen Sie den Pflegeaufwand mit Ihrem Excel-Kataster.',
  primaryCta: {
- label: 'Jetzt kostenlos starten',
+ label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  },

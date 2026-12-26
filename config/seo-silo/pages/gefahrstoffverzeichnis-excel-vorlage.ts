@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import type { SeoSiloPageConfig } from '@/config/seo-silo/types';
 import { VORLAGE_LANDING_PATH } from '@/config/vorlage-landing';
 
@@ -104,7 +105,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  subline:
  'Wenn Sicherheitsdatenblatt-Revisionen, CLP-Anpassungen und BG-Nachweise mehr Zeit kosten als Ihre SiFa einplanen kann: testen Sie die automatisierte Alternative.',
  primaryCta: {
- label: 'GQR kostenlos testen',
+ label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  },

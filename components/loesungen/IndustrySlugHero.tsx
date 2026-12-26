@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import Link from 'next/link';
 import { SlugHeroSubheadline } from '@/components/programmatic-seo/SlugHeroSubheadline';
 import { SlugHeroUspSection } from '@/components/programmatic-seo/SlugHeroUspSection';
@@ -50,7 +51,7 @@ export function IndustrySlugHero({ data }: Props) {
           </a>
         ) : (
           <Link href="https://app.gefahrstoff-qr.de/register" className="gqr-cta-primary gqr-cta-primary--md">
-            Jetzt kostenlos testen
+            {REGISTER_CTA_LABEL}
           </Link>
         )}
         {heroSecondaryLinks?.length ? (

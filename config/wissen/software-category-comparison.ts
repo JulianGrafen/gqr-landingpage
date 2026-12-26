@@ -5,6 +5,7 @@
  * Alle Preise werden aus config/pricing-plans.ts, config/sifa-mandant-pricing.ts und
  * config/home-sections/turnkey-audit.ts abgeleitet, damit Tabelle, FAQ und JSON-LD nie auseinanderlaufen.
  */
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { TURNKEY_AUDIT, TURNKEY_AUDIT_SLUG } from '@/config/home-sections/turnkey-audit';
 import { formatEuro, getPricingOfferSummary, type PricingOfferSummary } from '@/config/pricing-plans';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
@@ -124,7 +125,7 @@ export const SOFTWARE_LONGTAIL_SECTIONS: readonly LongtailSection[] = [
     id: 'kostenlos-testen',
     heading: `Gefahrstoffkataster Software testen (${freePlan.limits})`,
     body: 'Laden Sie bis zu 3 eigene Sicherheitsdatenblätter im Testzugang hoch und prüfen Sie die Entwürfe der Betriebsanweisungen direkt im Browser, ohne Kreditkarte. Exporte ohne Testkennzeichnung gibt es ab den KMU-Tarifen.',
-    link: { label: 'Testzugang starten', href: APP_REGISTER_URL },
+    link: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL },
   },
   {
     id: 'chemikalienkataster',

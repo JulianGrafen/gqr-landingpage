@@ -16,8 +16,8 @@ function AudienceCard({ column }: { column: AudienceColumn }) {
       <p className="mb-2 text-xs font-bold uppercase tracking-wider text-teal-400">{column.eyebrow}</p>
       <h3 className="text-xl font-bold text-[#f0f6ff] sm:text-2xl">{column.title}</h3>
       <p className="mt-3 text-sm leading-relaxed text-[#8fa4c0] sm:text-base">{column.intro}</p>
-      <CheckList items={column.points} className="mt-5 mb-6 list-none space-y-2.5 p-0" />
-      <a className={`${styles.secondaryLink} mt-auto text-sm font-semibold`} href={column.cta.href}>
+      <CheckList items={column.points} className={`mt-5 mb-6 list-none space-y-2.5 p-0 ${styles.redundantOnMobile}`} />
+      <a className={`${styles.secondaryLink} mt-5 text-sm font-semibold md:mt-auto`} href={column.cta.href}>
         {column.cta.label}
       </a>
     </li>

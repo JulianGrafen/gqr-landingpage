@@ -50,7 +50,7 @@ export function DeepinfoStickyCta({ text, ctaText, ctaHref, variant }: DeepinfoS
  href={ctaHref}
  className="gqr-cta-primary gqr-cta-primary--compact shrink-0 no-underline"
  >
- Jetzt starten
+ {ctaText}
  </Link>
  </div>
  </div>
