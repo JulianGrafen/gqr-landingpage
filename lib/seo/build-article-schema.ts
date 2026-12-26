@@ -1,5 +1,7 @@
 import { COMPANY } from '@/config/company';
 import { SITE_URL } from '@/config/site-seo';
+import type { LegalSourceId } from '@/config/legal/legal-sources';
+import { buildCitationSchema } from '@/lib/seo/build-citation-schema';
 import { ORGANIZATION_ID } from '@/lib/seo/build-software-application-schema';
 
 export interface ArticleSchemaInput {
@@ -8,6 +10,8 @@ export interface ArticleSchemaInput {
   description: string;
   datePublished: string;
   dateModified: string;
+  /** Primärquellen, die auf der Seite sichtbar verlinkt sind. */
+  sourceIds?: readonly LegalSourceId[];
 }
 
 export type ArticleJsonLd = {
@@ -22,6 +26,7 @@ export type ArticleJsonLd = {
   mainEntityOfPage: { '@type': 'WebPage'; '@id': string };
   author: { '@type': 'Organization'; '@id': string; name: string };
   publisher: { '@type': 'Organization'; '@id': string; name: string; url: string };
+  citation?: ReturnType<typeof buildCitationSchema>;
 };
 
 /** schema.org Article für Fach- und Vertrauensseiten (AEO-Zitierbarkeit, Autor = Organisation). */
@@ -41,5 +46,6 @@ export function buildArticleSchema(input: ArticleSchemaInput): ArticleJsonLd {
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     author: organization,
     publisher: { ...organization, url: `${SITE_URL}/` },
+    ...(input.sourceIds?.length ? { citation: buildCitationSchema(input.sourceIds) } : {}),
   };
 }

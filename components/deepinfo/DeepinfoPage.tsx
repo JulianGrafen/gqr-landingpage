@@ -7,11 +7,15 @@ import { DeepinfoStickyCta } from '@/components/deepinfo/DeepinfoStickyCta';
 import { FaqJsonLd } from '@/components/deepinfo/FaqJsonLd';
 import { ManualVsGqrComparison } from '@/components/deepinfo/ManualVsGqrComparison';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { LegalSourcesSection } from '@/components/seo/LegalSourcesSection';
 import { TurnkeyAuditSection } from '@/components/TurnkeyAuditSection';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
+import { COMPANY } from '@/config/company';
 import { TURNKEY_AUDIT } from '@/config/home-sections/turnkey-audit';
 import { getDeepinfoCanonicalPath, type DeepinfoSlug } from '@/lib/wissen/deepinfo-loader';
 import { buildDeepinfoBreadcrumbs } from '@/lib/wissen/build-deepinfo-breadcrumbs';
+import { formatIsoDateDe } from '@/lib/format-iso-date-de';
+import { buildArticleSchema } from '@/lib/seo/build-article-schema';
 import { buildBreadcrumbSchema } from '@/lib/seo/build-breadcrumb-schema';
 import { getEditorialSolutionCallout } from '@/lib/seo/internalLinks';
 import { InternalSolutionBanner } from '@/components/seo/InternalSolutionBanner';
@@ -32,6 +36,16 @@ export function DeepinfoPageTemplate({ page }: DeepinfoPageTemplateProps) {
 
   return (
     <main className="pb-20 lg:pb-0">
+      <JsonLd
+        data={buildArticleSchema({
+          path: canonicalPath,
+          headline: meta.title,
+          description: meta.metaDescription,
+          datePublished: meta.datePublished,
+          dateModified: meta.dateModified,
+          sourceIds: meta.sources,
+        })}
+      />
       <FaqJsonLd faq={faqSchemaItems} />
       <JsonLd data={buildBreadcrumbSchema(buildDeepinfoBreadcrumbs(meta.breadcrumbLabel))} />
       {extension?.includeSoftwareApplicationSchema ? <JsonLd data={buildSoftwareApplicationSchema()} /> : null}
@@ -57,7 +71,11 @@ export function DeepinfoPageTemplate({ page }: DeepinfoPageTemplateProps) {
             <div className="gqr-post-meta">
               <span>Fachleitfaden</span>
               <span aria-hidden>·</span>
-              <span>Deepinfo</span>
+              <span>Herausgeber: {COMPANY.brandName}</span>
+              <span aria-hidden>·</span>
+              <span>
+                Aktualisiert am <time dateTime={meta.dateModified}>{formatIsoDateDe(meta.dateModified)}</time>
+              </span>
             </div>
 
             <div id="deepinfo-content" className="gqr-post-content">
@@ -78,6 +96,7 @@ export function DeepinfoPageTemplate({ page }: DeepinfoPageTemplateProps) {
                 (closingCallout ? <InternalSolutionBanner callout={closingCallout} className="my-10" /> : null)}
               <DeepinfoFaq faq={meta.faq} />
             </div>
+            <LegalSourcesSection sourceIds={meta.sources} variant="article" />
           </article>
 
           <aside className="gqr-post-sidebar" aria-label="Sidebar">

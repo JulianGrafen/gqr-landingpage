@@ -21,6 +21,8 @@ import {
   CEO_GEMINI_KFZ_POST_HERO_CTA,
 } from '@/config/seo/ceo-gemini-cta-2026-11-27';
 import { AEO_CONTENT_UPDATED } from '@/config/aeo-config';
+import { LegalSourcesSection } from '@/components/seo/LegalSourcesSection';
+import { INDUSTRY_SOURCE_IDS } from '@/config/legal/legal-sources';
 import { getIndustry } from '@/config/industry-solutions';
 import { buildBreadcrumbSchema } from '@/lib/seo/build-breadcrumb-schema';
 import { buildFaqPageSchema } from '@/lib/seo/build-faq-page-schema';
@@ -81,7 +83,12 @@ html = insertBeforeAnchor(
 html = insertBeforeAnchor(
   html,
   INDUSTRY_SECTIONS_ANCHOR,
-  renderToStaticMarkup(<IndustryStaticLandingSections industry={industry} />),
+  renderToStaticMarkup(
+    <>
+      <IndustryStaticLandingSections industry={industry} />
+      <LegalSourcesSection sourceIds={INDUSTRY_SOURCE_IDS} />
+    </>,
+  ),
 );
 
 html = html.replace(
@@ -93,6 +100,7 @@ html = html
   .replace(/href="style\.css/g, 'href="/style.css')
   .replace(/href="tw\.css/g, 'href="/tw.css')
   .replace('src="logo.png"', 'src="/logo.png"')
+  .replaceAll('src="logo-wordmark.png"', 'src="/logo-wordmark.png"')
   .replace('src="./linkedIn.png"', 'src="/linkedIn.png"');
 
 /** Kfz-Werkstätten: nur KMU Basis & KMU Pro (ohne SiFa-Mandant). */

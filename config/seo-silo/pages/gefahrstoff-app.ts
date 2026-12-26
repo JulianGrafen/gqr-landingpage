@@ -84,6 +84,7 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  },
  ],
  },
+ sources: ['gefstoffv-6', 'gefstoffv-14', 'trgs-555'],
  faq: [
  {
  question: 'Brauchen Mitarbeiter eine native App aus dem Store?',

@@ -8,6 +8,7 @@ import { LandingFaqSection } from '@/components/seo-silo/LandingFaqSection';
 import { LandingFeatureGrid } from '@/components/seo-silo/LandingFeatureGrid';
 import { LandingHeroSection } from '@/components/seo-silo/LandingHeroSection';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { LegalSourcesSection } from '@/components/seo/LegalSourcesSection';
 
 type LandingPageWrapperProps = {
   config: SeoSiloPageConfig;
@@ -88,6 +89,8 @@ export function LandingPageWrapper({
       {children}
 
       <LandingFaqSection faq={config.faq} />
+
+      <LegalSourcesSection sourceIds={config.sources} />
 
       <LandingCtaBand {...config.closingCta} />
     </main>

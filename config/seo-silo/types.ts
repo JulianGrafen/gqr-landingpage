@@ -3,6 +3,8 @@
  * Inhalte pro Seite werden später in pages/*.ts ergänzt — hier nur das Datenmodell.
  */
 
+import type { LegalSourceId } from '@/config/legal/legal-sources';
+
 /** Suchintention pro Silo-URL */
 export type SeoSiloIntent =
   | 'excel-intercept'
@@ -93,6 +95,8 @@ export interface SeoSiloPageConfig {
     items: SeoSiloFeature[];
   };
   faq: SeoSiloFaqItem[];
+  /** Primärquellen für den Quellenblock unter der FAQ. */
+  sources: readonly LegalSourceId[];
   closingCta: SeoSiloClosingCta;
 }
 

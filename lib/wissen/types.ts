@@ -1,3 +1,5 @@
+import type { LegalSourceId } from '@/config/legal/legal-sources';
+
 /**
  * Deepinfo Landingpages — zentrale Typen für MDX-Frontmatter und UI.
  * Eine Datei pro Slug unter content/wissen/{slug}.mdx
@@ -41,6 +43,12 @@ export interface DeepinfoPageMeta {
   /** DFY-Turnkey-Block ganz oben (2.900-€-Paket). */
   showTurnkeyAudit?: boolean;
   comparison?: DeepinfoComparisonConfig;
+  /** ISO-Datum der Erstveröffentlichung. */
+  datePublished: string;
+  /** ISO-Datum der letzten inhaltlichen Änderung (nicht bei Rebuilds oder Tippfehlern anpassen). */
+  dateModified: string;
+  /** Primärquellen aus config/legal/legal-sources.ts (Quellenblock und JSON-LD `citation`). */
+  sources: LegalSourceId[];
   faq: DeepinfoFaqItem[];
 }
 

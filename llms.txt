@@ -2,7 +2,7 @@
 
 > Gefahrstoff-QR ist eine browserbasierte B2B-Webanwendung zur Digitalisierung des Gefahrstoffverzeichnisses nach § 6 GefStoffV. Die Software wertet Sicherheitsdatenblätter (SDB) KI-gestützt aus, erstellt Entwürfe für Betriebsanweisungen nach TRGS 555 und stellt Notfallinformationen per QR-Code am Arbeitsplatz bereit. Jeder KI-gestützte Entwurf (gemäß TRGS 555) ist eine Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).
 
-Stand: 2026-11-10. Das Angebot richtet sich ausschließlich an Unternehmen, Gewerbetreibende und freiberufliche Sicherheitsfachkräfte (§ 14 BGB).
+Stand: 2026-12-26. Das Angebot richtet sich ausschließlich an Unternehmen, Gewerbetreibende und freiberufliche Sicherheitsfachkräfte (§ 14 BGB).
 
 ## Kernzielgruppen
 
@@ -60,6 +60,29 @@ Stand: 2026-11-10. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 - [So funktioniert die KI](https://gefahrstoff-qr.de/so-funktioniert-die-ki/): Extraktion, Regelprüfung, Abgleich am Original-SDB, Versions-Diff. Freigabe bleibt bei der SiFa.
 - [Sicherheit & AVV](https://gefahrstoff-qr.de/sicherheit-avv/): AVV direkt als PDF, Bestellung mit PO-Nummer, Lieferanten-Stammdaten zum Kopieren.
 - [Praxisbeispiel](https://gefahrstoff-qr.de/praxisbeispiele/umstieg-excel-gefahrstoffkataster/): Von Excel & Leitz-Ordner zum §-6-Kataster mit Raum-QR in 2 Tagen
+
+## Fachleitfäden
+
+- [Gefahrstoffverzeichnis Arztpraxis Muster — strukturiert statt Zettelwirtschaft](https://gefahrstoff-qr.de/wissen/gefahrstoffverzeichnis-arztpraxis-muster/): In Arztpraxen liegen Desinfektionsmittel, Laborchemikalien und Reinigungsstoffe oft in Excel oder Ordnern — ohne klaren Überblick für Audits und Unterweisungen.
+- [Gefahrstoffkataster was muss rein: Pflichtfelder Praxis](https://gefahrstoff-qr.de/wissen/gefahrstoffkataster-was-muss-rein/): Ins Gefahrstoffkataster gehören nach § 6 Abs. 12 GefStoffV mindestens fünf Angaben: Bezeichnung, Einstufung, Mengenbereiche, Arbeitsbereiche und ein Verweis auf das Sicherheitsdatenblatt.
+- [Gefahrstoffverzeichnis Kfz-Werkstatt: Muster und Pflicht-Check für Öle, Reiniger und DME](https://gefahrstoff-qr.de/wissen/gefahrstoffverzeichnis-muster-kfz-werkstatt/): Welche Angaben ins Gefahrstoffverzeichnis einer Kfz-Werkstatt gehören, welche Stoffe typisch sind und woran ein statisches Excel-Muster bei Kontrolle und DME-Nachweis scheitert.
+- [Gefahrstoffmanagement Software im Vergleich: Excel, EHS-System oder Spezialsoftware](https://gefahrstoff-qr.de/wissen/gefahrstoffmanagement-software/): Welche Gefahrstoffmanagement Software passt zu Ihrem Betrieb? Ein sachlicher Vergleich von Excel-Listen, Konzern-EHS-Systemen und spezialisierter Software für KMU und externe Fachkräfte für Arbeitssicherheit.
+- [Gefahrstoffverzeichnis online erstellen: ohne Excel-Chaos](https://gefahrstoff-qr.de/wissen/gefahrstoffverzeichnis-online-erstellen/): Online erstellen heißt: Sicherheitsdatenblatt hochladen, Pflichtfelder strukturiert füllen und jederzeit exportieren, nicht nur eine PDF-Liste im Browser.
+- [Gefahrstoffkataster erstellen lassen: Express oder digital](https://gefahrstoff-qr.de/wissen/gefahrstoffkataster-erstellen-lassen/): Wer keinen Bock auf Selbermachen hat, bekommt das komplette Kataster schlüsselfertig — wer skalieren will, digitalisiert den Pflegeprozess.
+- [Gefahrstoffkataster Software — digitales Kataster statt Excel](https://gefahrstoff-qr.de/wissen/gefahrstoffkataster-software/): Gefahrstoffkataster Software vereint Verzeichnis, Sicherheitsdatenblatt-Ablage und Compliance-Workflows — der Kern-Keyword-Intent für GQR.
+- [Substitutionsprüfung Vorlage nach § 6 GefStoffV und TRGS 600](https://gefahrstoff-qr.de/wissen/substitutionspruefung-vorlage/): Die Substitutionsprüfung klärt, ob ein Gefahrstoff durch einen weniger gefährlichen Stoff oder ein sichereres Verfahren ersetzt werden kann. Unten finden Sie eine direkt ausfüllbare, druckbare Vorlage und ein ausgefülltes Praxis-Beispiel.
+- [Gefahrstoffunterweisung Vorlage: § 14 GefStoffV](https://gefahrstoff-qr.de/wissen/gefahrstoffunterweisung-vorlage/): Unterweisungen nach § 14 GefStoffV sind mündlich, arbeitsplatzbezogen und nachweisbar zu dokumentieren. Diese Vorlage-Struktur hilft SiFa und Arbeitgebern bei der Gliederung ohne vorgefüllte Stoffdaten.
+
+## Rechtsgrundlagen (amtliche Quellen)
+
+- [§ 6 GefStoffV](https://www.gesetze-im-internet.de/gefstoffv_2010/__6.html): Informationsermittlung und Gefährdungsbeurteilung (Gefahrstoffverzeichnis: Abs. 12), Bundesministerium der Justiz, gesetze-im-internet.de
+- [§ 7 GefStoffV](https://www.gesetze-im-internet.de/gefstoffv_2010/__7.html): Grundpflichten (Substitution und Rangfolge der Schutzmaßnahmen), Bundesministerium der Justiz, gesetze-im-internet.de
+- [§ 14 GefStoffV](https://www.gesetze-im-internet.de/gefstoffv_2010/__14.html): Unterrichtung und Unterweisung der Beschäftigten, Bundesministerium der Justiz, gesetze-im-internet.de
+- [TRGS 201](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-201): Einstufung und Kennzeichnung bei Tätigkeiten mit Gefahrstoffen, BAuA, Ausgabe Februar 2017
+- [TRGS 400](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-400): Gefährdungsbeurteilung für Tätigkeiten mit Gefahrstoffen, BAuA, Ausgabe Juli 2017
+- [TRGS 510](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-510): Lagerung von Gefahrstoffen in ortsbeweglichen Behältern, BAuA, Ausgabe Dezember 2020
+- [TRGS 555](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-555): Betriebsanweisung und Information der Beschäftigten, BAuA, Ausgabe Februar 2017
+- [TRGS 600](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-600): Substitution, BAuA, Ausgabe Juli 2020
 
 ## Branchenlösungen
 

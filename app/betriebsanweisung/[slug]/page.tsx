@@ -34,6 +34,8 @@ import { buildBetriebsanweisungFaqItems } from '@/lib/betriebsanweisung/build-su
 import { findMatchingIndustrySolutions, findRelatedEntries } from '@/lib/betriebsanweisung/related-entries';
 import { buildMetadata } from '@/lib/seo/buildMetadata';
 import { getBetriebsanweisungSolutionCallout } from '@/lib/seo/internalLinks';
+import { LegalSourcesSection } from '@/components/seo/LegalSourcesSection';
+import { BETRIEBSANWEISUNG_SOURCE_IDS } from '@/config/legal/legal-sources';
 import { InternalSolutionBanner } from '@/components/seo/InternalSolutionBanner';
 import { stickyCtaObstructProps } from '@/lib/marketing/sticky-header-cta';
 import { BetriebsanweisungGeminiInternalLink } from '@/components/betriebsanweisung/BetriebsanweisungGeminiInternalLink';
@@ -160,6 +162,8 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
             ariaLabel="Lagerung, Branche und Software"
           />
         ) : null}
+
+        <LegalSourcesSection sourceIds={BETRIEBSANWEISUNG_SOURCE_IDS} />
 
         <BetriebsanweisungRelatedLinks
           substanceName={entry.substanceName}

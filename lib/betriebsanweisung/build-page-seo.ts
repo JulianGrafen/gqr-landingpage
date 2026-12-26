@@ -7,7 +7,9 @@ import {
   BA_SERP_TITLE_CANDIDATES,
 } from '@/config/betriebsanweisung/serp-snippet';
 import type { HazardousSubstanceSeoEntry } from '@/config/betriebsanweisung/types';
+import { BETRIEBSANWEISUNG_SOURCE_IDS } from '@/config/legal/legal-sources';
 import { SITE_URL } from '@/config/site-seo';
+import { buildCitationSchema } from '@/lib/seo/build-citation-schema';
 import { fitDescription, fitTitle, type SeoMetaInput } from '@/lib/seo/buildMetadata';
 import { buildBreadcrumbSchema, type BreadcrumbItem } from '@/lib/seo/build-breadcrumb-schema';
 import { buildFaqPageSchema } from '@/lib/seo/build-faq-page-schema';
@@ -89,6 +91,7 @@ export function buildBetriebsanweisungSchemas(
       isPartOf: { '@id': `${SITE_URL}/#website` },
       publisher: { '@id': `${SITE_URL}/#organization` },
       about: { '@type': 'Thing', name: `Betriebsanweisung ${entry.substanceName}` },
+      citation: buildCitationSchema(BETRIEBSANWEISUNG_SOURCE_IDS),
       audience: { '@type': 'BusinessAudience', audienceType: entry.typicalIndustries.join(', ') },
     },
     buildBreadcrumbSchema(buildBetriebsanweisungBreadcrumbs(entry)),
