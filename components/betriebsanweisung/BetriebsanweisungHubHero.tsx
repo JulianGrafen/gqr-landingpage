@@ -1,3 +1,4 @@
+import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import Link from 'next/link';
 import { BetriebsanweisungHeroUspSection } from '@/components/betriebsanweisung/BetriebsanweisungHeroUspSection';
 import { SlugHeroSubheadline } from '@/components/programmatic-seo/SlugHeroSubheadline';
@@ -18,7 +19,7 @@ export function BetriebsanweisungHubHero({ breadcrumbs, substanceCount }: Props)
       <p className="gqr-kicker">TRGS 555 · {substanceCount} Stoffe</p>
       <h1
         id="ba-hub-hero-title"
-        className="mt-3 text-3xl font-black leading-tight tracking-tight text-[#f0f6ff] sm:text-4xl lg:text-[2.35rem]"
+        className={`mt-3 font-black leading-tight tracking-tight text-[#f0f6ff] lg:text-[2.35rem] ${PSEO_HERO_TITLE_SIZE}`}
       >
         Betriebsanweisungen für Gefahrstoffe von A bis Z
       </h1>

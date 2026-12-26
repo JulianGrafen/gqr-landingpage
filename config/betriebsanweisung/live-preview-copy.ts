@@ -33,7 +33,7 @@ export const LIVE_PREVIEW_COPY = {
   lockedOverlay: {
     uploadTitle: 'Vorschau erfolgreich aus Ihrem SDB erstellt',
     demoTitle: 'Vorschau aus dem Beispiel-SDB erstellt',
-    text: 'Alle 6 Abschnitte nach TRGS 555 inkl. Erste Hilfe, Entsorgung & QR-Code liegen als KI-gestützter Entwurf zur Prüfung bereit.',
+    text: 'Auch Erste Hilfe, Gefahrfall, Entsorgung und QR-Code liegen als KI-gestützter Entwurf zur Prüfung bereit.',
     cta: 'Im Testzugang freischalten & PDF herunterladen',
   },
   checkCard: {

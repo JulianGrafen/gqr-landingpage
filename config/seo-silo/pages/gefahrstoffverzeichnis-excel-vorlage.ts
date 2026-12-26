@@ -23,7 +23,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  lead:
  'Sie suchen eine Vorlage für Ihr Gefahrstoffverzeichnis? Unsere XLSX deckt die Pflichtfelder ab, die SiFa und Prüfer typischerweise erwarten — als pragmatischer Einstieg vor dem nächsten BG-Audit.',
  proofLine:
- 'Wichtig vorab: Excel erfüllt die Informationspflicht nach § 6 GefStoffV nicht automatisch. Ohne Sicherheitsdatenblatt-Historie mit Revisionsverlauf-Historie und nachvollziehbare Änderungen riskieren Betriebe Nachweise bei Behörden- und BG-Kontrollen — besonders seit der CLP-Anpassungspflicht für Gemische (Übergangsfrist bis Mai 2026).',
+ 'Gut zu wissen: Die Vorlage deckt die Erfassung ab. SDB-Versionen und Änderungen halten Sie selbst nach. Wenn das zu viel wird, übernehmen Sie die Stoffe per PDF-Upload in Gefahrstoff-QR.',
  primaryCta: {
  label: 'Gratis Vorlage sichern',
  href: '#vorlage-download',
@@ -76,7 +76,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  {
  question: 'Warum scheitern Betriebe bei BG-Kontrollen trotz Excel-Liste?',
  answer:
- 'Typische Mängel: veraltete Sicherheitsdatenblatt-PDFs ohne Bezug zur Tabellenzeile, fehlende Dokumentation von Rezepturänderungen, keine Historie bei CLP-Umstellung (H-/P-Sätze bis Mai 2026 für Gemische), fehlende Unterweisungsnachweise nach § 14 GefStoffV. Prüfer fragen nicht nach der Dateiendung — sie prüfen Nachvollziehbarkeit und Aktualität.',
+ 'Typische Mängel: veraltete Sicherheitsdatenblatt-PDFs ohne Bezug zur Tabellenzeile, fehlende Dokumentation von Rezepturänderungen, keine Historie bei CLP-Umstellung (H-/P-Sätze bei Gemischen), fehlende Unterweisungsnachweise nach § 14 GefStoffV. Prüfer fragen nicht nach der Dateiendung — sie prüfen Nachvollziehbarkeit und Aktualität.',
  },
  {
  question: 'Was muss in die Gefährdungsbeurteilung nach TRGS 400 einfließen?',
@@ -122,7 +122,7 @@ export const EXCEL_VORLAGE_COMPARISON = {
  gqr: 'Aktivitätsprotokoll: wer, wann, welche Sicherheitsdatenblatt-Felder geändert hat',
  },
  {
- criterion: 'CLP-Anpassung (Gemische bis Mai 2026)',
+ criterion: 'Neue CLP-Einstufungen bei Gemischen',
  manual: 'H-/P-Sätze manuell in jeder Zeile nachziehen',
  gqr: 'Extraktion aus aktuellem Sicherheitsdatenblatt — tagesaktuelle P-Sätze im Verzeichnis',
  },

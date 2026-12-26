@@ -19,12 +19,12 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  { label: 'Gefahrstoffkataster Software', href: KATASTER_SOFTWARE_SILO_PATH },
  ],
  hero: {
- eyebrow: 'Kaufbereit · § 6 GefStoffV · KI-Sicherheitsdatenblatt-Import',
- h1: 'Gefahrstoffkataster Software — wenn Excel die nachweisorientiertheit kostet',
+ eyebrow: 'Gefahrstoffkataster-Software · § 6 GefStoffV',
+ h1: 'Gefahrstoffkataster Software: Sicherheitsdatenblatt hochladen statt abtippen',
  lead:
- 'Sie evaluieren Cloud Gefahrstoffmanagement Software statt Tabellen? GQR führt Ihr Gefahrstoffverzeichnis mit Revisionsverlauf im Browser, extrahiert Sicherheitsdatenblätter automatisch und liefert Exports für Ihre Nachweisführung bei Prüfungen.',
+ 'In Excel veralten SDB-Versionen, und niemand sieht, wer was geändert hat. Gefahrstoff-QR liest Ihre PDFs aus, erstellt einen KI-gestützten Entwurf fürs Verzeichnis und führt jede Änderung im Revisionsverlauf. Sie prüfen und geben frei.',
  proofLine:
- 'Rechenbeispiel: 50 Stoffe × 20 Minuten manuelles Abtippen = über 16 Stunden Setup — plus jährliche Revisionen, CLP-Anpassungen bis Mai 2026 und fehlende Sicherheitsdatenblatt-Historie als Haftungsrisiko. Software amortisiert sich oft im ersten Audit-Zyklus.',
+ 'Rechenbeispiel: 50 Stoffe × 20 Minuten manuelles Abtippen = über 16 Stunden Ersterfassung, dazu die laufende Pflege.',
  primaryCta: {
  label: 'GQR kostenlos testen',
  href: 'https://app.gefahrstoff-qr.de/register',
@@ -124,7 +124,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  },
  ],
  closingCta: {
- headline: 'nachweisorientiertheit ist keine Tabellenfrage',
+ headline: 'Nachvollziehbare Änderungen statt Tabellenpflege',
  subline:
  'Testen Sie GQR mit Ihren echten Sicherheitsdatenblätter — und vergleichen Sie den Pflegeaufwand mit Ihrem Excel-Kataster.',
  primaryCta: {
@@ -150,7 +150,7 @@ export const KATASTER_SOFTWARE_COMPARISON = {
  gqr: 'Upload neuer Version, Diff im Aktivitätsprotokoll',
  },
  {
- criterion: 'CLP Gemische bis Mai 2026',
+ criterion: 'Neue CLP-Einstufungen bei Gemischen',
  manual: 'H-/P-Sätze in jeder Zeile nachziehen — Fehlerquote steigt',
  gqr: 'Extraktion aus aktuellem Sicherheitsdatenblatt, einheitliche Felder',
  },

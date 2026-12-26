@@ -32,7 +32,7 @@ export const SIFA_GROSS_INQUIRY_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${enco
 export const LLMS_TXT_UPDATED = '2026-12-26';
 
 /** Stand der AEO-Inhalte der Startseite und statischen Landings (dateModified); bei inhaltlichen Änderungen anpassen. */
-export const AEO_CONTENT_UPDATED = '2026-12-21';
+export const AEO_CONTENT_UPDATED = '2026-12-26';
 
 /** Pflichtformulierung Human-in-the-Loop (AGENTS.md, § 14 GefStoffV). */
 export const HUMAN_IN_THE_LOOP_NOTICE =

@@ -37,7 +37,7 @@ export interface HeroCopy {
   subheadlineParagraphs: readonly string[];
   /** Optionale Sekundärlinks unter der Subheadline (Primär-CTA bleibt die SDB-Dropzone darunter). */
   secondaryLinks?: readonly NavLink[];
-  /** Kompakte Ergebnis-Bullets direkt unter der Subheadline (je eine Zeile). */
+  /** Alleinstellungsmerkmale direkt unter der Subheadline (je eine Zeile). */
   outcomeBullets?: readonly string[];
   /** Kaufweg neben der Dropzone: Registrierung plus Text-Link für externe SiFas. */
   ctaRow?: HeroCtaRow;
@@ -58,16 +58,16 @@ export const HOME_HERO = {
   headline: `${HOME_HERO_H1_UNBROKEN_COMPOUND} ohne Excel-Pflege`,
   headlineAccent: 'und Audit-Hektik.',
   subheadlineParagraphs: [
-    'SDB-PDF hochladen: Gefahrstoffverzeichnis nach § 6 GefStoffV, TRGS-510-Lagerprüfung und BA-Entwurf nach TRGS 555 entstehen strukturiert im Browser. Sie prüfen, geben frei und kleben den QR-Code an den Schrank.',
+    'Schluss mit dem Abtippen von Sicherheitsdatenblättern: PDF hochladen, KI-gestützten Entwurf für Gefahrstoffverzeichnis (§ 6 GefStoffV) und Betriebsanweisung (TRGS 555) prüfen, freigeben.',
   ],
   outcomeBullets: [
-    '§-6-Kataster & 1-Seiten-BA-Entwurf (TRGS 555) aus dem SDB',
-    'TRGS-510-Zusammenlagerung & QR-Etiketten ohne Login vor Ort',
-    'Für Einzelbetriebe, Mehrstandort-Träger & externe SiFas',
+    'Angaben mit Fundstelle im SDB, direkt nachprüfbar',
+    'Hinweise auf TRGS-510-Konflikte je Lagerort',
+    'Notfallinfos per QR-Code am Gebinde, ohne App',
   ],
   ctaRow: {
     primary: {
-      label: 'Eigenes SDB-PDF im Browser testen',
+      label: 'Ohne Login live testen',
       href: LIVE_DEMO_HREF,
     },
     secondary: {

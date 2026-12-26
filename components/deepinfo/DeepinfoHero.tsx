@@ -1,3 +1,4 @@
+import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import Link from 'next/link';
 
 type DeepinfoHeroProps = {
@@ -24,7 +25,7 @@ export function DeepinfoHero({
         <p className="gqr-kicker">Fachleitfaden · {targetAudience}</p>
         <h1
           id="deepinfo-hero-title"
-          className="mt-3 max-w-4xl text-3xl font-black leading-tight tracking-tight text-gqr-text sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
+          className={`mt-3 max-w-4xl font-black leading-tight tracking-tight text-gqr-text lg:text-[2.5rem] lg:leading-[1.12] ${PSEO_HERO_TITLE_SIZE}`}
         >
           {title}
         </h1>

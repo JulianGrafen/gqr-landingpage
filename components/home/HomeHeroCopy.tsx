@@ -42,7 +42,7 @@ export function HomeHeroCopy({ copy = HOME_HERO }: HomeHeroCopyProps) {
         ))}
       </div>
       {copy.outcomeBullets?.length ? (
-        <ul className="sds-hero__outcomes" aria-label="Ergebnis">
+        <ul className="sds-hero__outcomes" aria-label="Vorteile">
           {copy.outcomeBullets.map((bullet) => (
             <li key={bullet}>
               <span className="sds-hero__outcomes-mark" aria-hidden="true">

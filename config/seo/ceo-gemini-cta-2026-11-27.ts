@@ -15,7 +15,7 @@ const HOME_LIVE_DEMO_PATH = '/#live-demo' as const;
 /** Kfz-Werkstatt: Hero-Kaufzeile (statische LP). */
 export const CEO_GEMINI_KFZ_HERO_CTA_ROW: HeroCtaRow = {
   primary: {
-    label: 'Werkstatt-SDB in der Dropzone testen',
+    label: 'Bremsenreiniger-SDB live testen',
     href: LIVE_DEMO_HASH,
   },
   secondary: {

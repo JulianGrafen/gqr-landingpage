@@ -1,6 +1,6 @@
 /**
- * Rendert die konfigurationsgetriebenen Startseiten-Blöcke in die statische index.html (8 Sektionen):
- * Hero, Social Proof, Produkt-Showcase, QR-Praxis + Zielgruppen-Weiche, Excel-Vergleich, ROI-Rechner,
+ * Rendert die konfigurationsgetriebenen Startseiten-Blöcke in die statische index.html (9 Sektionen):
+ * Hero, Pain/Lösung, Social Proof, Produkt-Showcase, QR-Praxis + Zielgruppen-Weiche, Excel-Vergleich, ROI-Rechner,
  * Preise, Gründer/Datenschutz/FAQ sowie Navigation, Sticky-CTAs und JSON-LD.
  *
  * Ausführen: npm run sync:home
@@ -12,6 +12,7 @@ import type { ReactElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { AudienceSplitSection } from '@/components/home/AudienceSplitSection';
 import { HeaderStickyCtaBar, MobileStickyCtaBar } from '@/components/home/HomeStickyCtaBars';
+import { PainSolutionSection } from '@/components/home/PainSolutionSection';
 import { PricingDecisionLinks } from '@/components/home/PricingDecisionLinks';
 import { ProductShowcaseSection } from '@/components/home/ProductShowcaseSection';
 import { QrPracticeSection } from '@/components/home/QrPracticeSection';
@@ -96,6 +97,7 @@ const updatedHtml = replaceMarkedBlocks(html, {
   NAV_MOBILE: () => renderHtml(<HomeNavigation variant="mobile" />),
   HERO_COPY: () => renderHtml(<HomeHeroCopy />),
   HERO_SDB_SUPPLIER_HINT: () => renderHtml(<HeroSdbSupplierHint />),
+  PAIN_SOLUTION: () => renderHtml(<PainSolutionSection />),
   SOCIAL_PROOF: () => renderHtml(<SocialProofSection />),
   HEAD_META: () => renderStaticHeadMeta(HOME_SEO),
   WEBPAGE_JSONLD: () =>
