@@ -20,4 +20,10 @@ export const PRICING_PAGE_SEO: SeoMetaInput = {
   indexable: true,
 };
 
+/** Sichtbarer Seitenkopf: Nutzen vor Preis, in zwei Zeilen. */
+export const PRICING_PAGE_HEADER = {
+  h1: 'Tarife für Ihr Gefahrstoffkataster',
+  lead: 'Sicherheitsdatenblatt hochladen statt abtippen: Verzeichnis, Betriebsanweisungen und QR-Etiketten in jedem Tarif.',
+} as const;
+
 export const PRICING_PAGE_CANONICAL = `${SITE_URL}${PRICING_PAGE_PATH}` as const;

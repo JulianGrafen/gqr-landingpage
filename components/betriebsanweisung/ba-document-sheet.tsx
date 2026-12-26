@@ -27,13 +27,16 @@ export const BA_SHEET = {
   meta: 'text-[11px] leading-[1.22] text-[#374151]',
 } as const;
 
-/** Werte im gesperrten Bereich: Layout bleibt scharf, nur Inhalte sind verdeckt. */
-export const REDACTED_VALUE_CLASS = 'select-none blur-[4px]';
+/**
+ * Werte im gesperrten Bereich: Layout bleibt scharf, nur Inhalte sind verdeckt.
+ * Direktes `filter`, weil `blur-*` ohne Tailwind-Base (statische Seiten) an leeren `--tw-*`-Variablen scheitert.
+ */
+export const REDACTED_VALUE_CLASS = 'select-none [filter:blur(4px)]';
 
-/** Neutraler Platzhaltertext (kein Stoffbezug); dient nur der realistischen Zeilenlänge unter dem Blur. */
+/** Neutraler Platzhaltertext ohne Handlungsanweisung: darf auch lesbar nie wie eine echte Schutz- oder Erste-Hilfe-Angabe wirken. */
 export const REDACTED_TEXT = {
-  short: 'Umgehend reichlich mit Wasser spülen, Arzt hinzuziehen.',
-  long: 'Betroffenen Bereich räumen, Zündquellen fernhalten und für ausreichende Lüftung sorgen.',
+  short: 'Angabe aus Ihrem Sicherheitsdatenblatt im Testzugang.',
+  long: 'Angabe aus Ihrem Sicherheitsdatenblatt, im Testzugang als Entwurf zur Prüfung einsehbar.',
 } as const;
 
 const RELEASE_FOOTER_LABELS = ['Datum der Freigabe', 'Nächste Überprüfung', 'Unterschrift'] as const;

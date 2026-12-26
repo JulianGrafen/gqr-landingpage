@@ -1,3 +1,4 @@
+import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import type { SeoSiloHero } from '@/config/seo-silo/types';
 import { LandingCtaLink } from '@/components/seo-silo/LandingCtaLink';
 
@@ -38,7 +39,7 @@ export function LandingHeroWithMedia({
             <p className="gqr-kicker">{hero.eyebrow}</p>
             <h1
               id="silo-hero-title"
-              className="mt-3 text-3xl font-black leading-tight tracking-tight text-gqr-text sm:text-4xl lg:text-[2.5rem] lg:leading-[1.12]"
+              className={`mt-3 font-black leading-tight tracking-tight text-gqr-text lg:text-[2.5rem] lg:leading-[1.12] ${PSEO_HERO_TITLE_SIZE}`}
             >
               {hero.h1}
             </h1>

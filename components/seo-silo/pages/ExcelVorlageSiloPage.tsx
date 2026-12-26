@@ -36,8 +36,8 @@ export function ExcelVorlageSiloPage() {
  Die Informationsermittlung fordert eine lückenlose Historie. Excel ist statisch: Überschreiben Sie eine Zeile aufgrund eines neuen Sicherheitsdatenblattes , vernichten Sie den historischen Beweis. Kommt es Jahre später zu einer Berufskrankheit, können Sie nicht mehr nachvollziehbar belegen, mit welchem Datenstand (und welchen H-/P-Sätzen) der Mitarbeiter zum damaligen Zeitpunkt gearbeitet hat.
  </p>
  <p>
- <strong>2. Die stille Gefahr der CLP-Frist (Mai 2026):</strong>
- Wenn die Übergangsfrist für chemische Gemische abläuft, ändern sich unzählige Einstufungen (z.B. für endokrine Disruptoren). In Excel bedeutet das: Sie müssen Hunderte Zeilen manuell prüfen und abtippen. Das ist nicht nur extrem fehleranfällig, Excel schlägt auch keinen Alarm, wenn Einträge veralten. Sie wiegen sich in Sicherheit, während Ihre Dokumentation längst rechtswidrig ist.
+ <strong>2. Neue CLP-Einstufungen bei Gemischen:</strong>
+ Mit den neuen CLP-Gefahrenklassen ändern sich Einstufungen, z. B. für endokrine Disruptoren. In Excel bedeutet das: Sie müssen Hunderte Zeilen manuell prüfen und abtippen. Das ist nicht nur extrem fehleranfällig, Excel schlägt auch keinen Alarm, wenn Einträge veralten. Sie wiegen sich in Sicherheit, während Ihre Dokumentation längst rechtswidrig ist.
  </p>
  <p>
  <strong>3. Blockierte Kausalketten (TRGS 400 & § 14 GefStoffV):</strong>

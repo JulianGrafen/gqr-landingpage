@@ -1,3 +1,4 @@
+import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import Link from 'next/link';
 import { BA_PILL_LIST, BA_PROSE } from '@/components/betriebsanweisung/ba-page-layout';
 import { BetriebsanweisungHeroUspSection } from '@/components/betriebsanweisung/BetriebsanweisungHeroUspSection';
@@ -41,7 +42,7 @@ export function BetriebsanweisungSlugHero({
       <p className="gqr-kicker">TRGS 555 · KI-gestützter Entwurf</p>
       <h1
         id="ba-hero-title"
-        className="mt-3 text-3xl font-black leading-tight tracking-tight text-[#f0f6ff] sm:text-4xl lg:text-[2.35rem]"
+        className={`mt-3 font-black leading-tight tracking-tight text-[#f0f6ff] lg:text-[2.35rem] ${PSEO_HERO_TITLE_SIZE}`}
       >
         {headline}
       </h1>

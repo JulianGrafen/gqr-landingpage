@@ -6121,6 +6121,16 @@ body.trial-modal-open {
   white-space: nowrap;
 }
 
+/* Mobil liegt die Dropzone unter dem Falz: Hero-CTA übernimmt deren Primärfarbe. */
+@media (max-width: 1023px) {
+  .sds-hero__buy-primary {
+    border-color: var(--cta-orange-border);
+    background: var(--cta-orange-gradient);
+    color: var(--cta-orange-fg) !important;
+    box-shadow: 0 10px 24px rgba(227, 84, 32, 0.32);
+  }
+}
+
 .sds-hero__buy-link {
   display: inline-flex;
   align-items: center;

@@ -14,7 +14,7 @@ export const EXCEL_COMPARISON = {
   eyebrow: 'Excel vs. Gefahrstoff-QR',
   headline: 'Warum scheitern Excel-Listen bei der Gefahrstoffdokumentation?',
   intro:
-    'Die Pflichtangaben nach § 6 GefStoffV lassen sich in Excel abbilden. Im Alltag scheitert es an drei Stellen: SDB-Versionen liegen verstreut in E-Mails und Ordnern, Aktualisierungen bleiben liegen, und im Ernstfall fehlt die Information am Regal.',
+    'Die Pflichtangaben nach § 6 GefStoffV lassen sich in Excel abbilden. Der Unterschied zeigt sich bei laufender Pflege, mehreren Standorten und dem Nachweis von Änderungen.',
   caption: 'Manuelle Pflege in Excel und Word im Vergleich zum digitalen Workflow mit Gefahrstoff-QR',
   columnLabels: {
     criterion: 'Kriterium',

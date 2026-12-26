@@ -125,11 +125,9 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  headline: 'Gefahrstoff­kataster, Betriebs­anweisungen & QR-Codes',
  headlineAccent: 'für die Kfz-Werkstatt.',
  subheadlineParagraphs: [
- 'Sicherheitsdatenblatt hochladen: KI-gestützter Entwurf für das Gefahrstoffverzeichnis (§ 6 GefStoffV) und die Betriebsanweisung (gemäß TRGS 555). Sie prüfen und geben frei.',
- 'Bremsenreiniger-SDB mit 1 Klick live testen oder eigenes Werkstatt-SDB hochladen, ohne Login.',
+ 'Bremsenreiniger, Öle, Lacke: Niemand in der Werkstatt hat Zeit, Sicherheitsdatenblätter abzutippen. PDF hochladen, KI-gestützten Entwurf für Verzeichnis (§ 6 GefStoffV) und Betriebsanweisung (gemäß TRGS 555) prüfen, freigeben.',
  ],
  secondaryLinks: [
- { label: 'Typische Werkstatt-Gefahrstoffe ansehen', href: '#werkstatt-stoffe' },
  { label: 'Kataster in 48 Stunden erstellen lassen', href: '/wissen/gefahrstoffkataster-erstellen-lassen/' },
  ],
  ctaRow: CEO_GEMINI_KFZ_HERO_CTA_ROW,

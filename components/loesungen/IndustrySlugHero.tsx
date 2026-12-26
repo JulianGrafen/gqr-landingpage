@@ -1,25 +1,26 @@
 import Link from 'next/link';
 import { SlugHeroSubheadline } from '@/components/programmatic-seo/SlugHeroSubheadline';
 import { SlugHeroUspSection } from '@/components/programmatic-seo/SlugHeroUspSection';
+import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import {
+  DEFAULT_SLUG_HERO_DEMO_CTA,
+  DEFAULT_SLUG_HERO_SOLUTION,
   DEFAULT_SLUG_HERO_USP_BULLETS,
   SLUG_HERO_PROOF_LINE,
 } from '@/config/programmatic-seo/defaults';
 import type { IndustrySolution } from '@/config/industry-solutions';
 import { getOrphanHubIndustryLink } from '@/config/internal-links/hub-spotlights';
-import { resolveMarketingHomeHref } from '@/config/site-seo';
 
 type Props = {
   data: IndustrySolution;
 };
 
 function industryHeroLeadParagraphs(data: IndustrySolution): readonly string[] {
-  return data.heroLeadParagraphs?.length ? data.heroLeadParagraphs : [data.heroText];
+  return data.heroLeadParagraphs?.length ? data.heroLeadParagraphs : [data.heroText, DEFAULT_SLUG_HERO_SOLUTION];
 }
 
 /** Hero aller `loesungen/[slug]`-Seiten (außer statischer Kfz-Werkstatt-Export). */
 export function IndustrySlugHero({ data }: Props) {
-  const marketingHome = resolveMarketingHomeHref();
   const orphanHubLink = getOrphanHubIndustryLink(data.slug);
   const heroSecondaryLinks = data.heroSecondaryLinks?.length
     ? [...data.heroSecondaryLinks, ...(orphanHubLink ? [orphanHubLink] : [])]
@@ -32,7 +33,7 @@ export function IndustrySlugHero({ data }: Props) {
       <p className="gqr-kicker">{data.heroKicker ?? 'Branchenlösung'}</p>
       <h1
         id="industry-hero-title"
-        className="mt-3 text-3xl font-black leading-tight tracking-tight text-[#f0f6ff] sm:text-4xl lg:text-[2.35rem] lg:leading-[1.15]"
+        className={`mt-3 font-black leading-tight tracking-tight text-[#f0f6ff] lg:text-[2.35rem] lg:leading-[1.15] ${PSEO_HERO_TITLE_SIZE}`}
       >
         {data.title}
       </h1>
@@ -64,10 +65,10 @@ export function IndustrySlugHero({ data }: Props) {
           ))
         ) : (
           <a
-            href={marketingHome}
+            href={DEFAULT_SLUG_HERO_DEMO_CTA.href}
             className="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-white/20 px-6 py-3 text-sm font-semibold text-[#f0f6ff] no-underline transition hover:border-white/35 hover:bg-white/[0.06]"
           >
-            Zur Startseite
+            {DEFAULT_SLUG_HERO_DEMO_CTA.label}
           </a>
         )}
       </div>

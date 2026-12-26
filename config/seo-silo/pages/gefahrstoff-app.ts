@@ -56,7 +56,7 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  id: 'ghs',
  title: 'GHS und Hinweise aus freigegebenem Datensatz',
  description:
- 'Kennzeichnung und Handlungshinweise aus dem hinterlegten Sicherheitsdatenblatt — relevant bei CLP-Anpassungen bis Mai 2026.',
+ 'Kennzeichnung und Handlungshinweise aus dem hinterlegten Sicherheitsdatenblatt — relevant bei neuen CLP-Einstufungen.',
  },
  {
  id: 'erste-hilfe',

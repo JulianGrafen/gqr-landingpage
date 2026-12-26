@@ -53,7 +53,7 @@ export function GefahrstoffkatasterSoftwareSiloPage() {
  </LandingProseSection>
 
  <LandingProseSection
- id="nachweisorientiertheit"
+ id="nachweisfuehrung"
  eyebrow="Compliance & Haftung"
  title="Beweislastumkehr bei Audits: Warum Dateiformate allein keine Prüfnachweise ersetzen"
  variant="raised"
