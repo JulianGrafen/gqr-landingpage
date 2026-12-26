@@ -1,6 +1,7 @@
 import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import Link from 'next/link';
-import { BetriebsanweisungHeroUspSection } from '@/components/betriebsanweisung/BetriebsanweisungHeroUspSection';
+import { UspTiles } from '@/components/marketing/UspTiles';
+import { BETRIEBSANWEISUNG_USP_TILES } from '@/config/usp-tiles';
 import { SlugHeroSubheadline } from '@/components/programmatic-seo/SlugHeroSubheadline';
 import { SLUG_HERO_PROOF_LINE } from '@/config/programmatic-seo/defaults';
 import { BETRIEBSANWEISUNG_HUB_HERO_LEAD } from '@/config/betriebsanweisung/hero-copy';
@@ -24,6 +25,7 @@ export function BetriebsanweisungHubHero({ breadcrumbs, substanceCount }: Props)
         Betriebsanweisungen für Gefahrstoffe von A bis Z
       </h1>
       <SlugHeroSubheadline id="ba-hub-hero-subheadline" paragraphs={BETRIEBSANWEISUNG_HUB_HERO_LEAD} />
+      <UspTiles tiles={BETRIEBSANWEISUNG_USP_TILES} className="mt-6" />
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
         <a href="#stoffe-a-z" className="gqr-cta-secondary gqr-cta-secondary--md inline-flex justify-center">
           Stoff auswählen ↓
@@ -40,7 +42,6 @@ export function BetriebsanweisungHubHero({ breadcrumbs, substanceCount }: Props)
         Ihr Stoff fehlt? Der Entwurf funktioniert mit jedem Sicherheitsdatenblatt, nicht nur mit den Stoffen dieser
         Liste.
       </p>
-      <BetriebsanweisungHeroUspSection className="mt-8" />
     </>
   );
 }

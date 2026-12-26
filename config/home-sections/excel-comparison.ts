@@ -1,6 +1,6 @@
 /**
  * Vergleich Excel-Gefahrstoffliste vs. Gefahrstoff-QR.
- * Konsumenten: <ExcelComparisonSection> (Startseite, semantische <table>, 5 Kernzeilen) und /llms.txt.
+ * Konsument: /llms.txt (die Startseite zeigt die Kurzfassung aus pain-solution.ts).
  */
 
 export interface ExcelComparisonRow {

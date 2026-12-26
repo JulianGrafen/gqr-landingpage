@@ -1,3 +1,4 @@
+import { SIFA_USP_TILES } from '@/config/usp-tiles';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
 import type { HeroCopy } from '@/config/home-sections/hero';
 import type { SeoFaqItem } from '@/lib/seo/seo-faq-types';
@@ -13,18 +14,18 @@ export const SIFA_SELBSTSTAENDIG = {
   metaTitle: SIFA_SELBSTSTAENDIG_STRIKING.metaTitle,
   metaDescription: SIFA_SELBSTSTAENDIG_STRIKING.metaDescription,
   staticHero: {
+    uspTiles: SIFA_USP_TILES,
     eyebrow: 'Multi-Mandant für externe Sicherheitsfachkräfte',
     headline: 'Gefahrstoffverzeichnis für alle Mandanten',
     headlineAccent: 'ohne Excel-Zettelwirtschaft.',
     subheadlineParagraphs: [
-      'Sicherheitsdatenblatt hochladen: KI-gestützter Entwurf für § 6 GefStoffV und Betriebsanweisungen (gemäß TRGS 555). Sie prüfen und geben fachlich frei.',
-      `Bis ${SIFA_MANDANT_INCLUDED} Mandantenbetriebe inklusive, saubere Trennung nach Werk und Tätigkeit. ${SIFA_MANDANT_EXTENSION_LABEL}.`,
+      'Sicherheitsdatenblatt hochladen, KI-gestützten Entwurf prüfen und fachlich freigeben.',
+      `Bis ${SIFA_MANDANT_INCLUDED} Mandantenbetriebe inklusive. ${SIFA_MANDANT_EXTENSION_LABEL}.`,
     ],
-    secondaryLinks: [
-      { label: 'SiFa-Tarif & Preise', href: '#preise?tab=sifa' },
-      { label: 'Multi-Mandant im Detail', href: '#fuer-sifas' },
-      { label: 'SDB jetzt im Browser testen', href: '#live-demo' },
-    ],
+    ctaRow: {
+      primary: { label: 'Ohne Login live testen', href: '#live-demo' },
+      secondary: { label: 'SiFa-Tarif & Preise', href: '#preise?tab=sifa' },
+    },
   } satisfies HeroCopy,
   faq: [
     {

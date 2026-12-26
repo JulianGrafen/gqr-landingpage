@@ -58,7 +58,7 @@ function collectStrings(entry: IndustrySolution): string[] {
     entry.handwerkAbsatz,
     ...entry.typischeStoffe,
     ...(entry.heroLeadParagraphs ?? []),
-    ...(entry.heroUspBullets ?? []),
+    ...(entry.heroUspTiles ?? []).flatMap((tile) => [tile.title, tile.text]),
   ];
   const pseo = entry.pseo;
   if (!pseo) return base;

@@ -1,3 +1,4 @@
+import { UspTiles } from '@/components/marketing/UspTiles';
 import { HOME_HERO, HOME_HERO_H1_UNBROKEN_COMPOUND, type HeroCopy } from '@/config/home-sections/hero';
 
 type HomeHeroCopyProps = {
@@ -41,18 +42,7 @@ export function HomeHeroCopy({ copy = HOME_HERO }: HomeHeroCopyProps) {
           </p>
         ))}
       </div>
-      {copy.outcomeBullets?.length ? (
-        <ul className="sds-hero__outcomes" aria-label="Vorteile">
-          {copy.outcomeBullets.map((bullet) => (
-            <li key={bullet}>
-              <span className="sds-hero__outcomes-mark" aria-hidden="true">
-                ✓
-              </span>
-              <span>{bullet}</span>
-            </li>
-          ))}
-        </ul>
-      ) : null}
+      {copy.uspTiles?.length ? <UspTiles tiles={copy.uspTiles} className="sds-hero__usps" /> : null}
       <div className="sds-hero__buy-row">
         {copy.ctaRow ? (
           <>

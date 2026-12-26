@@ -2,7 +2,8 @@ import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import Link from 'next/link';
 import { BA_PILL_LIST, BA_PROSE } from '@/components/betriebsanweisung/ba-page-layout';
-import { BetriebsanweisungHeroUspSection } from '@/components/betriebsanweisung/BetriebsanweisungHeroUspSection';
+import { UspTiles } from '@/components/marketing/UspTiles';
+import { BETRIEBSANWEISUNG_USP_TILES } from '@/config/usp-tiles';
 import { SlugHeroSubheadline } from '@/components/programmatic-seo/SlugHeroSubheadline';
 import { SLUG_HERO_PROOF_LINE } from '@/config/programmatic-seo/defaults';
 import { buildBetriebsanweisungHeroSubheadlineParagraphs } from '@/config/betriebsanweisung/hero-copy';
@@ -49,6 +50,7 @@ export function BetriebsanweisungSlugHero({
       </h1>
       <SlugHeroSubheadline id="ba-hero-subheadline" paragraphs={heroSubheadlineParagraphs} />
       {complianceNotice ? <BetriebsanweisungGeminiCroComplianceNotice text={complianceNotice} /> : null}
+      <UspTiles tiles={BETRIEBSANWEISUNG_USP_TILES} className="mt-6" />
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
         <a
           href={primaryHref}
@@ -70,7 +72,6 @@ export function BetriebsanweisungSlugHero({
         )}
       </div>
       <p className="mt-3 text-xs text-[#8fa4c0]">{SLUG_HERO_PROOF_LINE}</p>
-      <BetriebsanweisungHeroUspSection className="mt-8" />
       {entry.typicalIndustries.length > 0 ? (
         <div className={`${BA_PROSE} mt-6`}>
           <p className="text-xs font-medium text-[#8fa4c0]">Typische Branchen:</p>

@@ -1,3 +1,4 @@
+import { DEFAULT_USP_TILES, SIFA_USP_TILES, type UspTile } from '@/config/usp-tiles';
 import type { IndustryPseoContent } from '@/config/loesungen/types';
 
 /**
@@ -78,8 +79,8 @@ export interface IndustrySolution {
  heroText: string;
  /** Optional: mehrere Absätze statt einem `heroText`-Block. */
  heroLeadParagraphs?: readonly string[];
- /** Optional: eigene USP-Liste; sonst `DEFAULT_SLUG_HERO_USP_BULLETS`. */
- heroUspBullets?: readonly string[];
+ /** Optional: eigene USP-Liste; sonst `DEFAULT_USP_TILES`. */
+ heroUspTiles?: readonly UspTile[];
  typischeStoffe: string[];
  spezifischerVorteil: string;
  /** Längerer Absatz für den Mittelteil */
@@ -121,11 +122,12 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  metaDescription:
  'Software für Kfz-Werkstätten: SDB von Bremsenreiniger und Öl hochladen, Verzeichnis und Betriebsanweisungen prüfen, QR-Codes anbringen. Kostenlos testen.',
  staticHero: {
+ uspTiles: DEFAULT_USP_TILES,
  eyebrow: 'Gefahrstoff-Software für Kfz-Werkstätten',
  headline: 'Gefahrstoff­kataster, Betriebs­anweisungen & QR-Codes',
  headlineAccent: 'für die Kfz-Werkstatt.',
  subheadlineParagraphs: [
- 'Bremsenreiniger, Öle, Lacke: Niemand in der Werkstatt hat Zeit, Sicherheitsdatenblätter abzutippen. PDF hochladen, KI-gestützten Entwurf für Verzeichnis (§ 6 GefStoffV) und Betriebsanweisung (gemäß TRGS 555) prüfen, freigeben.',
+ 'Bremsenreiniger, Öle, Lacke: Sicherheitsdatenblatt hochladen, KI-gestützten Entwurf für Verzeichnis und Betriebsanweisung prüfen, freigeben.',
  ],
  secondaryLinks: [
  { label: 'Kataster in 48 Stunden erstellen lassen', href: '/wissen/gefahrstoffkataster-erstellen-lassen/' },
@@ -1353,12 +1355,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  'Sie betreuen mehrere Kundenbetriebe mit Gefahrstoffverzeichnis, Betriebsanweisungen und Freigaben nach § 14 GefStoffV. Statt verstreuter Excel-Dateien und Sicherheitsdatenblätter per E-Mail bündelt Gefahrstoff-QR Mandanten, Werke und Tätigkeiten getrennt in einem Zugang.',
  'Der Tarif SiFa Multi-Mandant unterstützt die Mandantentrennung; Sie prüfen KI-gestützte Entwürfe (gemäß TRGS 555) als Vorprüfung zur fachlichen Freigabe durch die SiFa bzw. den Arbeitgeber.',
  ],
- heroUspBullets: [
- 'SDB hochladen, Entwurf zur fachlichen Prüfung, QR-Code am Gefahrstoffschrank',
- 'Mandanten-, Werks- und Tätigkeitstrennung im SiFa Multi-Mandant-Tarif',
- 'Begehungs-Modus: Stoffe vorab erfassen, auch wenn das SDB noch fehlt',
- 'PDF- und Excel-Export des Gefahrstoffverzeichnisses je Mandant',
- ],
+ heroUspTiles: SIFA_USP_TILES,
  heroText:
  'Externe Fachkräfte für Arbeitssicherheit jonglieren Mandantenlisten, SDB-Postfächer und alte Betriebsanweisungen. Ein klarer Stand je Kundenbetrieb reduziert Nacharbeit vor der Begehung.',
  typischeStoffe: [

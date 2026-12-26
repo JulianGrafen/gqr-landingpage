@@ -18,7 +18,6 @@ import { ProductShowcaseSection } from '@/components/home/ProductShowcaseSection
 import { QrPracticeSection } from '@/components/home/QrPracticeSection';
 import { RoiCalculatorSection } from '@/components/home/RoiCalculatorSection';
 import { SocialProofSection } from '@/components/home/SocialProofSection';
-import { ExcelComparisonSection } from '@/components/home/ExcelComparisonSection';
 import { HomeFaqContactFooter } from '@/components/home/HomeFaqContact';
 import { HomeFaqItems } from '@/components/home/HomeFaqItems';
 import { HomeHeroCopy } from '@/components/home/HomeHeroCopy';
@@ -87,7 +86,6 @@ const updatedHtml = replaceMarkedBlocks(html, {
   FAQ_ITEMS: () => renderHtml(<HomeFaqItems items={LANDING_HOME_PURCHASE_FAQ} />),
   FAQ_EXPERT_ITEMS: () => renderHtml(<HomeFaqExpertToggle />),
   FAQ_FOOTER: () => renderHtml(<HomeFaqContactFooter />),
-  EXCEL_COMPARISON: () => renderHtml(<ExcelComparisonSection />),
   AUDIENCE_SPLIT: () => renderHtml(<AudienceSplitSection />),
   PRODUCT_SHOWCASE: () => renderHtml(<ProductShowcaseSection />),
   QR_PRACTICE: () => renderHtml(<QrPracticeSection hasPracticePhoto={hasQrPracticePhoto} />),

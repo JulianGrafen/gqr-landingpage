@@ -1,14 +1,14 @@
 import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import Link from 'next/link';
 import { SlugHeroSubheadline } from '@/components/programmatic-seo/SlugHeroSubheadline';
-import { SlugHeroUspSection } from '@/components/programmatic-seo/SlugHeroUspSection';
+import { UspTiles } from '@/components/marketing/UspTiles';
 import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
 import {
   DEFAULT_SLUG_HERO_DEMO_CTA,
   DEFAULT_SLUG_HERO_SOLUTION,
-  DEFAULT_SLUG_HERO_USP_BULLETS,
   SLUG_HERO_PROOF_LINE,
 } from '@/config/programmatic-seo/defaults';
+import { DEFAULT_USP_TILES } from '@/config/usp-tiles';
 import type { IndustrySolution } from '@/config/industry-solutions';
 import { getOrphanHubIndustryLink } from '@/config/internal-links/hub-spotlights';
 
@@ -39,12 +39,8 @@ export function IndustrySlugHero({ data }: Props) {
         {data.title}
       </h1>
       <SlugHeroSubheadline id="industry-hero-subheadline" paragraphs={industryHeroLeadParagraphs(data)} />
-      {data.pseo ? (
-        <p className="mt-6 rounded-xl border border-white/10 bg-[#162340]/40 px-4 py-4 text-sm leading-relaxed text-[#c8d4e6]">
-          {data.pseo.aeoAnswer}
-        </p>
-      ) : null}
-      <div className="mt-10 flex flex-wrap gap-3">
+      <UspTiles tiles={data.heroUspTiles ?? DEFAULT_USP_TILES} className="mt-6" />
+      <div className="mt-6 flex flex-wrap gap-3">
         {data.primaryCta ? (
           <a href={data.primaryCta.href} className="gqr-cta-primary gqr-cta-primary--md">
             {data.primaryCta.label}
@@ -74,11 +70,11 @@ export function IndustrySlugHero({ data }: Props) {
         )}
       </div>
       <p className="mt-3 text-xs text-[#8fa4c0]">{SLUG_HERO_PROOF_LINE}</p>
-      <SlugHeroUspSection
-        bullets={data.heroUspBullets ?? DEFAULT_SLUG_HERO_USP_BULLETS}
-        headingId="industry-hero-benefits-title"
-        className="mt-8"
-      />
+      {data.pseo ? (
+        <p className="mt-6 rounded-xl border border-white/10 bg-[#162340]/40 px-4 py-4 text-sm leading-relaxed text-[#c8d4e6]">
+          {data.pseo.aeoAnswer}
+        </p>
+      ) : null}
     </>
   );
 }
