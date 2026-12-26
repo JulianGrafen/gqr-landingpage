@@ -1,4 +1,7 @@
 import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
+import { UspTiles } from '@/components/marketing/UspTiles';
+import { SLUG_HERO_PROOF_LINE } from '@/config/programmatic-seo/defaults';
+import { DEFAULT_USP_TILES } from '@/config/usp-tiles';
 import type { SeoSiloHero } from '@/config/seo-silo/types';
 import { LandingCtaLink } from '@/components/seo-silo/LandingCtaLink';
 
@@ -44,9 +47,7 @@ export function LandingHeroWithMedia({
               {hero.h1}
             </h1>
             <p className="gqr-section-sub mt-6 max-w-2xl">{hero.lead}</p>
-            {hero.proofLine ? (
-              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-gqr-muted">{hero.proofLine}</p>
-            ) : null}
+            <UspTiles tiles={DEFAULT_USP_TILES} className="mt-6" />
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <LandingCtaLink cta={hero.primaryCta} variant="primary" />
@@ -55,20 +56,9 @@ export function LandingHeroWithMedia({
               ) : null}
             </div>
 
-            {hero.trustBullets?.length ? (
-              <ul
-                className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm text-gqr-muted"
-                aria-label="Vertrauenshinweise"
-              >
-                {hero.trustBullets.map((item) => (
-                  <li key={item} className="flex items-center gap-2">
-                    <span className="font-bold text-gqr-trust" aria-hidden="true">
-                      ✓
-                    </span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
+            <p className="mt-3 text-xs text-gqr-muted">{SLUG_HERO_PROOF_LINE}</p>
+            {hero.proofLine ? (
+              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-gqr-muted">{hero.proofLine}</p>
             ) : null}
           </div>
 

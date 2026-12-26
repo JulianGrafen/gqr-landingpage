@@ -1,26 +1,13 @@
 import { HOME_SECTION_STYLES as styles } from '@/components/home/home-section-styles';
-import { PAIN_SOLUTION, type PainSolutionCard } from '@/config/home-sections/pain-solution';
+import { PAIN_SOLUTION } from '@/config/home-sections/pain-solution';
 
-function PainCard({ card }: { card: PainSolutionCard }) {
-  return (
-    <li className={`${styles.card} flex h-full flex-col`}>
-      <p className="mb-2 text-xs font-bold uppercase tracking-wider text-[#8fa4c0]">{PAIN_SOLUTION.painLabel}</p>
-      <p className="m-0 text-base leading-relaxed text-[#c5d0e2]">{card.pain}</p>
-      <div className="mt-5 border-0 border-t border-solid border-white/[0.08] pt-5">
-        <h3 className={styles.cardTitle}>
-          <span className={styles.checkmark} aria-hidden="true">
-            ✓{' '}
-          </span>
-          {card.solutionTitle}
-        </h3>
-        <p className={styles.cardText}>{card.solution}</p>
-      </div>
-    </li>
-  );
-}
+const ROW_BORDER = 'border-0 border-t border-solid border-white/[0.08]';
+const HEAD_CELL = 'px-6 py-4 text-left text-sm font-bold';
 
-/** Startseiten-Block direkt nach dem Hero (AEO:PAIN_SOLUTION): Problem und Lösung je Karte. */
+/** Startseiten-Block nach dem Hero (AEO:PAIN_SOLUTION): Vorher/Nachher als Tabelle, auf Handys gestapelt. */
 export function PainSolutionSection() {
+  const { columnLabels, rows, cta } = PAIN_SOLUTION;
+
   return (
     <section
       id={PAIN_SOLUTION.sectionId}
@@ -29,19 +16,41 @@ export function PainSolutionSection() {
     >
       <div className={styles.container}>
         <header className={styles.header}>
-          <p className={styles.eyebrow}>{PAIN_SOLUTION.eyebrow}</p>
           <h2 id={PAIN_SOLUTION.headlineId} className={styles.headline}>
             {PAIN_SOLUTION.headline}
           </h2>
         </header>
-        <ul className="m-0 grid list-none gap-6 p-0 md:grid-cols-3">
-          {PAIN_SOLUTION.cards.map((card) => (
-            <PainCard key={card.id} card={card} />
-          ))}
-        </ul>
+        <div className="mx-auto max-w-4xl overflow-hidden rounded-2xl border border-solid border-white/[0.08] bg-[#0f1e35]/60">
+          <table className="w-full border-collapse text-left max-md:block">
+            <thead className="max-md:sr-only">
+              <tr>
+                <th scope="col" className={`${HEAD_CELL} text-[#8fa4c0]`}>{columnLabels.situation}</th>
+                <th scope="col" className={`${HEAD_CELL} text-[#8fa4c0]`}>{columnLabels.before}</th>
+                <th scope="col" className={`${HEAD_CELL} bg-teal-300/[0.06] text-teal-300`}>{columnLabels.after}</th>
+              </tr>
+            </thead>
+            <tbody className="max-md:block">
+              {rows.map((row) => (
+                <tr key={row.situation} className={`max-md:block max-md:px-5 max-md:py-4 max-md:first:border-t-0 ${ROW_BORDER}`}>
+                  <th scope="row" className="text-sm font-semibold text-[#8fa4c0] max-md:block md:px-6 md:py-5">
+                    {row.situation}
+                  </th>
+                  <td className="text-base text-[#a9bad2] max-md:mt-1 max-md:block md:px-6 md:py-5">
+                    <span className="mr-2 text-[#ff6b35]" aria-hidden="true">✕</span>
+                    {row.before}
+                  </td>
+                  <td className="text-base font-bold text-[#f0f6ff] max-md:mt-1 max-md:block md:bg-teal-300/[0.06] md:px-6 md:py-5">
+                    <span className={`mr-2 ${styles.checkmark}`} aria-hidden="true">✓</span>
+                    {row.after}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <p className="mb-0 mt-8 text-center">
-          <a className={styles.secondaryLink} href={PAIN_SOLUTION.cta.href}>
-            {PAIN_SOLUTION.cta.label}
+          <a className={styles.secondaryLink} href={cta.href}>
+            {cta.label}
           </a>
         </p>
       </div>

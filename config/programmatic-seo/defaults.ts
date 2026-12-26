@@ -1,8 +1,5 @@
-import { HOME_HERO, HOME_LIVE_DEMO_HREF } from '@/config/home-sections/hero';
+import { HOME_LIVE_DEMO_HREF } from '@/config/home-sections/hero';
 import { DSGVO_HOSTING_BADGE } from '@/config/legal/site-copy';
-
-/** Standard-USP unter dem Hero (Startseite + Branchen-Slugs ohne eigene Liste). */
-export const DEFAULT_SLUG_HERO_USP_BULLETS = HOME_HERO.benefitBullets;
 
 /** Vertrauensmerkmale unter der SDB-Dropzone (überall gleich). */
 export const SDB_DROPZONE_TRUST_FEATURES = [

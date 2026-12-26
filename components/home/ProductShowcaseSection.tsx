@@ -3,7 +3,7 @@ import { GqrProductScreenshot } from '@/components/home/GqrProductScreenshot';
 import { HOME_SECTION_STYLES as styles } from '@/components/home/home-section-styles';
 import { YouTubeFacade } from '@/components/home/YouTubeFacade';
 import { BaPreviewTiltFrame } from '@/components/ui/BaPreviewTiltFrame';
-import { CORE_FEATURES, type CoreFeatureCard } from '@/config/home-sections/core-features';
+import { CORE_FEATURES } from '@/config/home-sections/core-features';
 import { OUTPUT_PREVIEW } from '@/config/home-sections/output-preview';
 import { PRODUCT_DEMO_TABS, type ProductDemoTab } from '@/config/home-sections/product-demo-tabs';
 
@@ -131,20 +131,9 @@ function BetriebsanweisungPreview() {
   );
 }
 
-function FeatureCard({ card }: { card: CoreFeatureCard }) {
-  return (
-    <li className={`${styles.card} flex h-full flex-col`}>
-      <p className="mb-2 text-xs font-bold uppercase tracking-wider text-teal-400">{card.eyebrow}</p>
-      <h4 className={styles.cardTitle}>{card.title}</h4>
-      <p className={styles.cardText}>{card.description}</p>
-      <CheckList items={card.points} />
-    </li>
-  );
-}
-
 /**
  * Block 3 der Startseite (AEO:PRODUCT_SHOWCASE, #funktionen): echte Oberfläche im oberen Drittel,
- * danach Video-Tabs, A4-Muster der Betriebsanweisung und die Kernfunktionen im 3-Spalten-Raster.
+ * danach Video-Tabs und A4-Muster der Betriebsanweisung.
  */
 export function ProductShowcaseSection() {
   const { importHint, appShowcase } = CORE_FEATURES;
@@ -165,13 +154,6 @@ export function ProductShowcaseSection() {
         <DemoVideoTabs />
 
         <BetriebsanweisungPreview />
-
-        <h3 className={`${SUBHEADLINE_CLASS} ${styles.redundantOnMobile} mb-8 mt-16 text-center lg:mt-24`}>{CORE_FEATURES.cardsHeadline}</h3>
-        <ul className={`m-0 grid list-none gap-6 p-0 md:grid-cols-3 ${styles.redundantOnMobile}`}>
-          {CORE_FEATURES.cards.map((card) => (
-            <FeatureCard key={card.eyebrow} card={card} />
-          ))}
-        </ul>
 
         <aside
           className="mx-auto mt-8 flex max-w-3xl flex-col items-center gap-2 rounded-2xl border border-white/[0.08] bg-[#0f1e35]/40 px-6 py-5 text-center sm:flex-row sm:text-left"

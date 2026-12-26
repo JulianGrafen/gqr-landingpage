@@ -23,7 +23,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  eyebrow: 'Gefahrstoffkataster-Software · § 6 GefStoffV',
  h1: 'Gefahrstoffkataster Software: Sicherheitsdatenblatt hochladen statt abtippen',
  lead:
- 'In Excel veralten SDB-Versionen, und niemand sieht, wer was geändert hat. Gefahrstoff-QR liest Ihre PDFs aus, erstellt einen KI-gestützten Entwurf fürs Verzeichnis und führt jede Änderung im Revisionsverlauf. Sie prüfen und geben frei.',
+ 'In Excel veralten SDB-Versionen, und niemand sieht, wer was geändert hat. Gefahrstoff-QR führt beides in einem Verzeichnis zusammen. Sie prüfen und geben frei.',
  proofLine:
  'Rechenbeispiel: 50 Stoffe × 20 Minuten manuelles Abtippen = über 16 Stunden Ersterfassung, dazu die laufende Pflege.',
  primaryCta: {
@@ -36,11 +36,6 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  href: '#silo-roi',
  external: false,
  },
- trustBullets: [
- 'Keine Kreditkarte',
- 'Erste Stoffe in Minuten',
- 'Export für Behördenkontrollen',
- ],
  },
  features: {
  sectionTitle: 'Was professionelle Gefahrstoffkataster-Software leisten muss',

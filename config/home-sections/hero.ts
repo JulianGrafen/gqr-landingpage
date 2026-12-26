@@ -3,6 +3,7 @@ import { AUDIENCE_SPLIT_ANCHOR_ID } from '@/config/home-sections/audience-split'
 import { HOME_PRIMARY_CTA, type HomeCtaLink } from '@/config/home-sections/cta';
 import { PRICING_PAGE_PATH } from '@/config/pricing-page-seo';
 import { SITE_NAV_PRICING_LINK } from '@/config/site-nav';
+import { DEFAULT_USP_TILES, type UspTile } from '@/config/usp-tiles';
 
 /**
  * Hero und Kopfnavigation der Startseite (5-Sekunden-Test: Was, für wen, welcher Nutzen).
@@ -37,8 +38,8 @@ export interface HeroCopy {
   subheadlineParagraphs: readonly string[];
   /** Optionale Sekundärlinks unter der Subheadline (Primär-CTA bleibt die SDB-Dropzone darunter). */
   secondaryLinks?: readonly NavLink[];
-  /** Alleinstellungsmerkmale direkt unter der Subheadline (je eine Zeile). */
-  outcomeBullets?: readonly string[];
+  /** Alleinstellungsmerkmale als Kacheln direkt unter der Subheadline. */
+  uspTiles?: readonly UspTile[];
   /** Kaufweg neben der Dropzone: Registrierung plus Text-Link für externe SiFas. */
   ctaRow?: HeroCtaRow;
   /** Kurze Vertrauenszeile direkt unter der Kaufzeile (Hosting, AVV, Zahlungsweg). */
@@ -58,13 +59,9 @@ export const HOME_HERO = {
   headline: `${HOME_HERO_H1_UNBROKEN_COMPOUND} ohne Excel-Pflege`,
   headlineAccent: 'und Audit-Hektik.',
   subheadlineParagraphs: [
-    'Schluss mit dem Abtippen von Sicherheitsdatenblättern: PDF hochladen, KI-gestützten Entwurf für Gefahrstoffverzeichnis (§ 6 GefStoffV) und Betriebsanweisung (TRGS 555) prüfen, freigeben.',
+    'Sicherheitsdatenblatt hochladen, KI-gestützten Entwurf für Verzeichnis und Betriebsanweisung prüfen, freigeben.',
   ],
-  outcomeBullets: [
-    'Angaben mit Fundstelle im SDB, direkt nachprüfbar',
-    'Hinweise auf TRGS-510-Konflikte je Lagerort',
-    'Notfallinfos per QR-Code am Gebinde, ohne App',
-  ],
+  uspTiles: DEFAULT_USP_TILES,
   ctaRow: {
     primary: {
       label: 'Ohne Login live testen',
@@ -76,11 +73,4 @@ export const HOME_HERO = {
     },
   },
   trustLine: 'Hosting Frankfurt (EU) · AVV Art. 28 DSGVO · Kauf auf Rechnung',
-  /** Nutzen-Bullets für pSEO-Heros (`config/programmatic-seo/defaults.ts`, Betriebsanweisung). */
-  benefitBullets: [
-    'Gefahrstoffe aus dem Sicherheitsdatenblatt anlegen statt abtippen',
-    'TRGS-510-Zusammenlagerungscheck pro Lagerort',
-    'Sicherheitsdatenblatt & Notfallinfos per QR-Code am Gebinde',
-    'KI-gestützter Entwurf für Betriebsanweisungen (gemäß TRGS 555)',
-  ],
 } as const;

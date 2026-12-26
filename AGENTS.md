@@ -20,7 +20,7 @@ Unser Ziel ist 100 % Product-Led Growth (Self-Serve ohne Verkaufsgespräche).
 ## 4. Programmatische Slug-Seiten (`[slug]`)
 Neue dynamische SEO-Routen (Betriebsanweisung, Lösungen, künftige Serien) bauen auf **gemeinsamen Bausteinen** auf — keine Einzelkopien im `page.tsx`:
 - **Layout:** `PSEO_*` aus `components/programmatic-seo/slug-page-layout.ts` (Betriebsanweisung: `BA_*`-Alias).
-- **Hero:** `SlugHeroSubheadline` (mehrere Absätze), `SlugHeroUspSection` (Checkliste wie Startseite), Proof-Zeile `SLUG_HERO_PROOF_LINE`.
+- **Hero:** `SlugHeroSubheadline` (mehrere Absätze), `UspTiles` (USP-Kacheln wie Startseite, Copy in `config/usp-tiles.ts`), Proof-Zeile `SLUG_HERO_PROOF_LINE`.
 - **SDB-Dropzone:** `SdbLivePreviewDropzone` (`variant="next"`) + `SdbTrustFeatureList` (teal ✓).
 - **Marke / Home:** `GqrBrandLogo` + `resolveMarketingHomeHref()`; Breadcrumbs: `marketingHomeBreadcrumbItem()`.
 - **Copy:** serienspezifisch in `config/<serie>/`, USP/Trust-Defaults in `config/programmatic-seo/defaults.ts`.

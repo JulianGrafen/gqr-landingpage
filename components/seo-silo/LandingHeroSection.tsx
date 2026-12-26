@@ -2,11 +2,9 @@ import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-la
 import type { SeoSiloHero } from '@/config/seo-silo/types';
 import { LandingCtaLink } from '@/components/seo-silo/LandingCtaLink';
 import { SlugHeroSubheadline } from '@/components/programmatic-seo/SlugHeroSubheadline';
-import { SlugHeroUspSection } from '@/components/programmatic-seo/SlugHeroUspSection';
-import {
-  DEFAULT_SLUG_HERO_USP_BULLETS,
-  SLUG_HERO_PROOF_LINE,
-} from '@/config/programmatic-seo/defaults';
+import { UspTiles } from '@/components/marketing/UspTiles';
+import { DEFAULT_USP_TILES } from '@/config/usp-tiles';
+import { SLUG_HERO_PROOF_LINE } from '@/config/programmatic-seo/defaults';
 
 type LandingHeroSectionProps = SeoSiloHero & {
   id?: string;
@@ -36,6 +34,7 @@ export function LandingHeroSection({
           {h1}
         </h1>
         <SlugHeroSubheadline id={`${id}-subheadline`} paragraphs={[lead]} className="text-gqr-muted sm:text-lg" />
+        <UspTiles tiles={DEFAULT_USP_TILES} className="mt-6" />
         {proofLine ? (
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-gqr-muted">{proofLine}</p>
         ) : (
@@ -58,13 +57,7 @@ export function LandingHeroSection({
               </li>
             ))}
           </ul>
-        ) : (
-          <SlugHeroUspSection
-            bullets={DEFAULT_SLUG_HERO_USP_BULLETS}
-            headingId={`${id}-benefits-title`}
-            className="mt-8"
-          />
-        )}
+        ) : null}
       </div>
     </header>
   );
