@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import type { SeoSiloPageConfig, SeoSiloStep } from '@/config/seo-silo/types';
 
 export const KATASTER_ERSTELLEN_SILO_PATH = '/wissen/gefahrstoffkataster-erstellen/';
@@ -98,7 +99,7 @@ export const KATASTER_ERSTELLEN_SILO_CONFIG: SeoSiloPageConfig = {
  proofLine:
  'Typischer Fehler: mit Excel starten, GB vergessen, Betriebsanweisung in Word parallel pflegen — nach dem ersten Lieferantenwechsel sind Verzeichnis, Sicherheitsdatenblatt und Unterweisungsnachweis nicht mehr synchron. CLP-Anpassungen bis Mai 2026 verschärfen das.',
  primaryCta: {
- label: 'Mit GQR starten',
+ label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  },
@@ -182,7 +183,7 @@ export const KATASTER_ERSTELLEN_SILO_CONFIG: SeoSiloPageConfig = {
  subline:
  'Starten Sie mit Ihren echten Sicherheitsdatenblätter im kostenlosen Test. Schrittfolge oben, Beschleuniger in GQR.',
  primaryCta: {
- label: 'GQR kostenlos testen',
+ label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  },

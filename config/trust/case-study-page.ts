@@ -2,6 +2,7 @@
  * Mapping CaseStudy (data/caseStudies.ts) → gemeinsame Decision-Layer-Seitenstruktur.
  * Seriengleiche Texte (Sektionstitel, CTA) für alle Praxisbeispiele stehen nur hier.
  */
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
 import type { SeoSiloStep } from '@/config/seo-silo/types';
 import { SICHERHEIT_AVV_PATH } from '@/config/trust/decision-pages';
@@ -46,7 +47,7 @@ export function buildCaseStudyPageConfig(caseStudy: CaseStudy): TrustPageConfig 
     closingCta: {
       headline: 'Den gleichen Weg mit Ihrem Bestand gehen',
       body: 'Starten Sie mit Ihren vorhandenen Sicherheitsdatenblättern. Die Excel-Liste können Sie parallel weiterführen, bis das Kataster freigegeben ist.',
-      primary: { label: 'Kostenlos starten', href: APP_REGISTER_URL, external: true },
+      primary: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL, external: true },
       secondary: { label: 'Kauf auf Rechnung & AVV', href: SICHERHEIT_AVV_PATH },
       note: 'Ausschließlich für Unternehmen (§ 14 BGB).',
     },

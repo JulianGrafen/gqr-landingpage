@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import type { SubstanceClusterId } from '@/config/betriebsanweisung/substance-clusters';
 import { TURNKEY_AUDIT_SLUG } from '@/config/home-sections/turnkey-audit';
 import { SIFA_MANDANT_BLOCK_SIZE, SIFA_MANDANT_INCLUDED } from '@/config/sifa-mandant-pricing';
@@ -52,6 +53,6 @@ export const INTENT_SWITCH = {
     audience: 'Für externe SiFas & Ingenieurbüros',
     title: 'Sie betreuen mehrere Betriebe als externe SiFa?',
     body: `Verwalten Sie Ihre Kundenbetriebe getrennt nach Mandant, Werk und Tätigkeit in einem Zugang. ${SIFA_MANDANT_INCLUDED} Mandanten sind inklusive, erweiterbar in ${SIFA_MANDANT_BLOCK_SIZE}er-Blöcken.`,
-    cta: { label: 'Als SiFa kostenlos starten →', target: { kind: 'register', utmContent: 'sifa-box' } },
+    cta: { label: REGISTER_CTA_LABEL, target: { kind: 'register', utmContent: 'sifa-box' } },
   },
 } as const satisfies { headline: string; turnkey: IntentCard; sifa: IntentCard };

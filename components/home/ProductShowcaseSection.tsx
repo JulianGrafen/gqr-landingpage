@@ -45,7 +45,7 @@ function DemoVideoTabs() {
   const { tabs } = PRODUCT_DEMO_TABS;
 
   return (
-    <div id={PRODUCT_DEMO_TABS.anchorId} className="mt-16 scroll-mt-28 lg:mt-24" data-demo-tabs="">
+    <div id={PRODUCT_DEMO_TABS.anchorId} className="mt-10 scroll-mt-28 sm:mt-16 lg:mt-24" data-demo-tabs="">
       <header className={styles.headerTight}>
         <h3 id={PRODUCT_DEMO_TABS.headlineId} className={SUBHEADLINE_CLASS}>
           {PRODUCT_DEMO_TABS.headline}
@@ -88,7 +88,7 @@ function BetriebsanweisungPreview() {
   return (
     <article
       id={spotlight.sectionAnchorId}
-      className="output-preview-ba-spotlight mt-16 scroll-mt-28 lg:mt-24"
+      className="output-preview-ba-spotlight mt-10 scroll-mt-28 lg:mt-24"
       aria-labelledby={spotlight.headlineId}
     >
       <div className="output-preview-ba-spotlight__inner">
@@ -100,7 +100,7 @@ function BetriebsanweisungPreview() {
           <p className="mt-4 text-base leading-relaxed text-[#8fa4c0] sm:text-lg">{spotlight.lead}</p>
           <CheckList
             items={spotlight.points}
-            className="mt-5 list-none space-y-3 p-0"
+            className={`mt-5 list-none space-y-3 p-0 ${styles.redundantOnMobile}`}
             itemClassName="flex gap-2.5 text-base leading-relaxed text-[#8fa4c0] sm:text-lg"
           />
           <a
@@ -166,8 +166,8 @@ export function ProductShowcaseSection() {
 
         <BetriebsanweisungPreview />
 
-        <h3 className={`${SUBHEADLINE_CLASS} mb-8 mt-16 text-center lg:mt-24`}>{CORE_FEATURES.cardsHeadline}</h3>
-        <ul className="m-0 grid list-none gap-6 p-0 md:grid-cols-3">
+        <h3 className={`${SUBHEADLINE_CLASS} ${styles.redundantOnMobile} mb-8 mt-16 text-center lg:mt-24`}>{CORE_FEATURES.cardsHeadline}</h3>
+        <ul className={`m-0 grid list-none gap-6 p-0 md:grid-cols-3 ${styles.redundantOnMobile}`}>
           {CORE_FEATURES.cards.map((card) => (
             <FeatureCard key={card.eyebrow} card={card} />
           ))}

@@ -52,7 +52,7 @@ export function SiteHeader() {
             <Link
               href={headerCtaHref}
               data-nav-primary-cta=""
-              className="gqr-cta-primary gqr-cta-primary--compact ml-2 no-underline"
+              className="gqr-cta-secondary gqr-cta-secondary--compact ml-2 no-underline"
             >
               {headerCtaLabel}
             </Link>

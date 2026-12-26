@@ -4,6 +4,7 @@
  * Compliance: AGENTS.md § 3 — Begriffe „KI-gestützter Entwurf (gemäß TRGS 555)“ und
  * „Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV)“.
  */
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
 import { KI_PIPELINE_PATH, SICHERHEIT_AVV_PATH } from '@/config/trust/decision-pages';
 import type { ChecklistItem, PipelineStage, TrustPageConfig } from '@/config/trust/types';
@@ -45,7 +46,7 @@ export const KI_PIPELINE_PAGE: TrustPageConfig = {
   closingCta: {
     headline: 'Prüfen Sie die Pipeline an Ihrem eigenen SDB',
     body: 'Laden Sie ein Sicherheitsdatenblatt aus Ihrem Bestand hoch und vergleichen Sie jedes extrahierte Feld mit dem Original.',
-    primary: { label: 'Kostenlos starten', href: APP_REGISTER_URL, external: true },
+    primary: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL, external: true },
     secondary: { label: 'Datenschutz, Hosting & AVV', href: SICHERHEIT_AVV_PATH },
     note: 'Keine Kreditkarte erforderlich. Angebot ausschließlich für Unternehmen (§ 14 BGB).',
   },

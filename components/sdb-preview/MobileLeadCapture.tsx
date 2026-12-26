@@ -78,7 +78,7 @@ export function MobileLeadCapture({ draftToken, previewToken, className = '' }: 
         <button
           type="submit"
           disabled={state === 'submitting'}
-          className="gqr-cta-primary gqr-cta-primary--md shrink-0 cursor-pointer border-0 disabled:cursor-not-allowed disabled:opacity-70"
+          className="gqr-cta-secondary gqr-cta-secondary--md shrink-0 cursor-pointer border-0 disabled:cursor-not-allowed disabled:opacity-70"
         >
           {state === 'submitting' ? copy.submitting : copy.submit}
         </button>

@@ -165,7 +165,7 @@ ul { list-style: none; }
   line-height: 1;
 }
 
-/* Glas-CTA: Outline, halbtransparente Fläche, weiße Schrift (alle Primär-/Sekundär-Buttons) */
+/* Glas-CTA: Outline, halbtransparente Fläche, weiße Schrift (Sekundär-Buttons und Header) */
 .btn-glass-outline,
 .sds-secondary-link,
 .btn-cta-orange,
@@ -221,6 +221,26 @@ ul { list-style: none; }
   box-shadow:
     0 10px 28px rgba(0, 0, 0, 0.32),
     inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* Primär-CTA: Marken-Orange, eine Hauptaktion je Abschnitt */
+.btn-cta-orange,
+.gqr-cta-primary,
+.btn.btn-primary:not(.nav-cta) {
+  color: var(--cta-orange-fg) !important;
+  border-color: var(--cta-orange-border);
+  background: var(--cta-orange-gradient);
+  box-shadow: 0 10px 24px rgba(227, 84, 32, 0.32);
+}
+
+.btn-cta-orange:hover,
+.gqr-cta-primary:hover,
+.btn.btn-primary:not(.nav-cta):hover {
+  color: var(--cta-orange-fg) !important;
+  border-color: var(--cta-orange-border);
+  background: var(--cta-orange-gradient);
+  filter: brightness(1.06);
+  box-shadow: 0 12px 28px rgba(227, 84, 32, 0.4);
 }
 
 .btn-cta-orange--block,
@@ -3239,6 +3259,12 @@ button.sds-entry-card__summary:focus-visible {
     0 20px 48px -16px rgba(0, 0, 0, 0.75);
 }
 
+@media (max-width: 767px) {
+  #notfall-scan .zigzag-frame--portrait {
+    width: 190px;
+  }
+}
+
 #notfall-scan .zigzag-frame__stage--phone {
   background: #000;
   border-radius: calc(1.35rem - 5px);
@@ -3647,6 +3673,25 @@ button.sds-entry-card__summary:focus-visible {
 @media (min-width: 768px) {
   .site-footer__legal {
     text-align: left;
+  }
+}
+
+/* Handy: Linklisten zweispaltig, halbiert die Höhe der Fußzeile */
+@media (max-width: 767px) {
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1rem;
+  }
+
+  .site-footer__brand {
+    grid-column: 1 / -1;
+  }
+
+  .site-footer__link-list--industry,
+  .site-footer__link-list--ba-samples {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
   }
 }
 
@@ -5146,8 +5191,8 @@ a.roi-card__cta:focus-visible {
   cursor: not-allowed;
 }
 
-/* React-Inseln nutzen .gqr-cta-primary (app/globals.css); statische Seiten brauchen dieselbe Optik */
-.gqr-cta-primary {
+/* React-Inseln nutzen .gqr-cta-secondary (app/globals.css); statische Seiten brauchen dieselbe Optik */
+.gqr-cta-secondary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -5163,12 +5208,12 @@ a.roi-card__cta:focus-visible {
   text-decoration: none;
 }
 
-.gqr-cta-primary:hover {
+.gqr-cta-secondary:hover {
   border-color: rgba(255, 255, 255, 0.58);
   background: rgba(255, 255, 255, 0.12);
 }
 
-.gqr-cta-primary--md {
+.gqr-cta-secondary--md {
   min-height: 48px;
   padding: 0.75rem 1.5rem;
   font-size: 0.875rem;
@@ -6129,16 +6174,6 @@ body.trial-modal-open {
 
 .sds-hero__buy-primary {
   white-space: nowrap;
-}
-
-/* Mobil liegt die Dropzone unter dem Falz: Hero-CTA übernimmt deren Primärfarbe. */
-@media (max-width: 1023px) {
-  .sds-hero__buy-primary {
-    border-color: var(--cta-orange-border);
-    background: var(--cta-orange-gradient);
-    color: var(--cta-orange-fg) !important;
-    box-shadow: 0 10px 24px rgba(227, 84, 32, 0.32);
-  }
 }
 
 .sds-hero__buy-link {

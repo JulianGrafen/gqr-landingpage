@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import Link from 'next/link';
 import { ManualVsGqrComparison } from '@/components/deepinfo/ManualVsGqrComparison';
 import { VorlageDownloadForm } from '@/components/lead-magnet/VorlageDownloadForm';
@@ -102,10 +103,10 @@ export function ExcelVorlageSiloPage() {
  </p>
  <Link
  href="https://app.gefahrstoff-qr.de/register"
- className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-white bg-gqr-primary hover:bg-gqr-primary-dark rounded-md transition-colors"
+ className="gqr-cta-primary gqr-cta-primary--md no-underline"
  rel="noopener noreferrer"
  >
- GQR kostenlos & ohne Kreditkarte testen
+ {REGISTER_CTA_LABEL}
  </Link>
  </div>
  </div>

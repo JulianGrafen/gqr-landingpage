@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import Link from 'next/link';
 import type { BlogPost } from '@/lib/blog/types';
 import type { DeepinfoSummary } from '@/lib/wissen/deepinfo-loader';
@@ -128,7 +129,7 @@ export function WissenHubPage({ deepinfoPages, blogPosts }: WissenHubPageProps) 
  href="https://app.gefahrstoff-qr.de/register"
  className="gqr-cta-primary gqr-cta-primary--lg mt-6 no-underline"
  >
- Jetzt kostenlos starten →
+ {REGISTER_CTA_LABEL}
  </Link>
  </div>
  </div>

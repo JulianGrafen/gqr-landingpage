@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
 
 /**
@@ -15,7 +16,7 @@ export const HOME_PRICING_ANCHOR_ID = 'preise';
 
 /** Primär-CTA: Registrierung für den Testzugang. */
 export const HOME_PRIMARY_CTA = {
-  label: 'Testzugang starten',
+  label: REGISTER_CTA_LABEL,
   href: APP_REGISTER_URL,
 } as const satisfies HomeCtaLink;
 

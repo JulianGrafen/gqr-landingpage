@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import Link from 'next/link';
 
 type LeadMagnetCtaProps = {
@@ -11,7 +12,7 @@ type LeadMagnetCtaProps = {
 export function LeadMagnetCta({
   title = 'Kostenlos testen',
   body = 'Übernehmen Sie strukturierte Daten aus Ihren echten Sicherheitsdatenblättern und prüfen Sie Freigaben im gewohnten Prozess — ohne langfristige Bindung.',
-  ctaLabel = 'Jetzt kostenlos testen',
+  ctaLabel = REGISTER_CTA_LABEL,
   ctaHref = 'https://app.gefahrstoff-qr.de/register',
 }: LeadMagnetCtaProps) {
   return (

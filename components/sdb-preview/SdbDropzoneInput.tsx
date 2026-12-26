@@ -119,7 +119,7 @@ export const SdbDropzoneInput = forwardRef<SdbDropzoneInputHandle, Props>(functi
       {onQuickExample ? (
         <button
           type="button"
-          className={`${variant === 'static' ? 'btn-cta-orange' : 'gqr-cta-primary gqr-cta-primary--md'} mb-3 w-full justify-center whitespace-normal text-center md:hidden`}
+          className={`${variant === 'static' ? 'btn-glass-outline' : 'gqr-cta-secondary gqr-cta-secondary--md'} mb-3 w-full justify-center whitespace-normal text-center md:hidden`}
           disabled={disabled}
           data-sdb-mobile-quick-example
           onClick={onQuickExample}

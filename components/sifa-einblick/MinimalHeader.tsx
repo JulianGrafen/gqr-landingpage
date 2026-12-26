@@ -12,7 +12,7 @@ export function MinimalHeader({ cta }: MinimalHeaderProps) {
     <header className="border-b border-white/[0.07] bg-gqr-bg/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-[920px] items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
         <GqrBrandLogo priority />
-        <SifaCtaLink cta={cta} className="gqr-cta-primary gqr-cta-primary--compact no-underline" />
+        <SifaCtaLink cta={cta} className="gqr-cta-secondary gqr-cta-secondary--compact no-underline" />
       </div>
     </header>
   );

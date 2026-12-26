@@ -1,3 +1,4 @@
+import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -182,7 +183,7 @@ export default function IndustryPage({ params }: PageProps) {
             Legen Sie mit Ihren echten Sicherheitsdatenblättern los — unverbindlich testen, ohne Kreditkarte.
           </p>
           <Link href="https://app.gefahrstoff-qr.de/register" className="gqr-cta-primary gqr-cta-primary--lg mt-8">
-            Jetzt kostenlos testen
+            {REGISTER_CTA_LABEL}
           </Link>
           <p className="mt-4 text-sm text-[#8fa4c0]">
             Fragen?{' '}
