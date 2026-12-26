@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
+import { isLegalSourceId } from '@/config/legal/legal-sources';
 import type { DeepinfoFaqItem, DeepinfoPage, DeepinfoPageMeta } from './types';
 
 const CONTENT_DIR = path.join(process.cwd(), 'content/wissen');
@@ -29,12 +30,17 @@ const REQUIRED_META_KEYS: (keyof DeepinfoPageMeta)[] = [
   'ctaText',
   'stickyCtaText',
   'breadcrumbLabel',
+  'datePublished',
+  'dateModified',
+  'sources',
   'faq',
 ];
 
 function isDeepinfoSlug(slug: string): slug is DeepinfoSlug {
   return (DEEPINFO_SLUGS as readonly string[]).includes(slug);
 }
+
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 function assertMeta(data: Record<string, unknown>, fileSlug: string): DeepinfoPageMeta {
   for (const key of REQUIRED_META_KEYS) {
@@ -52,6 +58,16 @@ function assertMeta(data: Record<string, unknown>, fileSlug: string): DeepinfoPa
   const faq = data.faq as DeepinfoFaqItem[];
   if (!Array.isArray(faq) || faq.length === 0) {
     throw new Error(`Deepinfo ${fileSlug}: mindestens ein FAQ-Eintrag erforderlich`);
+  }
+
+  for (const key of ['datePublished', 'dateModified'] as const) {
+    if (typeof data[key] !== 'string' || !ISO_DATE.test(data[key])) {
+      throw new Error(`Deepinfo ${fileSlug}: „${key}“ muss ein ISO-Datum in Anführungszeichen sein`);
+    }
+  }
+
+  if (!Array.isArray(data.sources) || data.sources.length === 0 || !data.sources.every(isLegalSourceId)) {
+    throw new Error(`Deepinfo ${fileSlug}: „sources“ enthält keine oder unbekannte Quellen`);
   }
 
   return data as unknown as DeepinfoPageMeta;

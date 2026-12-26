@@ -28,8 +28,11 @@ export const INDUSTRIE_INQUIRY_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encod
 export const SIFA_GROSS_INQUIRY_SUBJECT = 'Beratungshaus / Groß-SiFa Tarif Anfrage';
 export const SIFA_GROSS_INQUIRY_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(SIFA_GROSS_INQUIRY_SUBJECT)}`;
 
-/** Stand der AEO-Inhalte (dateModified, llms.txt); bei inhaltlichen Änderungen anpassen. */
-export const AEO_CONTENT_UPDATED = '2026-11-10';
+/** Stand von /llms.txt; bei Änderungen an Inhalt oder Struktur der Datei anpassen. */
+export const LLMS_TXT_UPDATED = '2026-12-26';
+
+/** Stand der AEO-Inhalte der Startseite und statischen Landings (dateModified); bei inhaltlichen Änderungen anpassen. */
+export const AEO_CONTENT_UPDATED = '2026-12-21';
 
 /** Pflichtformulierung Human-in-the-Loop (AGENTS.md, § 14 GefStoffV). */
 export const HUMAN_IN_THE_LOOP_NOTICE =

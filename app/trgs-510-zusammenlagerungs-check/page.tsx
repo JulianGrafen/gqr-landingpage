@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { ShieldCheck, Smartphone, Table2 } from 'lucide-react';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { LegalSourcesSection } from '@/components/seo/LegalSourcesSection';
+import { TRGS510_CHECK_SOURCE_IDS } from '@/config/legal/legal-sources';
 import { Trgs510AudienceCards } from '@/components/trgs510/Trgs510AudienceCards';
 import { Trgs510CheckTool } from '@/components/trgs510/Trgs510CheckTool';
 import { CeoGeminiClickPageMidCta } from '@/components/marketing/CeoGeminiClickPageMidCta';
@@ -155,6 +157,7 @@ export default function Trgs510ZusammenlagerungsCheckPage() {
             bei der Orientierung an TRGS 510.
           </p>
         </section>
+        <LegalSourcesSection sourceIds={TRGS510_CHECK_SOURCE_IDS} />
       </article>
     </main>
   );

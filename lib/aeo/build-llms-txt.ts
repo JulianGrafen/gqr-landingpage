@@ -1,11 +1,11 @@
 import {
-  AEO_CONTENT_UPDATED,
   APP_REGISTER_URL,
   B2B_NOTICE,
   CONTACT_EMAIL,
   CORE_FEATURES,
   HUMAN_IN_THE_LOOP_NOTICE,
   KEY_URLS,
+  LLMS_TXT_UPDATED,
   PRODUCT_ENTITY,
   SOCIAL_PROFILES,
   TARGET_AUDIENCES,
@@ -13,8 +13,10 @@ import {
 } from '@/config/aeo-config';
 import { EXCEL_COMPARISON } from '@/config/home-sections/excel-comparison';
 import { getAllIndustries } from '@/config/industry-solutions';
+import { describeLegalSource, LEGAL_SOURCES } from '@/config/legal/legal-sources';
 import { formatPlanPrice, PRICING_PLANS } from '@/config/pricing-plans';
 import { getDecisionPages } from '@/config/trust/decision-pages';
+import { getAllDeepinfoSummaries } from '@/lib/wissen/deepinfo-loader';
 
 function markdownLink(label: string, path: string, description?: string): string {
   const link = `[${label}](${toAbsoluteSiteUrl(path)})`;
@@ -37,7 +39,7 @@ export function buildLlmsTxt(): string {
     '',
     `> ${PRODUCT_ENTITY.summary} ${HUMAN_IN_THE_LOOP_NOTICE}`,
     '',
-    `Stand: ${AEO_CONTENT_UPDATED}. ${B2B_NOTICE}`,
+    `Stand: ${LLMS_TXT_UPDATED}. ${B2B_NOTICE}`,
     '',
     section(
       'Kernzielgruppen',
@@ -73,6 +75,16 @@ export function buildLlmsTxt(): string {
     section(
       'Entscheidungsgrundlagen (KI-Prüfung, Datenschutz, Einkauf)',
       getDecisionPages().map((page) => markdownLink(page.navLabel, page.href, page.teaserText)),
+    ),
+    '',
+    section(
+      'Fachleitfäden',
+      getAllDeepinfoSummaries().map((page) => markdownLink(page.title, page.href, page.excerpt)),
+    ),
+    '',
+    section(
+      'Rechtsgrundlagen (amtliche Quellen)',
+      Object.values(LEGAL_SOURCES).map((source) => `- [${source.label}](${source.url}): ${describeLegalSource(source)}`),
     ),
     '',
     section(

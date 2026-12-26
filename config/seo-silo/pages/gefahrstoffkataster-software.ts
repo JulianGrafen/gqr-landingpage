@@ -90,6 +90,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  },
  ],
  },
+ sources: ['gefstoffv-6', 'trgs-400', 'trgs-510', 'trgs-555'],
  faq: [
  {
  question: 'Was unterscheidet Gefahrstoffkataster-Software von Excel?',

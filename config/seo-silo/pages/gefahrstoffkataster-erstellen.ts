@@ -144,6 +144,7 @@ export const KATASTER_ERSTELLEN_SILO_CONFIG: SeoSiloPageConfig = {
  },
  ],
  },
+ sources: ['gefstoffv-6', 'gefstoffv-14', 'trgs-400', 'trgs-510', 'trgs-555'],
  faq: [
  {
  question: 'Muss ich zuerst das Verzeichnis oder die Gefährdungsbeurteilung erstellen?',

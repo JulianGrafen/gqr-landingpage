@@ -34,6 +34,15 @@ const SKIP_DIR_NAMES = new Set([
 
 const FALLBACK_LASTMOD = '2020-01-01';
 
+/**
+ * `lastmod` = inhaltliches Änderungsdatum der Seite. Das Git-Datum des exportierten HTML dient nur als
+ * Fallback: Jeder Build ändert Asset-Hashes und würde sonst alle URLs als frisch geändert melden.
+ */
+function resolveLastmod(root: string, relFile: string, fallback: string = FALLBACK_LASTMOD): string {
+  const { dateModified } = parsePageMeta(fs.readFileSync(path.join(root, relFile), 'utf8'));
+  return dateModified ?? gitLastmodIsoDate(root, relFile, fallback);
+}
+
 function isSkippedDir(name: string): boolean {
   return SKIP_DIR_NAMES.has(name);
 }
@@ -147,7 +156,7 @@ export function discoverSitemapEntries(root: string = process.cwd()): SitemapUrl
     if (meta.noindex) continue;
 
     const relFile = path.relative(root, filePath).split(path.sep).join('/');
-    const lastmod = gitLastmodIsoDate(root, relFile, FALLBACK_LASTMOD);
+    const lastmod = resolveLastmod(root, relFile);
 
     let loc: string | null =
       flatLegacyBlogSitemapLoc(root, filePath) ?? meta.canonical ?? defaultLocFromFile(root, filePath);
@@ -157,7 +166,7 @@ export function discoverSitemapEntries(root: string = process.cwd()): SitemapUrl
     if (!deployFile) continue;
 
     const deployRel = path.relative(root, deployFile).split(path.sep).join('/');
-    const entryLastmod = gitLastmodIsoDate(root, deployRel, lastmod);
+    const entryLastmod = resolveLastmod(root, deployRel, lastmod);
 
     const existing = byLoc.get(loc);
     if (!existing || entryLastmod > existing.lastmod) {
@@ -172,7 +181,7 @@ export function discoverSitemapEntries(root: string = process.cwd()): SitemapUrl
     const deployPath = path.join(root, deployRel);
     if (!fs.existsSync(deployPath)) continue;
 
-    const entryLastmod = gitLastmodIsoDate(root, deployRel, FALLBACK_LASTMOD);
+    const entryLastmod = resolveLastmod(root, deployRel);
     const existing = byLoc.get(loc);
     if (!existing || entryLastmod > existing.lastmod) {
       byLoc.set(loc, { loc, lastmod: entryLastmod, sourceFile: deployRel });
@@ -184,7 +193,7 @@ export function discoverSitemapEntries(root: string = process.cwd()): SitemapUrl
   if (fs.existsSync(indexPath) && !byLoc.has(indexLoc)) {
     byLoc.set(indexLoc, {
       loc: indexLoc,
-      lastmod: gitLastmodIsoDate(root, 'betriebsanweisung/index.html', FALLBACK_LASTMOD),
+      lastmod: resolveLastmod(root, 'betriebsanweisung/index.html'),
       sourceFile: 'betriebsanweisung/index.html',
     });
   }

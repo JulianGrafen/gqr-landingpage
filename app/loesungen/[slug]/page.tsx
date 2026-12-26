@@ -5,6 +5,8 @@ import { IndustryPseoSections } from '@/components/loesungen/IndustryPseoSection
 import { IndustrySlugHero } from '@/components/loesungen/IndustrySlugHero';
 import { SifaMandantenFunnelHero } from '@/components/loesungen/SifaMandantenFunnelHero';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { LegalSourcesSection } from '@/components/seo/LegalSourcesSection';
+import { INDUSTRY_SOURCE_IDS } from '@/config/legal/legal-sources';
 import { PSEO_CONTAINER, PSEO_PAGE_MAIN, PSEO_PROSE, PSEO_SECTION_HERO } from '@/components/programmatic-seo';
 import { SdbTrustFeatureList } from '@/components/programmatic-seo/SdbTrustFeatureList';
 import { SdbLivePreviewDropzone } from '@/components/sdb-preview';
@@ -179,6 +181,7 @@ export default function IndustryPage({ params }: PageProps) {
         </div>
       </section>
       {data.faq?.length ? <LandingFaqSection faq={[...data.faq]} id="industry-faq" /> : null}
+      <LegalSourcesSection sourceIds={INDUSTRY_SOURCE_IDS} />
     </main>
   );
 }

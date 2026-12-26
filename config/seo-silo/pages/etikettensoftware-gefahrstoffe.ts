@@ -81,6 +81,7 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
       },
     ],
   },
+  sources: ['trgs-201', 'gefstoffv-14'],
   faq: [
     {
       question: 'Welche Etikettensoftware eignet sich für Gefahrstoffe im Betrieb?',

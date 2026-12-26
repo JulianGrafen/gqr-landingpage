@@ -66,6 +66,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  },
  ],
  },
+ sources: ['gefstoffv-6', 'gefstoffv-14', 'trgs-400', 'trgs-510'],
  faq: [
  {
  question: 'Reicht eine Excel-Vorlage für ein Gefahrstoffverzeichnis nach Vorgaben von § 6 GefStoffV & TRGS?',
