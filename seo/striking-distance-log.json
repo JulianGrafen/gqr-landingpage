@@ -553,6 +553,19 @@
       "bucket": "link-spender",
       "optimized": true,
       "notes": "Interne Links zu Startseite, Kfz-Werkstatt und TRGS 510 bereits vorhanden"
+    },
+    {
+      "url": "/blog/kfz-werkstatt-gefahrstoff-blog.html",
+      "source": "gemini-cro",
+      "campaignDate": "2026-12-28",
+      "gscPeriod": "2026-11-28 bis 2026-12-25",
+      "baseline": { "position": 22.6, "impressions": 30, "ctrPercent": 0 },
+      "previousTitle": "Gefahrstoffmanagement für Kfz-Werkstätten | Gefahrstoff-QR",
+      "previousDescription": "",
+      "newTitle": "Gefahrstoffe in Kfz-Werkstätten: Pflichten & Praxisguide",
+      "newDescription": "Bremsenreiniger, Altöl, Lacke und Klebstoffe in der Kfz-Werkstatt: Was bei §-6-Verzeichnis, TRGS-555-Betriebsanweisungen und Lagerung zu beachten ist.",
+      "optimized": true,
+      "notes": "Query: gefahrstoffe in kfz werkstätten"
     }
   ],
   "skipped": [
