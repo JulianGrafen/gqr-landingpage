@@ -17,9 +17,14 @@ function AudienceCard({ column }: { column: AudienceColumn }) {
       <h3 className="text-xl font-bold text-[#f0f6ff] sm:text-2xl">{column.title}</h3>
       <p className="mt-3 text-sm leading-relaxed text-[#8fa4c0] sm:text-base">{column.intro}</p>
       <CheckList items={column.points} className={`mt-5 mb-6 list-none space-y-2.5 p-0 ${styles.redundantOnMobile}`} />
-      <a className={`${styles.secondaryLink} mt-5 text-sm font-semibold md:mt-auto`} href={column.cta.href}>
-        {column.cta.label}
-      </a>
+      <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 md:mt-auto">
+        <a className={`${styles.secondaryLink} text-sm font-semibold`} href={column.cta.href}>
+          {column.cta.label}
+        </a>
+        <a className="text-sm font-semibold text-teal-400 hover:underline" href={column.landingLink.href}>
+          {column.landingLink.label}
+        </a>
+      </div>
     </li>
   );
 }

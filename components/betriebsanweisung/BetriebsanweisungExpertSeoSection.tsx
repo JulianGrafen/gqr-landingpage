@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { HazardousSubstanceSeoEntry, SubstanceFaqItems } from '@/config/betriebsanweisung/types';
 import { BetriebsanweisungFaqSection } from '@/components/betriebsanweisung/BetriebsanweisungFaqSection';
 import { BA_HUB_LINKS } from '@/config/betriebsanweisung/hub-links';
+import { COMMERCIAL_LANDING_LINKS } from '@/config/seo/commercial-landing-links';
 import { resolveMarketingHomeHref } from '@/config/site-seo';
 import { BetriebsanweisungIntentSwitch } from '@/components/betriebsanweisung/BetriebsanweisungIntentSwitch';
 import { buildWorkplaceConditionsParagraph } from '@/lib/betriebsanweisung/format-workplace-context';
@@ -61,7 +62,12 @@ export function BetriebsanweisungExpertSeoSection({ entry, faqItems }: Props) {
             <Link href={BA_HUB_LINKS.softwareGuide.href} className={HUB_LINK_CLASS}>
               {BA_HUB_LINKS.softwareGuide.anchorText}
             </Link>
-            . Den Funktionsumfang im Überblick finden Sie bei{' '}
+            . Was eine{' '}
+            <Link href={COMMERCIAL_LANDING_LINKS.katasterSoftware.href} className={HUB_LINK_CLASS}>
+              {COMMERCIAL_LANDING_LINKS.katasterSoftware.label}
+            </Link>{' '}
+            aus dem Sicherheitsdatenblatt übernimmt, lesen Sie auf der Produktseite. Den Funktionsumfang im Überblick
+            finden Sie bei{' '}
             <a href={resolveMarketingHomeHref()} className={HUB_LINK_CLASS}>
               {BA_HUB_LINKS.home.anchorText}
             </a>

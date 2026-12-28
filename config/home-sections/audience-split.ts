@@ -1,5 +1,6 @@
 import { HOME_PRICING_CTA } from '@/config/home-sections/cta';
 import { IN_PAGE_PRICING_SIFA_TAB_HREF } from '@/config/home-sections/pricing-audience';
+import { COMMERCIAL_LANDING_LINKS } from '@/config/seo/commercial-landing-links';
 
 /**
  * Zielgruppen-Weiche der Startseite (#fuer-sifas): Betriebe & Träger vs. externe SiFas.
@@ -19,6 +20,8 @@ export interface AudienceColumn {
   intro: string;
   points: readonly string[];
   cta: { label: string; href: string };
+  /** Kontextlink auf die passende Landingpage. */
+  landingLink: { label: string; href: string };
   /** Hervorgehobene Spalte (Teal-Rahmen wie die empfohlene Tarifkarte). */
   highlighted?: boolean;
 }
@@ -41,6 +44,7 @@ export const AUDIENCE_SPLIT = {
         'Kauf auf Rechnung mit Jahresabrechnung',
       ],
       cta: { label: 'Tarife für Betriebe ansehen →', href: HOME_PRICING_CTA.href },
+      landingLink: COMMERCIAL_LANDING_LINKS.katasterSoftware,
     },
     {
       id: 'sifas',
@@ -55,6 +59,7 @@ export const AUDIENCE_SPLIT = {
         'Multi-Mandanten-Tarif mit monatlicher PDF-Rechnung',
       ],
       cta: { label: 'SiFa-Tarife ansehen →', href: IN_PAGE_PRICING_SIFA_TAB_HREF },
+      landingLink: COMMERCIAL_LANDING_LINKS.sifaSoftware,
       highlighted: true,
     },
   ] satisfies readonly AudienceColumn[],

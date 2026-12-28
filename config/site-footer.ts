@@ -1,5 +1,6 @@
 /** Footer-Navigation und SEO-Silos (Startseite & statisches HTML). */
 import { getDecisionPagesForFooterColumn } from '@/config/trust/decision-pages';
+import { COMMERCIAL_LANDING_LINKS } from '@/config/seo/commercial-landing-links';
 import { SITE_NAV_PRICING_LINK } from '@/config/site-nav';
 import type { DecisionPageLink } from '@/config/trust/types';
 import { HOME_PRIMARY_CTA } from '@/config/home-sections/cta';
@@ -22,6 +23,9 @@ function toFooterLinks(pages: readonly DecisionPageLink[]): FooterLink[] {
 export const FOOTER_PRODUCT_LINKS: readonly FooterLink[] = [
   { label: 'Live-Test', href: '/#live-demo' },
   { label: SITE_NAV_PRICING_LINK.label, href: SITE_NAV_PRICING_LINK.href },
+  COMMERCIAL_LANDING_LINKS.katasterSoftware,
+  COMMERCIAL_LANDING_LINKS.gefahrstoffApp,
+  COMMERCIAL_LANDING_LINKS.sifaSoftware,
   { label: 'Kataster erstellen lassen', href: '/wissen/gefahrstoffkataster-erstellen-lassen/' },
   { label: 'Für SiFas', href: '/#fuer-sifas' },
   ...toFooterLinks(getDecisionPagesForFooterColumn('product')),
