@@ -24,6 +24,10 @@ import {
   GEMINI_CRO_BA_OVERRIDES_2026_12_21,
   GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_21,
 } from '@/config/seo/gemini-cro-2026-12-21';
+import {
+  GEMINI_CRO_BA_OVERRIDES_2026_12_28,
+  GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_28,
+} from '@/config/seo/gemini-cro-2026-12-28';
 import { fitDescription, fitTitle } from '@/lib/seo/buildMetadata';
 
 export type ResolvedBetriebsanweisungGeminiCroOverride = GeminiCroBetriebsanweisungOverride &
@@ -35,6 +39,7 @@ export function getBetriebsanweisungGeminiCroOverride(
   const legacy = GEMINI_CRO_BA_OVERRIDES[slug];
   const page = GEMINI_CRO_BA_OVERRIDES_2026_11_27[slug];
   const linksOnly =
+    GEMINI_CRO_BA_OVERRIDES_2026_12_28[slug] ??
     GEMINI_CRO_BA_OVERRIDES_2026_12_21[slug] ??
     GEMINI_CRO_BA_OVERRIDES_2026_12_14[slug] ??
     GEMINI_CRO_BA_OVERRIDES_2026_12_07[slug] ??
@@ -47,6 +52,7 @@ function resolveGeminiCroTitleCandidates(
   slug: HazardousSubstanceSlug,
 ): readonly string[] | undefined {
   const serpOnly =
+    GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_28[slug] ??
     GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_21[slug] ??
     GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_14[slug] ??
     GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_07[slug] ??
@@ -69,6 +75,7 @@ export function resolveBetriebsanweisungGeminiCroDescription(
   slug: HazardousSubstanceSeoEntry['slug'] | HazardousSubstanceSlug,
 ): string | undefined {
   const serpOnly =
+    GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_28[slug as HazardousSubstanceSlug] ??
     GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_21[slug as HazardousSubstanceSlug] ??
     GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_14[slug as HazardousSubstanceSlug] ??
     GEMINI_CRO_BA_SERP_OVERRIDES_2026_12_07[slug as HazardousSubstanceSlug] ??

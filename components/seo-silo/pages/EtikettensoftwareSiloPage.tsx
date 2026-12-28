@@ -1,7 +1,10 @@
+import Link from 'next/link';
+import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
 import { SdbLivePreviewDropzone } from '@/components/sdb-preview';
 import { LandingHeroSection } from '@/components/seo-silo/LandingHeroSection';
 import { LandingPageWrapper } from '@/components/seo-silo/LandingPageWrapper';
 import { LandingProseSection } from '@/components/seo-silo/LandingProseSection';
+import { ETIKETTEN_STRIKING_2026_12_28 } from '@/config/seo/striking-distance-2026-12-28';
 import {
   ETIKETTEN_FORMATS,
   ETIKETTEN_INTENT_CARDS,
@@ -22,6 +25,8 @@ export function EtikettensoftwareSiloPage() {
         <SdbLivePreviewDropzone variant="next" className="mx-auto max-w-3xl" />
       </section>
 
+      <StrikingDistanceMidPageCta copy={ETIKETTEN_STRIKING_2026_12_28.midPageCta} variant="wissen" />
+
       <LandingProseSection
         id={ETIKETTEN_PROBLEMS.id}
         eyebrow={ETIKETTEN_PROBLEMS.eyebrow}
@@ -33,6 +38,27 @@ export function EtikettensoftwareSiloPage() {
             <strong>{item.title}:</strong> {item.body}
           </p>
         ))}
+        <p>
+          Etiketten,{' '}
+          <Link href="/" className="text-[#ff6b35] underline decoration-[#ff6b35]/40 underline-offset-2">
+            Gefahrstoffverzeichnis und TRGS-555-Entwürfe
+          </Link>{' '}
+          nutzen in Gefahrstoff-QR dieselbe SDB-Quelle. In der{' '}
+          <Link
+            href="/loesungen/kfz-werkstatt/"
+            className="text-[#ff6b35] underline decoration-[#ff6b35]/40 underline-offset-2"
+          >
+            Kfz-Werkstatt-Lösung
+          </Link>{' '}
+          hängen Sprühflaschen und Kanister oft direkt am Arbeitsplatz.{' '}
+          <Link
+            href="/pricing/?tab=sifa"
+            className="text-[#ff6b35] underline decoration-[#ff6b35]/40 underline-offset-2"
+          >
+            SiFa-Tarife
+          </Link>{' '}
+          bündeln Etiketten, Verzeichnis und Mandanten getrennt.
+        </p>
       </LandingProseSection>
 
       <LandingProseSection
