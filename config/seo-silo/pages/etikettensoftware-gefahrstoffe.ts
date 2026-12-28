@@ -16,7 +16,7 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
   seo: {
     title: 'Etikettensoftware Gefahrstoffe: TRGS-201-Etiketten aus dem SDB',
     description:
-      'Etikettensoftware für Gefahrstoffe: GHS-Etiketten für Umfüllgebinde nach TRGS 201 KI-gestützt aus dem SDB, mit QR-Code. Kostenlos testen.',
+      'Etikettensoftware für Gefahrstoffe: GHS-Etiketten für Umfüllgebinde nach TRGS 201 KI-gestützt aus dem SDB, mit QR-Code. Livetest auf der Startseite.',
     ogImageAlt: 'Etikettensoftware Gefahrstoffe: GHS-Etikett nach TRGS 201 mit QR-Code aus Gefahrstoff-QR',
     canonicalPath: ETIKETTEN_SILO_PATH,
   },
