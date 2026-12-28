@@ -62,7 +62,17 @@ export const STATIC_REDIRECTS: readonly StaticRedirect[] = [
     label: 'Gefahrstoff-Blog',
   },
 
-  // KFZ-Blogartikel: Praxisguide unter /blog/kfz-werkstatt-gefahrstoff-blog.html (Generator, kein Redirect).
+  // KFZ-Blogartikel: kommerzielle Absicht → Lösungsseite, Muster/Excel-Absicht → Wissensseite (GSC-Audit 12/2026).
+  {
+    sourceFile: 'blog/kfz-werkstatt-gefahrstoff-blog.html',
+    target: KFZ_SOLUTION_PAGE,
+    label: 'Gefahrstoffmanagement für Kfz-Werkstätten',
+  },
+  {
+    sourceFile: 'blog/kfz-werkstatt-gefahrstoff-blog/index.html',
+    target: KFZ_SOLUTION_PAGE,
+    label: 'Gefahrstoffmanagement für Kfz-Werkstätten',
+  },
   {
     sourceFile: 'blog/kfz-gefahrstoff-excel/index.html',
     target: KFZ_MUSTER_PAGE,
