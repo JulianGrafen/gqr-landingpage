@@ -76,8 +76,12 @@ export const DEEPINFO_PAGE_EXTENSIONS: Partial<Record<DeepinfoSlug, Partial<Deep
   },
   'gefahrstoffmanagement-software': {
     comparison: <SoftwareCategoryComparison />,
-    sectionsBeforeComparison: <SoftwareAeoAnswers />,
-    sectionsAfterComparison: <SoftwareLongtailSections />,
+    sectionsAfterComparison: (
+      <>
+        <SoftwareAeoAnswers />
+        <SoftwareLongtailSections />
+      </>
+    ),
     extraFaqSchemaItems: SOFTWARE_AEO_ANSWERS.map(({ question, answer }) => ({ question, answer })),
     includeSoftwareApplicationSchema: true,
   },

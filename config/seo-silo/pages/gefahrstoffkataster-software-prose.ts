@@ -12,21 +12,21 @@ export const KATASTER_SOFTWARE_PROSE: readonly ProseSectionCopy[] = [
   {
     id: 'verzeichnis-kataster-datenbank',
     eyebrow: 'Begriffe und Pflichtangaben',
-    title: 'Gefahrstoffverzeichnis Software, Kataster oder Gefahrstoffdatenbank?',
+    title: 'Verzeichnis, Kataster oder Datenbank: Was ist gemeint?',
     intro:
-      'Gemeint ist meist dieselbe Aufgabe: alle Gefahrstoffe im Betrieb mit den Angaben nach § 6 GefStoffV an einer Stelle führen. Anbieter setzen aber unterschiedliche Schwerpunkte.',
+      'Meist geht es um dieselbe Aufgabe: alle Gefahrstoffe im Betrieb an einer Stelle führen. Die Namen betonen Unterschiedliches.',
     paragraphs: [
       {
-        lead: 'Gefahrstoffverzeichnis Software:',
-        text: 'Führt Bezeichnung, Einstufung, Mengenbereiche, Arbeitsbereiche und den Verweis auf das Sicherheitsdatenblatt. Das sind die Pflichtangaben, die eine Aufsicht sehen will.',
+        lead: 'Gefahrstoffverzeichnis:',
+        text: 'So heißt es in § 6 Absatz 12 GefStoffV. Pflicht sind Bezeichnung, Einstufung oder gefährliche Eigenschaften, Mengenbereiche, Arbeitsbereiche und der Verweis auf das Sicherheitsdatenblatt. Bis auf die Mengenbereiche müssen die Angaben den betroffenen Beschäftigten zugänglich sein. Ausgenommen sind Betriebe, in denen nur Tätigkeiten mit geringer Gefährdung stattfinden.',
       },
       {
-        lead: 'Gefahrstoffdatenbank Software:',
-        text: 'Betont die Suche und Auswertung. In Gefahrstoff-QR filtern Sie Ihre Stoffe zum Beispiel nach Lagerort und Status. Die Daten stammen aus Ihren Sicherheitsdatenblättern, nicht aus einer fremden Stoffliste.',
+        lead: 'Gefahrstoffdatenbank:',
+        text: 'Damit ist oft eine Sammlung zum Nachschlagen gemeint. In Gefahrstoff-QR durchsuchen und filtern Sie die Stoffe Ihres Betriebs, zum Beispiel nach Lagerkonflikten oder ungeprüften Einträgen.',
       },
       {
-        lead: 'Gefahrstoffkataster Software:',
-        text: 'Verbindet das Verzeichnis mit Lagerorten, Lagerklassen nach TRGS 510 und Betriebsanweisungen. Gefahrstoff-QR führt alle drei Teile auf derselben Datenbasis.',
+        lead: 'Gefahrstoffkataster:',
+        text: 'Der Begriff steht nicht in der Verordnung, ist im Betrieb aber üblich. Gemeint ist meist das Verzeichnis samt Lagerorten, Lagerklassen und Betriebsanweisungen. So ist auch Gefahrstoff-QR aufgebaut.',
       },
     ],
   },
@@ -42,19 +42,19 @@ export const KATASTER_SOFTWARE_PROSE: readonly ProseSectionCopy[] = [
         text: 'Aktuelles Sicherheitsdatenblatt beschaffen, 16 Abschnitte auf Änderungen prüfen (H- und P-Sätze, WGK, Lagerklasse), Werte in die Tabelle übertragen, Betriebsanweisung in Word anpassen und neu ablegen.',
       },
       {
-        lead: 'Rechenbeispiel:',
+        lead: 'Rechenbeispiel mit angenommenen Werten:',
         text: 'Bei 150 Stoffen, 30 Prozent geänderten Datenblättern pro Jahr und 20 bis 40 Minuten je Vorgang sind es 15 bis 30 Stunden im Jahr. Setzen Sie Ihren eigenen Stundensatz und Bestand im Rechner ein.',
       },
       {
         lead: 'Was Software übernimmt:',
-        text: 'Das Auslesen und Übertragen. Die gewonnene Zeit steht für Begehungen, Substitutionsprüfungen und Unterweisungen zur Verfügung.',
+        text: 'Das Auslesen und Übertragen der Angaben. Beschaffen, prüfen und freigeben müssen Sie weiterhin selbst.',
       },
     ],
   },
   {
     id: 'nachweisfuehrung',
     eyebrow: 'Nachweisführung',
-    title: 'Gefahrstoffverzeichnis nach § 6 GefStoffV: Änderungen nachvollziehbar dokumentieren',
+    title: 'Gefahrstoffverzeichnis nach § 6 GefStoffV: Änderungen nachvollziehbar dokumentieren',
     intro:
       'Bei einer Begehung oder nach einem Unfall zählt nicht nur der aktuelle Stand, sondern auch, was zu einem früheren Zeitpunkt galt.',
     paragraphs: [
@@ -68,7 +68,7 @@ export const KATASTER_SOFTWARE_PROSE: readonly ProseSectionCopy[] = [
       },
       {
         lead: 'Zusammenhang der Dokumente:',
-        text: 'Ändert sich die Einstufung eines Stoffs, sind Gefährdungsbeurteilung (TRGS 400), Betriebsanweisung und Unterweisung (§ 14 GefStoffV) zu prüfen. Liegen die Daten an einem Ort, erkennen Sie schneller, welche Dokumente betroffen sind.',
+        text: 'Ändert sich die Einstufung eines Stoffs, sind Gefährdungsbeurteilung (TRGS 400), Betriebsanweisung und Unterweisung (§ 14 GefStoffV) zu prüfen. Liegen die Daten an einem Ort, erkennen Sie schneller, welche Dokumente betroffen sind.',
       },
     ],
   },
@@ -76,17 +76,17 @@ export const KATASTER_SOFTWARE_PROSE: readonly ProseSectionCopy[] = [
   {
     id: 'ki-prozess-grenzen',
     eyebrow: 'KI im Arbeitsschutz',
-    title: 'Was die KI übernimmt und was bei der SiFa bleibt',
+    title: 'Was die KI übernimmt und was im Betrieb bleibt',
     intro:
-      'Die KI liest Sicherheitsdatenblätter aus und liefert einen Entwurf. Die Verantwortung für Bewertung und Freigabe bleibt beim Arbeitgeber.',
+      'Die KI liest Sicherheitsdatenblätter aus und liefert einen Entwurf. Bewertung und Freigabe verantwortet der Arbeitgeber, die SiFa berät ihn dabei.',
     paragraphs: [
       {
         lead: 'Ausgelesen werden:',
-        text: 'CAS-Nummern, H- und P-Sätze, Wassergefährdungsklasse und Lagerklasse nach TRGS 510, jeweils mit Verweis auf den Abschnitt im Sicherheitsdatenblatt.',
+        text: 'CAS-Nummern, H- und P-Sätze, Wassergefährdungsklasse und Lagerklasse nach TRGS 510, jeweils mit Angabe des Abschnitts im Sicherheitsdatenblatt.',
       },
       {
         lead: 'Grenzen:',
-        text: 'Schlecht formatierte oder gescannte PDFs können zu Lesefehlern führen. Deshalb stehen die ausgelesenen Angaben neben dem Original, und die SiFa prüft sie vor der Freigabe.',
+        text: 'Schlecht formatierte oder gescannte PDFs können zu Lesefehlern führen. Vergleichen Sie die ausgelesenen Angaben deshalb vor der Freigabe mit dem Original.',
       },
       {
         lead: 'Substitutionsprüfung (TRGS 600):',

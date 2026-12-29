@@ -27,7 +27,7 @@ export function LandingHeroWithMedia({
 
   return (
     <header
-      className="border-b border-white/[0.07] bg-gradient-to-b from-gqr-surface/90 to-gqr-bg px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20"
+      className="border-b border-white/[0.07] bg-gradient-to-b from-gqr-surface/90 to-gqr-bg py-12 sm:py-16 lg:py-20"
       aria-labelledby="silo-hero-title"
     >
       <div className="gqr-container">
@@ -47,9 +47,7 @@ export function LandingHeroWithMedia({
               {hero.h1}
             </h1>
             <p className="gqr-section-sub mt-6 max-w-2xl">{hero.lead}</p>
-            <UspTiles tiles={DEFAULT_USP_TILES} className="mt-6" />
-
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                       <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <LandingCtaLink cta={hero.primaryCta} variant="primary" />
               {hero.secondaryCta ? (
                 <LandingCtaLink cta={hero.secondaryCta} variant="secondary" />
@@ -60,6 +58,7 @@ export function LandingHeroWithMedia({
             {hero.proofLine ? (
               <p className="mt-4 max-w-2xl text-sm leading-relaxed text-gqr-muted">{hero.proofLine}</p>
             ) : null}
+            <UspTiles tiles={DEFAULT_USP_TILES} className="mt-8" />
           </div>
 
           <div
@@ -91,7 +90,7 @@ export function LandingHeroWithMedia({
                 src={image.src}
                 width={image.width}
                 height={image.height}
-                className="w-full object-cover object-top"
+                className="h-auto w-full"
                 loading="eager"
                 decoding="async"
                 alt={image.alt}

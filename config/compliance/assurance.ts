@@ -30,13 +30,13 @@ export const COMPLIANCE_ASSURANCE = {
     },
     {
       title: 'Vorprüfung',
-      owner: 'SiFa / Arbeitgeber',
-      description: 'Gleicht die Angaben mit der Fundstelle im Original-SDB ab und ergänzt den Arbeitsplatz.',
+      owner: 'Betrieb, beraten durch die SiFa',
+      description: 'Gleicht die Angaben mit dem Original-SDB ab und ergänzt den Arbeitsplatz.',
     },
     {
-      title: 'Fachliche Freigabe',
-      owner: 'SiFa / Arbeitgeber',
-      description: 'Gibt Betriebsanweisung und Eintrag frei (§ 14 GefStoffV).',
+      title: 'Freigabe',
+      owner: 'Arbeitgeber',
+      description: 'Verantwortet die Betriebsanweisung (§ 14 GefStoffV) und gibt sie frei.',
     },
     {
       title: 'Protokoll',
