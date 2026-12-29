@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type {
   SdbPreviewExampleId,
   SdbPreviewPostResponse,
@@ -12,7 +12,7 @@ import { trackFunnelEvent } from '@/lib/analytics/funnel';
 import { createSdbDraft } from '@/lib/sdb-preview/create-draft';
 import { loadSdbPreviewConfig } from '@/lib/sdb-preview/load-config';
 import { prepareCompactUpload, runExamplePreview, uploadPdfPreview } from '@/lib/sdb-preview/preview-api-client';
-import { persistPreviewToken } from '@/lib/sdb-preview/preview-handoff';
+import { handOffPreviewTokenOnRegisterLinks, persistPreviewToken } from '@/lib/sdb-preview/preview-handoff';
 import { useExtractionProgress, type StartExtractionProgressOptions } from '@/lib/sdb-preview/use-extraction-progress';
 
 export type SdbPreviewPhase = 'idle' | 'processing' | 'ready' | 'error';
@@ -79,6 +79,8 @@ export function useSdbPreview(): SdbPreviewController {
   const [earlyTradeName, setEarlyTradeName] = useState<string | null>(null);
   const [draftToken, setDraftToken] = useState<string | null>(null);
   const extractionProgress = useExtractionProgress();
+  useEffect(() => handOffPreviewTokenOnRegisterLinks(), []);
+
   const { start: startProgress, complete: completeProgress, stop: stopProgress } = extractionProgress;
 
   /** Monoton steigende Lauf-ID: Antworten veralteter Läufe (Reset / neuer Upload) werden verworfen. */
