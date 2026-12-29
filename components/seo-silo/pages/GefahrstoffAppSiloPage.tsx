@@ -8,6 +8,7 @@ import { LandingSplitMediaSection } from '@/components/seo-silo/LandingSplitMedi
 import {
  GEFAHrstoff_APP_COMPARISON,
  GEFAHrstoff_APP_SILO_CONFIG,
+ GEFAHrstoff_APP_TYPES,
 } from '@/config/seo-silo/pages/gefahrstoff-app';
 import { NOTFALL_QR_SCAN_DEMO } from '@/config/home-sections/notfall-qr-scan-demo';
 
@@ -33,13 +34,37 @@ export function GefahrstoffAppSiloPage() {
  <SdbLivePreviewDropzone variant="next" className="mx-auto max-w-3xl" />
  </section>
 
+ <LandingProseSection
+ id={GEFAHrstoff_APP_TYPES.id}
+ eyebrow={GEFAHrstoff_APP_TYPES.eyebrow}
+ title={GEFAHrstoff_APP_TYPES.title}
+ intro={GEFAHrstoff_APP_TYPES.intro}
+ >
+ {GEFAHrstoff_APP_TYPES.items.map((item) => (
+ <p key={item.lead}>
+ <strong>{item.lead}</strong> {item.text}
+ </p>
+ ))}
+ <p>
+ Für den Druck der QR-Codes am Umfüllgebinde gibt es die{' '}
+ <Link href="/etikettensoftware-gefahrstoffe/" className="gqr-link">
+ Software für Gefahrstoffkennzeichnung
+ </Link>
+ . Den gesamten Funktionsumfang der{' '}
+ <Link href="/" className="gqr-link">
+ Gefahrstoffmanagement Software
+ </Link>{' '}
+ zeigt die Startseite.
+ </p>
+ </LandingProseSection>
+
  <LandingSplitMediaSection
  id="qr-scan-demo"
  eyebrow="Ad-hoc Informationsbeschaffung"
  title="Im Ernstfall entscheidet die Reaktionszeit, nicht die Ablage im Büro"
  lead="Ein Gefahrstoffaustritt wartet nicht, bis das richtige Sicherheitsdatenblatt auf dem Firmenserver gefunden ist. Der Scan am Gebinde liefert Ersthelfern direkt die Hinweise aus dem freigegebenen Datensatz – ohne Barriere, direkt am Gefahrenherd."
  bullets={[
- 'Sekundenschneller Scan an Regalen, IBC-Containern oder Werkstattwagen',
+ 'Scan an Regalen, IBC-Containern oder Werkstattwagen',
  'Direkter Zugriff auf Erste-Hilfe-Maßnahmen (Sicherheitsdatenblatt Abschnitt 4) ohne Login',
  'Aktualität durch Echtzeit-Synchronisation mit dem Hauptkataster',
  ]}

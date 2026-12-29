@@ -3,6 +3,7 @@ import { SdbLivePreviewDropzone } from '@/components/sdb-preview';
 import { ManualVsGqrComparison } from '@/components/deepinfo/ManualVsGqrComparison';
 import { LandingHeroWithMedia } from '@/components/seo-silo/LandingHeroWithMedia';
 import { LandingPageWrapper } from '@/components/seo-silo/LandingPageWrapper';
+import { LandingProseSection } from '@/components/seo-silo/LandingProseSection';
 import { LandingProseSections } from '@/components/seo-silo/LandingProseSections';
 import { LandingRoiSection } from '@/components/seo-silo/LandingRoiSection';
 import {
@@ -34,6 +35,32 @@ export function GefahrstoffkatasterSoftwareSiloPage() {
  <LandingRoiSection {...KATASTER_SOFTWARE_ROI_COPY} />
 
  <LandingProseSections sections={KATASTER_SOFTWARE_PROSE} />
+
+ <LandingProseSection
+ id="weitere-bausteine"
+ eyebrow="Weitere Bausteine"
+ title="Vom Verzeichnis zum Etikett und zum QR-Scan"
+ >
+ <p>
+ Aus demselben Datensatz drucken Sie Etiketten mit der{' '}
+ <Link href="/etikettensoftware-gefahrstoffe/" className="gqr-link">
+ Software für Gefahrstoffkennzeichnung
+ </Link>
+ . Beschäftigte öffnen die Stoffansicht am Gebinde mit der{' '}
+ <Link href="/gefahrstoff-app/" className="gqr-link">
+ Gefahrstoff App
+ </Link>
+ . Alle Bausteine der{' '}
+ <Link href="/" className="gqr-link">
+ Chemikalienkataster Software
+ </Link>{' '}
+ finden Sie auf der Startseite, die Auswahlkriterien im{' '}
+ <Link href="/wissen/gefahrstoffmanagement-software/" className="gqr-link">
+ Vergleich von Excel, EHS-System und Spezialsoftware
+ </Link>
+ .
+ </p>
+ </LandingProseSection>
  </LandingPageWrapper>
  );
 }

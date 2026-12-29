@@ -121,7 +121,8 @@ export function LandingSplitMediaSection({
 
   return (
     <section
-      className="border-b border-white/[0.07] py-14 lg:py-20"
+      id={id}
+      className="scroll-mt-28 border-b border-white/[0.07] py-14 lg:py-20"
       aria-labelledby={`${id}-title`}
     >
       <div className="gqr-container">

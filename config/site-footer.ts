@@ -34,8 +34,8 @@ export const FOOTER_PRODUCT_LINKS: readonly FooterLink[] = [
 
 export const FOOTER_RESOURCE_LINKS = [
   { label: 'Wissen', href: '/wissen/' },
-  { label: 'Gefahrstoffmanagement Software', href: '/wissen/gefahrstoffmanagement-software/' },
-  { label: 'Etikettensoftware Gefahrstoffe', href: '/etikettensoftware-gefahrstoffe/' },
+  { label: 'Software im Vergleich', href: '/wissen/gefahrstoffmanagement-software/' },
+  { label: 'Gefahrstoffkennzeichnung Software', href: '/etikettensoftware-gefahrstoffe/' },
   { label: 'Blog', href: '/blog/' },
   { label: 'Excel-Vorlage', href: '/gefahrstoffverzeichnis-excel-vorlage/' },
   { label: 'Excel vs. Software', href: '/gefahrstoffkataster-excel-vorlage/' },

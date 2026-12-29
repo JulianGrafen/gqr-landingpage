@@ -8,9 +8,9 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  path: KATASTER_SOFTWARE_SILO_PATH,
  intent: 'software-buy',
  seo: {
- title: 'Gefahrstoffkataster Software: § 6, TRGS 510 & QR-Codes',
+ title: 'Gefahrstoffkataster & Gefahrstoffverzeichnis Software',
  description:
- 'Gefahrstoffkataster Software im Browser: KI-gestützter SDB-Import, Verzeichnis nach § 6 GefStoffV mit Versionsstand, TRGS 510 & QR-Codes. Jetzt testen.',
+ 'Gefahrstoffkataster Software im Browser: Gefahrstoffverzeichnis nach § 6 GefStoffV aus SDB-PDFs, Versionsstand, TRGS 510 und Export. Jetzt testen.',
  ogImageAlt:
  'Cloud Gefahrstoffmanagement Software Gefahrstoff-QR — Dashboard mit Sicherheitsdatenblatt-Status und Compliance-KPIs',
  canonicalPath: KATASTER_SOFTWARE_SILO_PATH,
@@ -20,7 +20,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  { label: 'Gefahrstoffkataster Software', href: KATASTER_SOFTWARE_SILO_PATH },
  ],
  hero: {
- eyebrow: 'Gefahrstoffkataster-Software · § 6 GefStoffV',
+ eyebrow: 'Gefahrstoffverzeichnis Software · § 6 GefStoffV',
  h1: 'Gefahrstoffkataster Software: Sicherheitsdatenblatt hochladen statt abtippen',
  lead:
  'In Excel veralten SDB-Versionen, und niemand sieht, wer was geändert hat. Gefahrstoff-QR führt beides in einem Verzeichnis zusammen. Sie prüfen und geben frei.',
@@ -46,7 +46,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  id: 'cloud',
  title: 'Cloud Gefahrstoffmanagement ohne Installation',
  description:
- 'Browserbasiert statt On-Premise: Schnell startklar auf Desktop, Tablet und Smartphone — keine Server-Projekte, keine Client-Rollouts.',
+ 'Browserbasiert statt On-Premise: nutzbar auf Desktop, Tablet und Smartphone, keine Server-Projekte, keine Client-Rollouts.',
  },
  {
  id: 'sdb-import',
@@ -94,6 +94,11 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  'Eine Anwendung, in der Gefahrstoffverzeichnis nach § 6 GefStoffV, Sicherheitsdatenblätter und Betriebsanweisungen nach TRGS 555 auf derselben Datenbasis liegen, statt in getrennten Excel-, Word- und PDF-Dateien. Chemikalienkataster Software meint in der Praxis dasselbe.',
  },
  {
+ question: 'Ist Gefahrstoff-QR eine Gefahrstoffdatenbank?',
+ answer:
+ 'Ja, für die Stoffe Ihres eigenen Betriebs. Gefahrstoff-QR baut die Datenbank aus den Sicherheitsdatenblättern Ihrer Lieferanten auf. Eine vorbefüllte Stoffdatenbank wie GESTIS mit allgemeinen Reinstoffdaten ist es nicht. Beides ergänzt sich: Für das Verzeichnis nach § 6 GefStoffV zählt das Sicherheitsdatenblatt des Produkts, das Sie tatsächlich einsetzen.',
+ },
+ {
  question: 'Was unterscheidet Gefahrstoffkataster-Software von Excel?',
  answer:
  'Excel erfasst Stoffe — es führt sie nicht. Keine Sicherheitsdatenblatt-Historie mit Revisionsverlauf-Historie, keine automatische CLP-Aktualisierung, keine TRGS-510-Prüfung, kein Nachweis der Datenherkunft beim Export. Software adressiert genau die Mängel, die bei BG-Kontrollen zu Beanstandungen führen: fehlende Aktualität, undokumentierte Änderungen, getrennte Ablage von Sicherheitsdatenblatt-PDF und Tabellenzeile.',
@@ -114,14 +119,14 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  'Ja. Das Verzeichnis exportiert mit Bezug zum hinterlegten Sicherheitsdatenblatt. Das Aktivitätsprotokoll dokumentiert Änderungen. Das ist der Unterschied zu einem Excel-Export ohne Herkunftsnachweis — Prüfer fragen nach Nachvollziehbarkeit, nicht nach Dateiformat.',
  },
  {
- question: 'Wie schnell ist der Umstieg von Excel?',
+ question: 'Wie läuft der Umstieg von Excel ab?',
  answer:
- 'Typisch: Bestands-Sicherheitsdatenblätter hochladen, extrahierte Felder prüfen, Lagerorte zuordnen — erste Stoffe oft in einem Vormittag. Kein ERP-Integrationszwang für den Start. SiFa-Zeit fließt in fachliche Freigabe, nicht in Abtippen.',
+ 'Typisch: Bestands-Sicherheitsdatenblätter hochladen, extrahierte Felder prüfen, Lagerorte zuordnen. Kein ERP-Integrationszwang für den Start. SiFa-Zeit fließt in fachliche Freigabe, nicht in Abtippen.',
  },
  {
  question: 'Was kostet Gefahrstoff-QR?',
  answer:
- 'Im Testzugang prüfen Sie bis zu 3 eigene Sicherheitsdatenblätter ohne Kreditkarte. Professional-Pakete skalieren mit Nutzerzahl und Standorten — in der Regel deutlich unter dem Jahresaufwand einer SiFa für manuelle Excel- und Word-Pflege. Konkrete Preise finden Sie auf der Homepage unter Preise.',
+ 'Im Testzugang prüfen Sie bis zu 3 eigene Sicherheitsdatenblätter ohne Kreditkarte. KMU Basis kostet 59 € im Monat (49 € bei Jahreszahlung), KMU Pro 119 € (99 €), SiFa Multi-Mandant 189 € (159 €), jeweils zzgl. MwSt. Den Leistungsumfang je Tarif zeigt die Preisseite.',
  },
  ],
  closingCta: {

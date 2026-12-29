@@ -52,9 +52,6 @@ export const BETRIEBSANWEISUNG_STRIKING_OVERRIDES_2026_12_28 = Object.fromEntrie
 ) as Partial<Record<HazardousSubstanceSlug, { midPageCta: StrikingDistanceMidPageCtaCopy }>>;
 
 export const ETIKETTEN_STRIKING_2026_12_28 = {
-  seoTitle: 'Etikettensoftware Gefahrstoffe: TRGS 201 aus SDB',
-  seoDescription:
-    'Etikettensoftware Gefahrstoffe: TRGS 201 Etiketten aus Lieferanten-SDB. Livetest auf der Startseite. Tarife mit Etiketten und Kataster für SiFa.',
   midPageCta: {
     headline: 'Umfüllgebinde: Etikett und SDB-Entwurf im Livetest prüfen',
     body: 'Laden Sie ein Lieferanten-PDF in die Dropzone auf der Startseite und prüfen Sie, ob Kennzeichnung und Verzeichnis zu Ihrem Betrieb passen. Die Freigabe vor dem Druck bleibt bei SiFa und Arbeitgeber.',
@@ -64,7 +61,5 @@ export const ETIKETTEN_STRIKING_2026_12_28 = {
     secondaryHref: '/pricing/?tab=sifa',
   },
 } as const satisfies {
-  seoTitle: string;
-  seoDescription: string;
   midPageCta: StrikingDistanceMidPageCtaCopy;
 };

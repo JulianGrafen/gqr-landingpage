@@ -10,6 +10,27 @@ export const KATASTER_SOFTWARE_ROI_COPY = {
 
 export const KATASTER_SOFTWARE_PROSE: readonly ProseSectionCopy[] = [
   {
+    id: 'verzeichnis-kataster-datenbank',
+    eyebrow: 'Begriffe und Pflichtangaben',
+    title: 'Gefahrstoffverzeichnis Software, Kataster oder Gefahrstoffdatenbank?',
+    intro:
+      'Gemeint ist meist dieselbe Aufgabe: alle Gefahrstoffe im Betrieb mit den Angaben nach § 6 GefStoffV an einer Stelle führen. Anbieter setzen aber unterschiedliche Schwerpunkte.',
+    paragraphs: [
+      {
+        lead: 'Gefahrstoffverzeichnis Software:',
+        text: 'Führt Bezeichnung, Einstufung, Mengenbereiche, Arbeitsbereiche und den Verweis auf das Sicherheitsdatenblatt. Das sind die Pflichtangaben, die eine Aufsicht sehen will.',
+      },
+      {
+        lead: 'Gefahrstoffdatenbank Software:',
+        text: 'Betont die Suche und Auswertung. In Gefahrstoff-QR filtern Sie Ihre Stoffe zum Beispiel nach Lagerort und Status. Die Daten stammen aus Ihren Sicherheitsdatenblättern, nicht aus einer fremden Stoffliste.',
+      },
+      {
+        lead: 'Gefahrstoffkataster Software:',
+        text: 'Verbindet das Verzeichnis mit Lagerorten, Lagerklassen nach TRGS 510 und Betriebsanweisungen. Gefahrstoff-QR führt alle drei Teile auf derselben Datenbasis.',
+      },
+    ],
+  },
+  {
     id: 'betriebswirtschaftliche-realitaet',
     eyebrow: 'Wirtschaftlichkeit',
     title: 'Was die manuelle Pflege von Sicherheitsdatenblättern kostet',

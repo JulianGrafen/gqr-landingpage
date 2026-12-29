@@ -8,9 +8,9 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  path: GEFAHrstoff_APP_SILO_PATH,
  intent: 'mobile-app',
  seo: {
- title: 'Gefahrstoff App: QR-Scan am Gebinde & Notfallinfos | GQR',
+ title: 'Gefahrstoff App für Betriebe: QR-Scan & Notfallinfos',
  description:
- 'Gefahrstoff App für Werkstatt und Baustelle: QR-Code am Fass scannen, GHS, P-Sätze und Erste-Hilfe sofort — § 6 GefStoffV Information am Arbeitsplatz.',
+ 'Gefahrstoff App für Betriebe: QR-Code am Gebinde scannen, GHS, P-Sätze und Erste Hilfe Ihrer eigenen Stoffe im Browser öffnen, ohne App-Store.',
  ogImageAlt:
  'Gefahrstoff App Gefahrstoff-QR — mobile Notfallansicht mit GHS-Piktogrammen am Einsatzort',
  canonicalPath: GEFAHrstoff_APP_SILO_PATH,
@@ -21,11 +21,11 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  ],
  hero: {
  eyebrow: 'Mobil am Einsatzort · QR-Notfallpass · § 6 GefStoffV',
- h1: 'Gefahrstoff App — Information dort, wo Unfälle passieren',
+ h1: 'Gefahrstoff App für Betriebe: Stoffinfos per QR-Scan am Gebinde',
  lead:
- 'Ein Sicherheitsdatenblatt auf dem Büro-Server schützt niemanden am Regal. Mit Gefahrstoff-QR scannen Beschäftigte und Ersthelfer den QR-Code am Gebinde und sehen sofort GHS-Kennzeichnung, P-Sätze und Erste-Hilfe-Maßnahmen auf dem Smartphone.',
+ 'Ein Sicherheitsdatenblatt auf dem Büro-Server schützt niemanden am Regal. Mit Gefahrstoff-QR scannen Beschäftigte und Ersthelfer den QR-Code am Gebinde und sehen GHS-Kennzeichnung, P-Sätze und Erste-Hilfe-Maßnahmen auf dem Smartphone.',
  proofLine:
- 'Pflicht aus TRGS 400: Beschäftigte müssen wirksam informiert werden — nicht irgendwann, sondern am Arbeitsplatz. Wer im Ernstfall erst Ordner sucht, verliert Sekunden mit Haftungsfolgen.',
+ 'Pflicht aus TRGS 400: Beschäftigte müssen wirksam informiert werden, und zwar am Arbeitsplatz.',
  primaryCta: {
  label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
@@ -37,7 +37,7 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  external: false,
  },
  trustBullets: [
- 'Kein App-Store-Zwang — mobil im Browser',
+ 'Ohne App-Store, mobil im Browser',
  'Notfallinfos schnell am Einsatzort',
  'Betriebsanweisung digital am Gebinde',
  ],
@@ -88,6 +88,11 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  sources: ['gefstoffv-6', 'gefstoffv-14', 'trgs-555'],
  faq: [
  {
+ question: 'Welche Gefahrstoff App eignet sich für Betriebe?',
+ answer:
+ 'Das hängt vom Zweck ab. Nachschlage-Apps von Behörden enthalten allgemeine Stoffdaten für Einsatzkräfte und Fachleute. Betriebe müssen dagegen über die Produkte informieren, die sie tatsächlich verwenden. Gefahrstoff-QR zeigt nach dem QR-Scan die Angaben aus dem eigenen Gefahrstoffverzeichnis, also zu genau dem Produkt am Gebinde. Eine Installation ist nicht nötig.',
+ },
+ {
  question: 'Brauchen Mitarbeiter eine native App aus dem Store?',
  answer:
  'Nein. GQR läuft mobil im Browser — QR-Code scannen, Stoffansicht öffnen. Das senkt die Hürde auf Baustellen und in Werkstätten, wo keine zentrale App-Verteilung existiert. Voraussetzung ist Netzempfang am Scan-Ort für den Abruf der hinterlegten Daten.',
@@ -130,6 +135,29 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  disclaimer: 'Unverbindlich · Keine Kreditkarte · QR-Labels aus dem Kataster',
  },
 };
+
+/** Abgrenzung zu Nachschlage-Apps: Google zeigt für "gefahrstoff app" überwiegend Behörden- und Store-Apps. */
+export const GEFAHrstoff_APP_TYPES = {
+ id: 'app-arten',
+ eyebrow: 'Auswahlhilfe',
+ title: 'Welche Gefahrstoff App brauchen Sie?',
+ intro:
+ 'Unter dem Begriff laufen drei Arten von Anwendungen. Sie ergänzen sich, ersetzen einander aber nicht.',
+ items: [
+ {
+ lead: 'Stoffauskunft für Einsatzkräfte:',
+ text: 'Apps von Behörden liefern allgemeine Daten zu vielen Stoffen und Gemischen. Lagerort, Mengen und die Betriebsanweisung aus Ihrem Betrieb kennen sie nicht.',
+ },
+ {
+ lead: 'Hilfen für die Gefährdungsbeurteilung:',
+ text: 'Sie unterstützen Fachleute bei der Bewertung einer Tätigkeit. Ein Gefahrstoffverzeichnis nach § 6 GefStoffV führen sie nicht zwangsläufig.',
+ },
+ {
+ lead: 'Betriebliche Gefahrstoff App:',
+ text: 'Sie zeigt Beschäftigten die Angaben zu den Produkten, die im eigenen Betrieb stehen. So arbeitet Gefahrstoff-QR: Das Verzeichnis pflegt die SiFa am Rechner, der QR-Code am Gebinde öffnet die passende Stoffansicht auf dem Smartphone.',
+ },
+ ],
+} as const;
 
 export const GEFAHrstoff_APP_COMPARISON = {
  targetAudience: 'Werkstatt, Baustelle und Lager mit mobilem Gefahrstoffeinsatz',

@@ -167,7 +167,7 @@ export const KATASTER_ERSTELLEN_LASSEN_STRIKING = {
 } as const;
 
 export const SIFA_SELBSTSTAENDIG_STRIKING = {
-  metaTitle: 'Gefahrstoffkataster Software für selbstständige SiFa',
+  metaTitle: 'SiFa Software für Selbstständige: Mandanten & Kataster',
   metaDescription:
     'Chemikalienkataster für externe SiFas: Mandantentrennung, SDB-Import, TRGS-555-Entwürfe und § 6 Verzeichnis. Livetest ohne Login auf der Startseite.',
   midPageCta: {
