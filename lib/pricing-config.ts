@@ -303,7 +303,7 @@ export const PRICING_SECTION_MARKETING = {
   subheadline:
     'Jeden Tarif im Testzugang mit 3 eigenen SDBs prüfen. Entwürfe der Betriebsanweisungen direkt im Browser ansehen, keine Kreditkarte nötig.',
   billingLabels: {
-    yearly: 'Jährlich: 2 Monate gratis',
+    yearly: 'Jahrespreis',
     monthly: 'Monatlich',
   } as const satisfies Record<PricingBillingInterval, string>,
 } as const;

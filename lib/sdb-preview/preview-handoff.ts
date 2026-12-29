@@ -1,3 +1,4 @@
+import { APP_REGISTER_URL } from '@/config/aeo-config';
 import { SDB_PREVIEW_TOKEN_TTL_SECONDS } from '@/lib/sdb-preview/api-contract';
 
 /**
@@ -56,4 +57,21 @@ export function handOffPreviewTokenToRegistration(token: string): void {
     'Secure',
   ];
   document.cookie = attributes.join('; ');
+}
+
+/**
+ * Übergibt den Token auch, wenn nach der Vorschau ein anderer Registrierungs-Link der Seite genutzt
+ * wird (Navigation, Sticky-Leiste, Preise). Ohne Vorschau passiert nichts.
+ */
+export function handOffPreviewTokenOnRegisterLinks(): () => void {
+  function handleClick(event: MouseEvent): void {
+    const link = event.target instanceof Element ? event.target.closest('a') : null;
+    if (!link?.href.startsWith(APP_REGISTER_URL)) return;
+
+    const token = readPersistedPreviewToken();
+    if (token) handOffPreviewTokenToRegistration(token);
+  }
+
+  document.addEventListener('click', handleClick, { capture: true });
+  return () => document.removeEventListener('click', handleClick, { capture: true });
 }
