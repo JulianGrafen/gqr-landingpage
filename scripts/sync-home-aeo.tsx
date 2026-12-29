@@ -112,7 +112,7 @@ const updatedHtml = replaceMarkedBlocks(html, {
 
 const PRICING_BOOTSTRAP_TAG =
   '<script src="/scripts/pricing-persona-bootstrap.js?v=1"></script>';
-const PRICING_SCRIPT_TAG = '<script src="/scripts/pricing-section.js?v=6" defer></script>';
+const PRICING_SCRIPT_TAG = '<script src="/scripts/pricing-section.js?v=7" defer></script>';
 const LEGACY_PRICING_SCRIPTS =
   /\s*<script src="\/scripts\/pricing-billing\.js(?:\?v=\d+)?" defer><\/script>\s*<script src="\/scripts\/pricing-tier-features\.js" defer><\/script>/;
 
