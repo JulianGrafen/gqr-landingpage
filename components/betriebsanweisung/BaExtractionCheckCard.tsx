@@ -6,6 +6,7 @@ import { LIVE_PREVIEW_COPY, formatStatementCounts } from '@/config/betriebsanwei
 import type { SdbPreviewTeaser } from '@/lib/sdb-preview/api-contract';
 
 const copy = LIVE_PREVIEW_COPY.checkCard;
+const unlockCopy = LIVE_PREVIEW_COPY.substancePageUnlock;
 
 type Props = {
   teaser: SdbPreviewTeaser;
@@ -52,7 +53,7 @@ export function BaExtractionCheckCard({ teaser, isDemo, onTestAnotherPdf }: Prop
         </div>
       </dl>
 
-      <BaUnlockCta label={copy.primaryCta} tone="dark" className="mt-4" />
+      <BaUnlockCta label={isDemo ? unlockCopy.demoCta : unlockCopy.uploadCta} tone="dark" className="mt-4" />
 
       <button
         type="button"

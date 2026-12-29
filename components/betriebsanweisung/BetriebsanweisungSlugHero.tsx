@@ -5,20 +5,20 @@ import { BA_PILL_LIST, BA_PROSE } from '@/components/betriebsanweisung/ba-page-l
 import { UspTiles } from '@/components/marketing/UspTiles';
 import { BETRIEBSANWEISUNG_USP_TILES } from '@/config/usp-tiles';
 import { SlugHeroSubheadline } from '@/components/programmatic-seo/SlugHeroSubheadline';
-import { SLUG_HERO_PROOF_LINE } from '@/config/programmatic-seo/defaults';
+import { BA_DROPZONE_HREF, BA_TRIAL_SCOPE_LINE, BA_UPLOAD_CTA_LABEL } from '@/config/betriebsanweisung/conversion-copy';
 import { buildBetriebsanweisungHeroSubheadlineParagraphs } from '@/config/betriebsanweisung/hero-copy';
 import type { HazardousSubstanceSeoEntry } from '@/config/betriebsanweisung/types';
 import type { BreadcrumbItem } from '@/lib/seo/build-breadcrumb-schema';
 import { SiteBreadcrumb } from '@/components/seo/SiteBreadcrumb';
 import { BetriebsanweisungGeminiCroComplianceNotice } from '@/components/betriebsanweisung/BetriebsanweisungGeminiCroBlocks';
-import type { GeminiCroHeroPrimaryCta } from '@/config/seo/gemini-cro-2026-11-27';
 
 type Props = {
   entry: HazardousSubstanceSeoEntry;
   breadcrumbs: readonly BreadcrumbItem[];
   registerUrl: string;
   h1?: string;
-  heroPrimaryCta?: GeminiCroHeroPrimaryCta;
+  /** Stoffspezifische Beschriftung des Upload-Buttons. */
+  uploadCtaLabel?: string;
   complianceNotice?: string;
 };
 
@@ -28,15 +28,12 @@ export function BetriebsanweisungSlugHero({
   breadcrumbs,
   registerUrl,
   h1,
-  heroPrimaryCta,
+  uploadCtaLabel = BA_UPLOAD_CTA_LABEL,
   complianceNotice,
 }: Props) {
   const heroSubheadlineParagraphs = buildBetriebsanweisungHeroSubheadlineParagraphs(entry.substanceName);
   const headline =
     h1 ?? `Betriebsanweisung ${entry.substanceName} nach TRGS 555: Entwurf aus Ihrem Sicherheitsdatenblatt`;
-  const primaryHref = heroPrimaryCta?.href ?? '#ba-sdb-dropzone';
-  const primaryLabel = heroPrimaryCta?.label ?? 'Sicherheitsdatenblatt hochladen ↓';
-  const primaryIsLiveDemo = heroPrimaryCta?.href != null;
 
   return (
     <>
@@ -53,25 +50,16 @@ export function BetriebsanweisungSlugHero({
       <UspTiles tiles={BETRIEBSANWEISUNG_USP_TILES} className="mt-6" />
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
         <a
-          href={primaryHref}
+          href={BA_DROPZONE_HREF}
           className="gqr-cta-primary gqr-cta-primary--md inline-flex justify-center no-underline"
         >
-          {primaryLabel}
+          {uploadCtaLabel} ↓
         </a>
-        {primaryIsLiveDemo ? (
-          <a
-            href="#ba-sdb-dropzone"
-            className="gqr-cta-secondary gqr-cta-secondary--md inline-flex justify-center no-underline"
-          >
-            Zur Dropzone auf dieser Seite
-          </a>
-        ) : (
-          <Link href={registerUrl} className="gqr-cta-secondary gqr-cta-secondary--md inline-flex justify-center">
-            {REGISTER_CTA_LABEL}
-          </Link>
-        )}
+        <Link href={registerUrl} className="gqr-cta-secondary gqr-cta-secondary--md inline-flex justify-center">
+          {REGISTER_CTA_LABEL}
+        </Link>
       </div>
-      <p className="mt-3 text-xs text-[#8fa4c0]">{SLUG_HERO_PROOF_LINE}</p>
+      <p className="mt-3 text-xs text-[#8fa4c0]">{BA_TRIAL_SCOPE_LINE}</p>
       {entry.typicalIndustries.length > 0 ? (
         <div className={`${BA_PROSE} mt-6`}>
           <p className="text-xs font-medium text-[#8fa4c0]">Typische Branchen:</p>

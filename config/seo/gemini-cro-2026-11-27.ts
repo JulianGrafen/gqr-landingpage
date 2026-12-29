@@ -1,5 +1,4 @@
 import type { HazardousSubstanceSlug } from '@/config/betriebsanweisung/entries';
-import { HOME_LIVE_DEMO_HREF } from '@/config/home-sections/hero';
 import { PRICING_PAGE_SIFA_TAB_HREF } from '@/config/home-sections/pricing-audience';
 import { HOME_MARKETING_CONTEXT_LINKS } from '@/config/seo/home-marketing-context-links';
 import type { GeminiCroInternalLink } from '@/config/seo/gemini-cro-2026-11-24';
@@ -10,14 +9,8 @@ export const GEMINI_CRO_SOURCE = 'gemini-cro' as const;
 
 export type GeminiCroProseLink = GeminiCroInternalLink;
 
-export type GeminiCroHeroPrimaryCta = {
-  label: string;
-  href: typeof HOME_LIVE_DEMO_HREF;
-};
-
 export type GeminiCroDualMidCta = {
   primaryLabel: string;
-  primaryHref: typeof HOME_LIVE_DEMO_HREF;
   secondaryLabel: string;
   secondaryHref: typeof PRICING_PAGE_SIFA_TAB_HREF;
 };
@@ -30,7 +23,7 @@ export type GeminiCroBetriebsanweisungPageOverride = {
   /** Kandidatenliste; `fitTitle` wählt den ersten Eintrag ≤58 Zeichen. */
   titleCandidates: readonly string[];
   h1: string;
-  heroPrimaryCta?: GeminiCroHeroPrimaryCta;
+  heroUploadCtaLabel?: string;
   complianceNotice?: string;
   earlyProseLinks?: readonly GeminiCroProseLink[];
   lowerThirdProseLinks?: readonly GeminiCroProseLink[];
@@ -48,10 +41,7 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_27: Partial<
       'Betriebsanweisung Kältemittel (TRGS 555) | PDF & SDB-Upload',
     ],
     h1: 'Betriebsanweisung Kältemittel nach TRGS 555: Muster-Vorlage & SDB-Upload',
-    heroPrimaryCta: {
-      label: 'Eigenes Kältemittel-SDB hochladen und BA-Entwurf ansehen',
-      href: HOME_LIVE_DEMO_HREF,
-    },
+    heroUploadCtaLabel: 'Eigenes Kältemittel-SDB hochladen und BA-Entwurf ansehen',
     lowerThirdProseLinks: [
       {
         href: '/trgs-510-zusammenlagerungs-check/',
@@ -71,10 +61,7 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_27: Partial<
       'Betriebsanweisung Felgenreiniger TRGS 555: Kfz-Vorlage SDB',
     ],
     h1: 'Betriebsanweisung Felgenreiniger (TRGS 555): Vorlage für Kfz-Werkstätten',
-    heroPrimaryCta: {
-      label: 'Felgenreiniger-SDB als PDF testen (ohne Login)',
-      href: HOME_LIVE_DEMO_HREF,
-    },
+    heroUploadCtaLabel: 'Felgenreiniger-SDB als PDF testen (ohne Login)',
     earlyProseLinks: [
       {
         href: '/loesungen/kfz-werkstatt/',
@@ -97,7 +84,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_27: Partial<
     homeContextLink: HOME_MARKETING_CONTEXT_LINKS.gefahrstoffmanagementSoftware,
     dualMidCta: {
       primaryLabel: 'SDB-PDF für Chloroform im Browser testen',
-      primaryHref: HOME_LIVE_DEMO_HREF,
       secondaryLabel: 'Externe SiFa? Mandanten-Tarif ansehen',
       secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,
     },
@@ -113,7 +99,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_27: Partial<
     homeContextLink: HOME_MARKETING_CONTEXT_LINKS.gefahrstoffdatenbankSoftware,
     dualMidCta: {
       primaryLabel: 'SDB-PDF für Furfurylalkohol im Browser testen',
-      primaryHref: HOME_LIVE_DEMO_HREF,
       secondaryLabel: 'Externe SiFa? Mandanten-Tarif ansehen',
       secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,
     },
@@ -128,7 +113,6 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_27: Partial<
     homeContextLink: HOME_MARKETING_CONTEXT_LINKS.gefahrstoffverzeichnisSoftware,
     dualMidCta: {
       primaryLabel: 'SDB-PDF für Dispersionsfarbe im Browser testen',
-      primaryHref: HOME_LIVE_DEMO_HREF,
       secondaryLabel: 'Externe SiFa? Mandanten-Tarif ansehen',
       secondaryHref: PRICING_PAGE_SIFA_TAB_HREF,
     },

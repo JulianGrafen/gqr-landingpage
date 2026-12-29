@@ -36,6 +36,14 @@ export const LIVE_PREVIEW_COPY = {
     text: 'Auch Erste Hilfe, Gefahrfall, Entsorgung und QR-Code liegen als KI-gestützter Entwurf zur Prüfung bereit.',
     cta: 'Im Testzugang freischalten & PDF herunterladen',
   },
+  /** Stoffseiten: Freischalt-CTA. Das PDF gibt es in der App erst nach der fachlichen Freigabe. */
+  substancePageUnlock: {
+    uploadCta: 'Angaben in den Testzugang übernehmen',
+    demoCta: 'Testzugang starten und eigenes SDB hochladen',
+    text: 'Im Testzugang erstellen Sie daraus den vollständigen Entwurf der Betriebsanweisung. Das PDF laden Sie nach der fachlichen Freigabe.',
+    demoText:
+      'Mit dem Sicherheitsdatenblatt Ihres Lieferanten erstellen Sie im Testzugang den Entwurf für Ihr Produkt. Das PDF laden Sie nach der fachlichen Freigabe.',
+  },
   checkCard: {
     kicker: 'Aus Ihrem SDB erkannt',
     demoKicker: 'Aus dem Beispiel-SDB erkannt',
@@ -44,7 +52,6 @@ export const LIVE_PREVIEW_COPY = {
     statementCounts: 'Anzahl H-/P-Sätze',
     pictograms: 'GHS-Piktogramme',
     noPictograms: 'keine erkannt',
-    primaryCta: 'Betriebsanweisung im Testzugang freischalten & als PDF laden',
     secondaryCta: 'Anderes SDB-PDF testen',
     reviewHint: 'Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
   },

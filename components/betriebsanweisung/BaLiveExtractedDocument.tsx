@@ -23,6 +23,8 @@ type Props = {
   /** Einsatzbereich aus der Seiten-Config (nicht aus dem SDB). */
   applicationArea: string;
   isDemo: boolean;
+  /** Text über dem Overlay-CTA; Standard ist der Text der Startseite. */
+  lockedText?: string;
   /** Overlay-CTA (pSEO: `BaUnlockCta`, Hero: kontextfreie Register-CTA). */
   unlockCta: ReactNode;
 };
@@ -53,7 +55,13 @@ function toGhsSymbols(raw: readonly string[]): BaDocumentSymbol[] {
  * Kopf, Gefahrstoffbezeichnung, Gefahren, Schutzmaßnahmen scharf; Gefahrfall, Erste Hilfe,
  * Entsorgung und Freigabe mit sichtbarer Struktur, aber verdeckten Werten + Freischalt-Card.
  */
-export function BaLiveExtractedDocument({ teaser, applicationArea, isDemo, unlockCta }: Props) {
+export function BaLiveExtractedDocument({
+  teaser,
+  applicationArea,
+  isDemo,
+  lockedText = copy.lockedOverlay.text,
+  unlockCta,
+}: Props) {
   const ghsSymbols = toGhsSymbols(teaser.ghsPictograms);
   const protectiveSigns = (teaser.protectiveEquipment ?? [])
     .map((id) => PROTECTIVE_EQUIPMENT_SIGNS[id])
@@ -116,7 +124,7 @@ export function BaLiveExtractedDocument({ teaser, applicationArea, isDemo, unloc
               <LockKeyhole className="h-4 w-4 shrink-0 text-teal-600" strokeWidth={2.5} aria-hidden />
               {overlayTitle}
             </p>
-            <p className="m-0 mt-1.5 text-[13px] leading-snug text-slate-600">{copy.lockedOverlay.text}</p>
+            <p className="m-0 mt-1.5 text-[13px] leading-snug text-slate-600">{lockedText}</p>
             {unlockCta}
           </div>
         </div>

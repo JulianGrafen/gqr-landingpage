@@ -87,7 +87,7 @@ export const SAMPLE_PREVIEW_COPY = {
   fromSdbValue: 'aus Ihrem SDB 2.2',
   protectiveEquipmentNote: 'typisch im Cluster, maßgeblich SDB 8.2',
   lockedOverlayTitle: 'Eigenes Lieferanten-SDB ablegen, um Abschnitt 1 bis 6 für Ihr Produkt auszulesen',
-  lockedOverlaySecondaryLabel: 'Oder dieses Muster im Testzugang öffnen & anpassen →',
+  lockedOverlaySecondaryLabel: 'Oder direkt den Testzugang starten →',
   /** utm_content für den Register-Link aus dem Overlay. */
   registerUtmContent: 'muster-vorschau',
 } as const;

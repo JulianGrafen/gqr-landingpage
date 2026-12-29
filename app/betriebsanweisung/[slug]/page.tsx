@@ -9,6 +9,7 @@ import { BetriebsanweisungQuickFacts } from '@/components/betriebsanweisung/Betr
 import { BetriebsanweisungRelatedLinks } from '@/components/betriebsanweisung/BetriebsanweisungRelatedLinks';
 import { BetriebsanweisungSdbSidebar } from '@/components/betriebsanweisung/BetriebsanweisungSdbSidebar';
 import { BetriebsanweisungTeaserDocument } from '@/components/betriebsanweisung/BetriebsanweisungTeaserDocument';
+import { BetriebsanweisungTrialSteps } from '@/components/betriebsanweisung/BetriebsanweisungTrialSteps';
 import {
   BA_CONTAINER,
   BA_PAGE_MAIN,
@@ -23,8 +24,9 @@ import type { HazardousSubstanceSlug } from '@/config/betriebsanweisung/entries'
 import { getAllBetriebsanweisungEntries, getBetriebsanweisungEntry } from '@/config/betriebsanweisung/registry';
 import { buildBetriebsanweisungRegisterUrl } from '@/lib/betriebsanweisung/build-register-url';
 import { resolveSubstanceCluster } from '@/lib/betriebsanweisung/resolve-substance-cluster';
-import { MOBILE_UPLOAD_FALLBACK } from '@/config/betriebsanweisung/conversion-copy';
+import { BA_TRIAL_STEPS, MOBILE_UPLOAD_FALLBACK } from '@/config/betriebsanweisung/conversion-copy';
 import { LIVE_PREVIEW_COPY } from '@/config/betriebsanweisung/live-preview-copy';
+import { SAMPLE_PREVIEW_COPY } from '@/config/betriebsanweisung/sample-preview';
 import {
   buildBetriebsanweisungBreadcrumbs,
   buildBetriebsanweisungSchemas,
@@ -80,6 +82,12 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
   const demoRegisterUrl = buildBetriebsanweisungRegisterUrl(entry.slug, {
     utmContent: LIVE_PREVIEW_COPY.demoRegisterUtmContent,
   });
+  const sampleRegisterUrl = buildBetriebsanweisungRegisterUrl(entry.slug, {
+    utmContent: SAMPLE_PREVIEW_COPY.registerUtmContent,
+  });
+  const stepsRegisterUrl = buildBetriebsanweisungRegisterUrl(entry.slug, {
+    utmContent: BA_TRIAL_STEPS.utmContent,
+  });
   const geminiOverride = getBetriebsanweisungGeminiCroOverride(entry.slug as HazardousSubstanceSlug);
   const strikingOverride = getBetriebsanweisungStrikingOverride(entry.slug as HazardousSubstanceSlug);
 
@@ -94,7 +102,7 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
             breadcrumbs={buildBetriebsanweisungBreadcrumbs(entry)}
             registerUrl={registerUrl}
             h1={geminiOverride?.h1}
-            heroPrimaryCta={geminiOverride?.heroPrimaryCta}
+            uploadCtaLabel={geminiOverride?.heroUploadCtaLabel}
             complianceNotice={geminiOverride?.complianceNotice}
           />
         </div>
@@ -110,7 +118,7 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
         <section className={`${BA_SECTION} lg:py-16`}>
           <div className={`${BA_CONTAINER} grid grid-cols-1 items-start gap-8 lg:grid-cols-12`}>
             <div className="order-2 lg:order-1 lg:col-span-7">
-              <BetriebsanweisungTeaserDocument entry={entry} />
+              <BetriebsanweisungTeaserDocument entry={entry} registerUrl={sampleRegisterUrl} />
             </div>
             <div className="order-1 lg:order-2 lg:col-span-5">
               <BetriebsanweisungSdbSidebar
@@ -121,6 +129,8 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
             </div>
           </div>
         </section>
+
+        <BetriebsanweisungTrialSteps substanceName={entry.substanceName} registerUrl={stepsRegisterUrl} />
 
         <BetriebsanweisungQuickFacts entry={entry} />
 
@@ -139,7 +149,7 @@ export default function BetriebsanweisungSlugPage({ params }: PageProps) {
 
         {geminiOverride?.internalLink ? <BetriebsanweisungGeminiInternalLink link={geminiOverride.internalLink} /> : null}
 
-        {strikingOverride ? <BetriebsanweisungStrikingMidPageCta override={strikingOverride} /> : null}
+        {strikingOverride ? <BetriebsanweisungStrikingMidPageCta override={strikingOverride} registerUrl={registerUrl} /> : null}
 
         {solutionCallout ? (
           <section className={BA_SECTION}>
