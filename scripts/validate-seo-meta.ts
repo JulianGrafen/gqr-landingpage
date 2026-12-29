@@ -6,6 +6,7 @@
  *  - Title > SEO_LIMITS.titleMax oder Description > SEO_LIMITS.descriptionMax
  *  - Emoji in Title/Description
  *  - Canonical, og:url oder Sitemap-Eintrag auf app.gefahrstoff-qr.de
+ *  - mehrere Organization-Blöcke, ungültiges JSON-LD oder Nullbytes auf einer Seite
  *  - identischer Title auf mehreren indexierbaren URLs (Kannibalisierung)
  */
 import fs from 'node:fs';
@@ -45,6 +46,25 @@ interface PageMeta {
   canonical: string;
   ogUrl: string;
   indexable: boolean;
+  organizationCount: number;
+  hasInvalidJsonLd: boolean;
+  hasNullBytes: boolean;
+}
+
+/** Zählt Organization-Blöcke der obersten Ebene; eingebettete Anbieterangaben zählen nicht. */
+function inspectJsonLd(html: string): Pick<PageMeta, 'organizationCount' | 'hasInvalidJsonLd'> {
+  let organizationCount = 0;
+  let hasInvalidJsonLd = false;
+  for (const [, body] of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try {
+      const data = JSON.parse(body);
+      const nodes = Array.isArray(data) ? data : (data['@graph'] ?? [data]);
+      organizationCount += nodes.filter((node: { '@type'?: unknown }) => node['@type'] === 'Organization').length;
+    } catch {
+      hasInvalidJsonLd = true;
+    }
+  }
+  return { organizationCount, hasInvalidJsonLd };
 }
 
 function walk(dir: string, out: string[]): void {
@@ -81,6 +101,8 @@ function readMeta(file: string): PageMeta | null {
     canonical: pick(/<link rel="canonical" href="([^"]*)"/i),
     ogUrl: pick(/<meta property="og:url" content="([^"]*)"/i),
     indexable: !/noindex/i.test(robots),
+    ...inspectJsonLd(html),
+    hasNullBytes: html.includes('\0'),
   };
 }
 
@@ -103,6 +125,9 @@ for (const page of pages) {
   if (APP_HOST_PATTERN.test(page.canonical) || APP_HOST_PATTERN.test(page.ogUrl)) {
     errors.push(`${page.file}: Canonical/og:url zeigt auf app.gefahrstoff-qr.de`);
   }
+  if (page.organizationCount > 1) errors.push(`${page.file}: ${page.organizationCount} Organization-Blöcke im JSON-LD`);
+  if (page.hasInvalidJsonLd) errors.push(`${page.file}: ungültiges JSON-LD`);
+  if (page.hasNullBytes) errors.push(`${page.file}: Nullbytes im HTML`);
 }
 
 const byTitle = new Map<string, string[]>();
@@ -124,4 +149,4 @@ if (errors.length > 0) {
   console.error(`✗ SEO-Meta: ${errors.length} Problem(e)\n  ${errors.join('\n  ')}`);
   process.exit(1);
 }
-console.log(`✓ SEO-Meta: ${pages.length} Seiten geprüft (Längen, Emojis, Dubletten, Subdomain).`);
+console.log(`✓ SEO-Meta: ${pages.length} Seiten geprüft (Längen, Emojis, Dubletten, Subdomain, JSON-LD).`);

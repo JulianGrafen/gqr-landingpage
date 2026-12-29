@@ -43,8 +43,18 @@ if (!pricingScriptMatch) {
 }
 const pricingScript = pricingScriptMatch[0];
 
-const offersMatch = homeHtml.match(/"offers": (\[[\s\S]*?\])\s*\n \}/);
-const offersArray = offersMatch ? offersMatch[1] : null;
+const JSON_LD_PATTERN = /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g;
+
+/** Angebote aus genau dem SoftwareApplication-Block lesen, nie über dessen Ende hinaus. */
+function readSoftwareOffers(pageHtml) {
+  for (const [, , body] of pageHtml.matchAll(JSON_LD_PATTERN)) {
+    const data = JSON.parse(body);
+    if (data['@type'] === 'SoftwareApplication' && data.offers) return data.offers;
+  }
+  throw new Error('Angebote (SoftwareApplication) in index.html nicht gefunden.');
+}
+
+const softwareOffers = readSoftwareOffers(homeHtml);
 
 function applyHeadlineOverrides(section, { headline, intro }) {
   let out = section;
@@ -65,8 +75,8 @@ function applyHeadlineOverrides(section, { headline, intro }) {
 
 function replacePricingSection(pageHtml, section) {
   const patterns = [
-    /\s*<!-- PRICING -->[\s\S]*?<!--\/AEO:PRICING_SECTION-->/,
-    /\s*<!--AEO:PRICING_SECTION-->[\s\S]*?<!--\/AEO:PRICING_SECTION-->/,
+    /\s*<!-- PRICING -->[\s\S]*?<!--\/AEO:PRICING_SECTION-->\s*/,
+    /\s*<!--AEO:PRICING_SECTION-->[\s\S]*?<!--\/AEO:PRICING_SECTION-->\s*/,
     /\s*<!-- PRICING -->[\s\S]*?<\/section>\s*(?=\n\s*<!-- FAQ -->)/,
   ];
   for (const pattern of patterns) {
@@ -95,9 +105,12 @@ function replacePricingScript(pageHtml, script) {
 }
 
 function replaceOffers(pageHtml) {
-  if (!offersArray) return pageHtml;
-  if (!/"offers": \[[\s\S]*?\]/.test(pageHtml)) return pageHtml;
-  return pageHtml.replace(/"offers": \[[\s\S]*?\]/, `"offers": ${offersArray}`);
+  return pageHtml.replace(JSON_LD_PATTERN, (block, open, body, close) => {
+    const data = JSON.parse(body);
+    if (data['@type'] !== 'SoftwareApplication') return block;
+    const json = JSON.stringify({ ...data, offers: softwareOffers }, null, 1).replace(/</g, '\\u003c');
+    return `${open}\n${json}\n ${close}`;
+  });
 }
 
 function stripLegacyPricingFeatureScript(pageHtml) {
