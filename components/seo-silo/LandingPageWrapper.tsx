@@ -48,10 +48,10 @@ export function LandingPageWrapper({
 
       {config.breadcrumb.length > 1 ? (
         <nav
-          className="gqr-container pt-6"
+          className="gqr-container py-5"
           aria-label="Brotkrumen-Navigation"
         >
-          <ol className="flex flex-wrap items-center gap-2 text-sm text-gqr-muted">
+          <ol className="m-0 flex list-none flex-wrap items-center p-0 gap-2 text-sm text-gqr-muted">
             {config.breadcrumb.map((item, index) => {
               const isLast = index === config.breadcrumb.length - 1;
               return (

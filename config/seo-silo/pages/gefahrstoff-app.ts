@@ -12,7 +12,7 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  description:
  'Gefahrstoff App für Betriebe: QR-Code am Gebinde scannen, GHS, P-Sätze und Erste Hilfe Ihrer eigenen Stoffe im Browser öffnen, ohne App-Store.',
  ogImageAlt:
- 'Gefahrstoff App Gefahrstoff-QR — mobile Notfallansicht mit GHS-Piktogrammen am Einsatzort',
+ 'Gefahrstoff App Gefahrstoff-QR: mobile Notfallansicht mit GHS-Piktogrammen am Einsatzort',
  canonicalPath: GEFAHrstoff_APP_SILO_PATH,
  },
  breadcrumb: [
@@ -20,12 +20,13 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  { label: 'Gefahrstoff App', href: GEFAHrstoff_APP_SILO_PATH },
  ],
  hero: {
- eyebrow: 'Mobil am Einsatzort · QR-Notfallpass · § 6 GefStoffV',
+ eyebrow:
+ 'Für Werkstatt, Lager und Baustelle · ohne App-Store',
  h1: 'Gefahrstoff App für Betriebe: Stoffinfos per QR-Scan am Gebinde',
  lead:
- 'Ein Sicherheitsdatenblatt auf dem Büro-Server schützt niemanden am Regal. Mit Gefahrstoff-QR scannen Beschäftigte und Ersthelfer den QR-Code am Gebinde und sehen GHS-Kennzeichnung, P-Sätze und Erste-Hilfe-Maßnahmen auf dem Smartphone.',
+ 'Das Sicherheitsdatenblatt liegt im Büro, der Kanister steht in der Halle. Mit Gefahrstoff-QR scannen Beschäftigte und Ersthelfer den QR-Code am Gebinde und sehen auf dem Smartphone Piktogramme, Erste-Hilfe-Maßnahmen, H- und P-Sätze zu genau diesem Produkt.',
  proofLine:
- 'Pflicht aus TRGS 400: Beschäftigte müssen wirksam informiert werden, und zwar am Arbeitsplatz.',
+ 'Beschäftigte brauchen Zugang zu Betriebsanweisung und Sicherheitsdatenblatt (§ 14 GefStoffV). Das Sicherheitsdatenblatt darf nach TRGS 555 auch digital bereitstehen.',
  primaryCta: {
  label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
@@ -37,51 +38,52 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  external: false,
  },
  trustBullets: [
- 'Ohne App-Store, mobil im Browser',
- 'Notfallinfos schnell am Einsatzort',
- 'Betriebsanweisung digital am Gebinde',
+ 'Öffnet im Browser, keine Installation',
+ 'Notfallansicht ohne Login',
+ 'Notruf 112 und Giftnotruf als Taste',
  ],
  },
  features: {
- sectionTitle: 'Was eine Gefahrstoff-App am Arbeitsplatz leisten muss',
+ sectionTitle:
+ 'Was Beschäftigte nach dem Scan sehen',
  sectionSubline:
- 'Checkliste für Lager, Werkstatt und Baustelle — abgeleitet aus § 6 GefStoffV, TRGS 400 und Ersthelfer-Praxis.',
+ 'Die Notfallansicht zeigt die Angaben, die im Gefahrstoffverzeichnis Ihres Betriebs hinterlegt sind.',
  items: [
  {
  id: 'qr-scan',
- title: 'QR-Scan am Gebinde',
+ title: 'QR-Code am Gebinde',
  description:
- 'Code am Fass, Kanister oder Regal — kein Suchen in Ordnern. Verknüpfung direkt zur tagesaktuellen Stoffansicht.',
+ 'Der Code klebt am Fass, Kanister oder Regal. Der Scan öffnet direkt die Seite zu diesem Stoff.',
  },
  {
  id: 'ghs',
- title: 'GHS und Hinweise aus freigegebenem Datensatz',
+ title: 'Signalwort und Piktogramme',
  description:
- 'Kennzeichnung und Handlungshinweise aus dem hinterlegten Sicherheitsdatenblatt — relevant bei neuen CLP-Einstufungen.',
+ 'Signalwort, GHS-Piktogramme sowie H- und P-Sätze stammen aus dem Sicherheitsdatenblatt Ihres Lieferanten.',
  },
  {
  id: 'erste-hilfe',
- title: 'Erste-Hilfe für Ersthelfer',
+ title: 'Erste Hilfe weit oben',
  description:
- 'Maßnahmen nach Sicherheitsdatenblatt Abschnitt 4 — strukturiert statt Blättern in 15-seitigen PDFs unter Zeitdruck.',
+ 'Die Maßnahmen aus Abschnitt 4 des Sicherheitsdatenblatts stehen vor den H- und P-Sätzen. Niemand muss dafür ein PDF durchsuchen.',
  },
  {
  id: 'ba',
- title: 'Betriebsanweisung greifbar',
+ title: 'Betriebsanweisung und Sicherheitsdatenblatt',
  description:
- 'Digitale Betriebsanweisung am Einsatzort statt ausgedruckter Word-Version, die seit dem letzten Lieferantenwechsel veraltet ist.',
+ 'Sind beide Dokumente hinterlegt, lassen sie sich aus der Notfallansicht öffnen.',
  },
  {
  id: 'kataster-mobil',
- title: 'Kataster mobil durchsuchen',
+ title: 'Verzeichnis auch unterwegs',
  description:
- 'SiFa und Vorarbeiter prüfen Stoffe, Lagerorte und Sicherheitsdatenblatt-Status unterwegs — nicht nur am Desktop.',
+ 'Angemeldete Nutzer rufen das Gefahrstoffverzeichnis im Browser auf, am Rechner wie am Smartphone.',
  },
  {
  id: 'notruf',
- title: 'Notfall-Kontext',
+ title: 'Notruf und Giftnotruf',
  description:
- 'Signalwort, Herstellerkontakt und relevante Schutzmaßnahmen gebündelt — für Ersthelfer und Einsatzleitung.',
+ 'Am unteren Rand stehen Tasten für die 112 und den Giftnotruf. Ein Tippen startet den Anruf.',
  },
  ],
  },
@@ -90,49 +92,51 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  {
  question: 'Welche Gefahrstoff App eignet sich für Betriebe?',
  answer:
- 'Das hängt vom Zweck ab. Nachschlage-Apps von Behörden enthalten allgemeine Stoffdaten für Einsatzkräfte und Fachleute. Betriebe müssen dagegen über die Produkte informieren, die sie tatsächlich verwenden. Gefahrstoff-QR zeigt nach dem QR-Scan die Angaben aus dem eigenen Gefahrstoffverzeichnis, also zu genau dem Produkt am Gebinde. Eine Installation ist nicht nötig.',
+ 'Das hängt vom Zweck ab. Nachschlage-Apps von Behörden enthalten allgemeine Stoffdaten für Einsatzkräfte und Fachleute. Im Betrieb geht es um die Produkte, die dort tatsächlich verwendet werden. Gefahrstoff-QR zeigt nach dem Scan die Angaben aus Ihrem eigenen Gefahrstoffverzeichnis.',
  },
  {
- question: 'Brauchen Mitarbeiter eine native App aus dem Store?',
+ question: 'Müssen Mitarbeiter eine App installieren?',
  answer:
- 'Nein. GQR läuft mobil im Browser — QR-Code scannen, Stoffansicht öffnen. Das senkt die Hürde auf Baustellen und in Werkstätten, wo keine zentrale App-Verteilung existiert. Voraussetzung ist Netzempfang am Scan-Ort für den Abruf der hinterlegten Daten.',
+ 'Nein. Die Smartphone-Kamera liest den QR-Code, die Stoffansicht öffnet sich im Browser. Ein Login ist für die Notfallansicht nicht nötig. Das Gerät braucht am Scan-Ort eine Internetverbindung.',
  },
  {
- question: 'Reicht ein Sicherheitsdatenblatt-Ausdruck im Ordner am Lager?',
+ question: 'Reicht ein ausgedrucktes Sicherheitsdatenblatt im Ordner?',
  answer:
- 'Als Minimum oft vorhanden — aber unzureichend bei Rezepturwechsel, fehlenden Revisionen oder wenn der Ordner nicht am exakten Einsatzort liegt. § 6 GefStoffV verlangt aktuelle Information. Ein veralteter Ausdruck ist bei Unfällen ein Haftungsthema — unabhängig davon, ob ein neueres Sicherheitsdatenblatt irgendwo auf dem Server liegt.',
+ 'Ein Ordner ist zulässig, wenn die Beschäftigten Zugang dazu haben und die Blätter aktuell sind. Sicherheitsdatenblätter dürfen nach TRGS 555 Nummer 4 auch digital bereitstehen. Die Betriebsanweisung ersetzt das Sicherheitsdatenblatt nicht: Sie muss zusätzlich vorliegen, möglichst in der Nähe des Arbeitsplatzes.',
  },
  {
- question: 'Wie hilft die App Ersthelfern im Ernstfall?',
+ question: 'Was sehen Ersthelfer nach dem Scan?',
  answer:
- 'Scan am betroffenen Gebinde → strukturierte Notfallansicht mit GHS, Erste-Hilfe-Maßnahmen und P-Sätzen. Ziel: keine Suche im Büro, kein Blättern in PDFs. Ersthelfer handeln nach sichtbaren Maßnahmen — Geschwindigkeit reduziert Schaden.',
+ 'Signalwort, Produktname, Piktogramme und die Erste-Hilfe-Maßnahmen aus Abschnitt 4 des Sicherheitsdatenblatts, darunter H- und P-Sätze sowie die hinterlegten Dokumente. Tasten für 112 und Giftnotruf bleiben am unteren Rand sichtbar. Die Ansicht dient der Erstinformation und ersetzt keine ärztliche Hilfe.',
  },
  {
- question: 'Funktioniert das auf der Baustelle und in der Werkstatt?',
+ question: 'Funktioniert das auch auf der Baustelle?',
  answer:
- 'Ja, überall wo ein QR-Code am Gebinde oder Regal angebracht ist und mobiles Netz verfügbar ist. Typische Einsätze: Lackiererei, Kfz-Werkstatt, Baucontainer-Lager, Reinigungsmittel in Gebäudereinigung. Die Information folgt dem Stoff — nicht dem Standort des Papierordners.',
+ 'Ja, solange das Smartphone Internetempfang hat. Der QR-Code klebt am Gebinde und bleibt damit beim Stoff, auch wenn der Container umzieht. Für Bereiche ohne Empfang sollten Betriebsanweisung und Sicherheitsdatenblatt zusätzlich ausgedruckt vorliegen.',
  },
  {
- question: 'Was ist der Unterschied zur Gefahrstoffkataster-Software?',
+ question: 'Was ist der Unterschied zur Gefahrstoffkataster Software?',
  answer:
- 'Das Kataster ist das Compliance-Rückgrat — die App-Ansicht ist der Abruf vor Ort. GQR verbindet beides: SiFa pflegt zentral per KI-Sicherheitsdatenblatt-Import, Mitarbeiter und Ersthelfer nutzen mobilen QR-Zugang. Wer nur ein Desktop-Verzeichnis hat, löst den Einsatzort nicht.',
+ 'Es sind zwei Seiten derselben Anwendung. Im Kataster pflegt der Betrieb Stoffe, Lagerorte und Sicherheitsdatenblätter. Die App-Ansicht zeigt den Beschäftigten den passenden Ausschnitt am Gebinde. Eine getrennte Pflege gibt es nicht.',
  },
  {
  question: 'Wie starte ich mit QR-Codes am Gebinde?',
  answer:
- 'Stoff im Kataster anlegen, Sicherheitsdatenblatt importieren, QR-Label generieren und am Gebinde anbringen. Im Testzugang können Sie den Workflow mit ersten Stoffen prüfen — ohne Kreditkarte.',
+ 'Sicherheitsdatenblatt hochladen, ausgelesene Angaben prüfen, Etikett mit QR-Code drucken und aufkleben. Im Testzugang geht das mit bis zu 3 Sicherheitsdatenblättern, ohne Kreditkarte. Dauerhaft aktive QR-Codes gibt es ab KMU Basis.',
  },
  ],
  closingCta: {
- headline: 'Sicherheit am Regal — nicht im Server-Raum',
+ headline:
+ 'Testen Sie den Scan an einem Gebinde aus Ihrem Betrieb',
  subline:
- 'Testen Sie QR-Notfallpass und mobile Stoffansicht mit Ihren realen Gebinden.',
+ 'Ein Sicherheitsdatenblatt hochladen, Angaben prüfen, QR-Code drucken und mit dem eigenen Smartphone scannen.',
  primaryCta: {
  label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  },
- disclaimer: 'Unverbindlich · Keine Kreditkarte · QR-Labels aus dem Kataster',
+ disclaimer:
+ 'Unverbindlich · Keine Kreditkarte · Bis zu 3 Sicherheitsdatenblätter im Test',
  },
 };
 
@@ -150,42 +154,42 @@ export const GEFAHrstoff_APP_TYPES = {
  },
  {
  lead: 'Hilfen für die Gefährdungsbeurteilung:',
- text: 'Sie unterstützen Fachleute bei der Bewertung einer Tätigkeit. Ein Gefahrstoffverzeichnis nach § 6 GefStoffV führen sie nicht zwangsläufig.',
+ text: 'Sie unterstützen Fachleute bei der Bewertung einer Tätigkeit. Ein Gefahrstoffverzeichnis nach § 6 GefStoffV führen sie nicht zwangsläufig.',
  },
  {
  lead: 'Betriebliche Gefahrstoff App:',
- text: 'Sie zeigt Beschäftigten die Angaben zu den Produkten, die im eigenen Betrieb stehen. So arbeitet Gefahrstoff-QR: Das Verzeichnis pflegt die SiFa am Rechner, der QR-Code am Gebinde öffnet die passende Stoffansicht auf dem Smartphone.',
+ text: 'Sie zeigt Beschäftigten die Angaben zu den Produkten, die im eigenen Betrieb stehen. So arbeitet Gefahrstoff-QR: Das Verzeichnis pflegen Sie am Rechner, der QR-Code am Gebinde öffnet die passende Stoffansicht auf dem Smartphone.',
  },
  ],
 } as const;
 
 export const GEFAHrstoff_APP_COMPARISON = {
- targetAudience: 'Werkstatt, Baustelle und Lager mit mobilem Gefahrstoffeinsatz',
+ targetAudience: 'Werkstatt, Lager und Baustelle',
  rows: [
  {
- criterion: 'Information am Einsatzort',
- manual: 'Sicherheitsdatenblatt-Ordner im Büro oder veralteter Ausdruck am Regal',
- gqr: 'QR-Scan am Gebinde — aktuelle Ansicht auf dem Smartphone',
+ criterion: 'Ort der Information',
+ manual: 'Ordner im Büro oder Ausdruck am Regal',
+ gqr: 'QR-Code am Gebinde',
  },
  {
- criterion: 'Ersthelfer-Reaktionszeit',
- manual: 'Suchen, blättern, Rückfrage an SiFa — Minuten Verzug',
- gqr: 'Notfallscreen nach QR-Scan am Einsatzort',
+ criterion: 'Neues Sicherheitsdatenblatt',
+ manual: 'Jeden Ausdruck einzeln austauschen',
+ gqr: 'Im Verzeichnis ersetzen, der QR-Code bleibt gleich',
  },
  {
- criterion: 'Aktualität bei Sicherheitsdatenblatt-Wechsel',
- manual: 'Neuer Ausdruck vergessen — alte H-/P-Sätze am Regal',
- gqr: 'Zentrale Pflege, mobile Ansicht folgt dem Kataster',
+ criterion: 'Erste Hilfe',
+ manual: 'Abschnitt 4 im Sicherheitsdatenblatt suchen',
+ gqr: 'Steht in der Notfallansicht vor den H- und P-Sätzen',
  },
  {
- criterion: 'Betriebsanweisung vor Ort',
- manual: 'Word-Ausdruck, oft nicht am Gebinde',
- gqr: 'Digitale Betriebsanweisung über dieselbe QR-Verknüpfung erreichbar',
+ criterion: 'Betriebsanweisung',
+ manual: 'Aushang am Arbeitsplatz',
+ gqr: 'Aus der Notfallansicht abrufbar, wenn hinterlegt',
  },
  {
- criterion: 'Baustelle / wechselnde Standorte',
- manual: 'Ordner pro Container — Pflege skaliert schlecht',
- gqr: 'QR am Gebinde wandert mit dem Stoff',
+ criterion: 'Ohne Internetempfang',
+ manual: 'Funktioniert',
+ gqr: 'Funktioniert nicht, dafür Ausdruck bereithalten',
  },
  ],
 } as const;

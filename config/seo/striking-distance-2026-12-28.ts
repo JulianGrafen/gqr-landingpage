@@ -50,16 +50,3 @@ export const BETRIEBSANWEISUNG_STRIKING_OVERRIDES_2026_12_28 = Object.fromEntrie
     { midPageCta: value.midPageCta },
   ]),
 ) as Partial<Record<HazardousSubstanceSlug, { midPageCta: StrikingDistanceMidPageCtaCopy }>>;
-
-export const ETIKETTEN_STRIKING_2026_12_28 = {
-  midPageCta: {
-    headline: 'Umfüllgebinde: Etikett und SDB-Entwurf im Livetest prüfen',
-    body: 'Laden Sie ein Lieferanten-PDF in die Dropzone auf der Startseite und prüfen Sie, ob Kennzeichnung und Verzeichnis zu Ihrem Betrieb passen. Die Freigabe vor dem Druck bleibt bei SiFa und Arbeitgeber.',
-    primaryLabel: 'Zur Dropzone auf der Startseite',
-    primaryHref: `${SITE_URL}${HOME_LIVE_DEMO_PATH}`,
-    secondaryLabel: 'SiFa-Tarife mit Etiketten',
-    secondaryHref: '/pricing/?tab=sifa',
-  },
-} as const satisfies {
-  midPageCta: StrikingDistanceMidPageCtaCopy;
-};

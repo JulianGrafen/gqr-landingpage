@@ -28,7 +28,7 @@ export function SoftwareAeoAnswers() {
 export function SoftwareLongtailSections() {
   return (
     <section aria-labelledby="longtail-heading">
-      <h2 id="longtail-heading">Kataster, Datenbank oder Service: was Sie konkret brauchen</h2>
+      <h2 id="longtail-heading">Begriffe, Aufgaben und Testzugang</h2>
       {SOFTWARE_LONGTAIL_SECTIONS.map((section) => (
         <div key={section.id}>
           <h3 id={`longtail-${section.id}`}>{section.heading}</h3>

@@ -1,6 +1,6 @@
 import type { ProseSectionCopy } from '@/config/seo-silo/types-prose';
 
-/** Übergangsfristen der Delegierten Verordnung (EU) 2023/707; Stand der Prüfung: 26.12.2026. */
+/** Übergangsfristen der Delegierten Verordnung (EU) 2023/707; Stand der Prüfung: 29.12.2026 (EUR-Lex). */
 export const CLP_TRANSITION_SECTION: ProseSectionCopy = {
   id: 'clp-uebergangsfristen',
   eyebrow: 'CLP-Verordnung',
@@ -17,7 +17,7 @@ export const CLP_TRANSITION_SECTION: ProseSectionCopy = {
     },
     {
       lead: 'Was danach folgt:',
-      text: 'Ändert sich die Einstufung, prüfen Sie Gefährdungsbeurteilung, Betriebsanweisung und Unterweisung. Gefahrstoff-QR übernimmt die Angaben aus dem neuen Sicherheitsdatenblatt als Entwurf und hält die Änderung im Revisionsverlauf fest. Die Bewertung bleibt bei der SiFa / dem Arbeitgeber.',
+      text: 'Ändert sich die Einstufung, prüfen Sie Gefährdungsbeurteilung, Betriebsanweisung und Unterweisung. Gefahrstoff-QR übernimmt die Angaben aus dem neuen Sicherheitsdatenblatt als Entwurf und hält die Änderung im Revisionsverlauf fest. Die Bewertung bleibt beim Arbeitgeber, die SiFa berät.',
     },
   ],
 };

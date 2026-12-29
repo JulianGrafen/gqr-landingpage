@@ -33,6 +33,8 @@ export function ComparisonTable({
   const gqrText = isDark ? 'text-gqr-text' : 'text-slate-700';
 
   return (
+    <>
+    <p className="mb-2 text-xs text-[#8fa4c0] sm:hidden">Tabelle seitlich wischen</p>
     <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:overflow-visible sm:px-0">
       <table className="w-full min-w-[36rem] border-separate border-spacing-0 text-left text-sm">
         <caption className="sr-only">{caption}</caption>
@@ -85,5 +87,6 @@ export function ComparisonTable({
         </tbody>
       </table>
     </div>
+    </>
   );
 }

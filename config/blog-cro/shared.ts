@@ -45,11 +45,11 @@ export const PRODUCT_SCREENSHOTS = {
     orientation: 'landscape',
   },
   qrEmergencyMobile: {
-    src: '/images/app-gefahrstoff-detail-mobile.jpg',
-    webpSrc: '/images/app-gefahrstoff-detail-mobile.webp',
-    alt: 'Mobile QR-Notfallansicht: Signalwort, GHS-Piktogramme, H-Sätze sowie Buttons für Notruf 112 und Giftnotruf',
-    width: 1284,
-    height: 2397,
+    src: '/images/notfallansicht-ethanol-mobile.jpg',
+    webpSrc: '/images/notfallansicht-ethanol-mobile.webp',
+    alt: 'Mobile QR-Notfallansicht: Signalwort, GHS-Piktogramm, Erste-Hilfe-Maßnahmen sowie Tasten für Notruf 112 und Giftnotruf',
+    width: 590,
+    height: 975,
     orientation: 'portrait',
   },
 } as const satisfies Record<string, ProductScreenshot>;

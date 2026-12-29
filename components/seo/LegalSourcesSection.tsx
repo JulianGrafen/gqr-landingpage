@@ -1,4 +1,4 @@
-import { PSEO_CONTAINER, PSEO_PROSE, PSEO_SECTION } from '@/components/programmatic-seo/slug-page-layout';
+import { PSEO_PROSE, PSEO_SECTION } from '@/components/programmatic-seo/slug-page-layout';
 import {
   describeLegalSource,
   getLegalSources,
@@ -57,7 +57,7 @@ export function LegalSourcesSection({ sourceIds, variant = 'section' }: LegalSou
 
   return (
     <section className={PSEO_SECTION} aria-labelledby={HEADING_ID}>
-      <div className={PSEO_CONTAINER}>
+      <div className="gqr-container">
         <div className={PSEO_PROSE}>
           <h2 id={HEADING_ID} className="text-xl font-bold text-[#f0f6ff] sm:text-2xl">
             {HEADING}
