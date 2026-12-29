@@ -16,12 +16,12 @@ const BRANCHEN_BLOG_POSTS: BlogPost[] = [
     excerpt: 'Holzstaub, Leime und Lacke — was Schreinereien im Gefahrstoffverzeichnis dokumentieren müssen.',
   },
   {
-    title: 'Gefahrstoffmanagement im Laborbetrieb',
+    title: 'Gefahrstoffe im Labor: Verzeichnis und Pflichten',
     url: '/blog/laborbetrieb-gefahrstoff-blog.html',
     date: '2026-04-04',
     author: 'Gefahrstoff-QR Redaktion',
     category: 'Labor',
-    excerpt: 'Reagenzien, Lösungsmittel und Sicherheitsstufen — Verzeichnis und Lagerung im Labor.',
+    excerpt: 'Was ins Verzeichnis nach § 6 GefStoffV gehört, dazu Lagerung, Unterweisung und Prüffristen nach TRGS 526.',
   },
   {
     title: 'Gefahrstoffmanagement im Malerbetrieb',
