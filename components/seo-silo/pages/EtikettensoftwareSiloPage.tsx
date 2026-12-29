@@ -1,10 +1,8 @@
 import Link from 'next/link';
-import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
 import { SdbLivePreviewDropzone } from '@/components/sdb-preview';
 import { LandingHeroSection } from '@/components/seo-silo/LandingHeroSection';
 import { LandingPageWrapper } from '@/components/seo-silo/LandingPageWrapper';
 import { LandingProseSection } from '@/components/seo-silo/LandingProseSection';
-import { ETIKETTEN_STRIKING_2026_12_28 } from '@/config/seo/striking-distance-2026-12-28';
 import {
   ETIKETTEN_FORMATS,
   ETIKETTEN_INTENT_CARDS,
@@ -26,8 +24,6 @@ export function EtikettensoftwareSiloPage() {
         <SdbLivePreviewDropzone variant="next" className="mx-auto max-w-3xl" />
       </section>
 
-      <StrikingDistanceMidPageCta copy={ETIKETTEN_STRIKING_2026_12_28.midPageCta} variant="wissen" />
-
       <LandingProseSection
         id={ETIKETTEN_SCOPE.id}
         eyebrow={ETIKETTEN_SCOPE.eyebrow}
@@ -35,6 +31,7 @@ export function EtikettensoftwareSiloPage() {
         intro={ETIKETTEN_SCOPE.intro}
         variant="raised"
       >
+        <p className="mb-2 text-xs text-[#8fa4c0] sm:hidden">Tabelle seitlich wischen</p>
         <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0" tabIndex={0} role="region" aria-label={ETIKETTEN_SCOPE.caption}>
           <table className="w-full min-w-[36rem] border-collapse text-left text-[#c8d4e6]">
             <caption className="sr-only">{ETIKETTEN_SCOPE.caption}</caption>
@@ -70,25 +67,19 @@ export function EtikettensoftwareSiloPage() {
           </p>
         ))}
         <p>
-          Etiketten,{' '}
+          In Gefahrstoff-QR kommen Etikett und{' '}
+          <Link href="/gefahrstoffkataster-software/" className="text-[#ff6b35] underline decoration-[#ff6b35]/40 underline-offset-2">
+            Gefahrstoffverzeichnis
+          </Link>{' '}
+          aus demselben Datensatz. Was das für Sprühflaschen und Kanister in der Werkstatt bedeutet, zeigt die{' '}
+          <Link href="/loesungen/kfz-werkstatt/" className="text-[#ff6b35] underline decoration-[#ff6b35]/40 underline-offset-2">
+            Lösung für Kfz-Werkstätten
+          </Link>
+          . Den gesamten Umfang der{' '}
           <Link href="/" className="text-[#ff6b35] underline decoration-[#ff6b35]/40 underline-offset-2">
-            Gefahrstoffverzeichnis und TRGS-555-Entwürfe
+            Gefahrstoffmanagement Software
           </Link>{' '}
-          nutzen in Gefahrstoff-QR dieselbe SDB-Quelle. In der{' '}
-          <Link
-            href="/loesungen/kfz-werkstatt/"
-            className="text-[#ff6b35] underline decoration-[#ff6b35]/40 underline-offset-2"
-          >
-            Kfz-Werkstatt-Lösung
-          </Link>{' '}
-          hängen Sprühflaschen und Kanister oft direkt am Arbeitsplatz.{' '}
-          <Link
-            href="/pricing/?tab=sifa"
-            className="text-[#ff6b35] underline decoration-[#ff6b35]/40 underline-offset-2"
-          >
-            SiFa-Tarife
-          </Link>{' '}
-          bündeln Etiketten, Verzeichnis und Mandanten getrennt.
+          finden Sie auf der Startseite.
         </p>
       </LandingProseSection>
 
@@ -99,7 +90,7 @@ export function EtikettensoftwareSiloPage() {
         variant="raised"
       >
         <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0" tabIndex={0} role="region" aria-label={ETIKETTEN_FORMATS.caption}>
-          <table className="w-full min-w-[36rem] border-collapse text-left text-[#c8d4e6]">
+          <table className="w-full border-collapse text-left text-[#c8d4e6]">
             <caption className="sr-only">{ETIKETTEN_FORMATS.caption}</caption>
             <thead className="bg-[#162340] text-[#f0f6ff]">
               <tr>
@@ -112,7 +103,7 @@ export function EtikettensoftwareSiloPage() {
               {ETIKETTEN_FORMATS.rows.map((row) => (
                 <tr key={row.name}>
                   <th scope="row" className={`${CELL} font-semibold text-[#f0f6ff]`}>{row.name}</th>
-                  <td className={CELL}>{row.size}</td>
+                  <td className={`${CELL} whitespace-nowrap`}>{row.size}</td>
                   <td className={CELL}>{row.usage}</td>
                 </tr>
               ))}

@@ -1,4 +1,3 @@
-import { APPROVAL_OWNER_EMPLOYER } from '@/config/compliance/assurance';
 import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import Link from 'next/link';
 import { ManualVsGqrComparison } from '@/components/deepinfo/ManualVsGqrComparison';
@@ -15,7 +14,6 @@ export function ExcelVorlageSiloPage() {
  return (
  <LandingPageWrapper
  config={EXCEL_VORLAGE_SILO_CONFIG}
- approvalOwner={APPROVAL_OWNER_EMPLOYER}
  heroSlot={
  <LandingHeroLeadMagnet
  hero={EXCEL_VORLAGE_SILO_CONFIG.hero}

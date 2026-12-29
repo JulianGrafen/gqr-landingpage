@@ -1,4 +1,3 @@
-import { APPROVAL_OWNER_EMPLOYER } from '@/config/compliance/assurance';
 import Link from 'next/link';
 import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
 import { ManualVsGqrComparison } from '@/components/deepinfo/ManualVsGqrComparison';
@@ -19,7 +18,6 @@ export function GefahrstoffkatasterErstellenSiloPage() {
  return (
  <LandingPageWrapper
  config={KATASTER_ERSTELLEN_SILO_CONFIG}
- approvalOwner={APPROVAL_OWNER_EMPLOYER}
  heroSlot={
  <LandingHeroWithMedia
  hero={KATASTER_ERSTELLEN_SILO_CONFIG.hero}

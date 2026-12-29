@@ -1,4 +1,3 @@
-import { APPROVAL_OWNER_EMPLOYER } from '@/config/compliance/assurance';
 import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -173,7 +172,7 @@ export default function IndustryPage({ params }: PageProps) {
         </div>
       </section>
 
-      <ComplianceAssuranceSection approvalOwner={APPROVAL_OWNER_EMPLOYER} />
+      <ComplianceAssuranceSection />
 
       <section className="border-t border-white/[0.07] bg-[#0f1e35] px-4 py-16 sm:px-6 lg:px-8" aria-label="Handlungsaufruf">
         <div className="mx-auto max-w-2xl text-center">

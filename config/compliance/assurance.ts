@@ -8,13 +8,8 @@ export interface ResponsibilityStep {
   title: string;
   /** Verantwortliche Rolle. */
   owner: string;
-  /** Schritt, dessen Rolle die Seite überschreiben kann. */
-  isApproval?: boolean;
   description: string;
 }
-
-/** Wer freigibt (§ 14 GefStoffV): der Arbeitgeber, die SiFa berät (§ 6 ASiG). */
-export const APPROVAL_OWNER_EMPLOYER = 'Arbeitgeber';
 
 export interface EvidenceItem {
   label: string;
@@ -35,21 +30,20 @@ export const COMPLIANCE_ASSURANCE = {
     },
     {
       title: 'Vorprüfung',
-      owner: 'SiFa / Arbeitgeber',
-      description: 'Gleicht die Angaben mit der Fundstelle im Original-SDB ab und ergänzt den Arbeitsplatz.',
+      owner: 'Betrieb, beraten durch die SiFa',
+      description: 'Gleicht die Angaben mit dem Original-SDB ab und ergänzt den Arbeitsplatz.',
     },
     {
-      title: 'Fachliche Freigabe',
-      owner: 'SiFa / Arbeitgeber',
-      description: 'Gibt Betriebsanweisung und Eintrag frei (§ 14 GefStoffV).',
-      isApproval: true,
+      title: 'Freigabe',
+      owner: 'Arbeitgeber',
+      description: 'Verantwortet die Betriebsanweisung (§ 14 GefStoffV) und gibt sie frei.',
     },
     {
       title: 'Protokoll',
       owner: 'Software',
       description: 'Hält Änderungen mit Zeitstempel und Nutzer im Revisionsverlauf fest.',
     },
-  ] as readonly ResponsibilityStep[],
+  ] satisfies readonly ResponsibilityStep[],
   evidenceTitle: 'Für Audit, Datenschutz und Einkauf',
   evidence: [
     { label: 'Datenhaltung', description: 'Datenbank und Dateiablage in EU-Rechenzentren, Übertragung per TLS.' },

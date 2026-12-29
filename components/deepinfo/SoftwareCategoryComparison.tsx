@@ -15,6 +15,7 @@ export function SoftwareCategoryComparison() {
       </h2>
       <p className="gqr-post-section-sub">{comparison.intro}</p>
 
+      <p className="mb-2 text-xs text-[#8fa4c0] sm:hidden">Tabelle seitlich wischen</p>
       <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0" tabIndex={0} role="region" aria-label={comparison.caption}>
         <table className="w-full min-w-[44rem] border-collapse text-left text-[#c8d4e6]">
           <caption className="sr-only">{comparison.caption}</caption>

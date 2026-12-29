@@ -1,15 +1,11 @@
 import Link from 'next/link';
 import { SdbLivePreviewDropzone } from '@/components/sdb-preview';
-import { ManualVsGqrComparison } from '@/components/deepinfo/ManualVsGqrComparison';
 import { LandingHeroWithMedia } from '@/components/seo-silo/LandingHeroWithMedia';
 import { LandingPageWrapper } from '@/components/seo-silo/LandingPageWrapper';
 import { LandingProseSection } from '@/components/seo-silo/LandingProseSection';
 import { LandingProseSections } from '@/components/seo-silo/LandingProseSections';
 import { LandingRoiSection } from '@/components/seo-silo/LandingRoiSection';
-import {
- KATASTER_SOFTWARE_COMPARISON,
- KATASTER_SOFTWARE_SILO_CONFIG,
-} from '@/config/seo-silo/pages/gefahrstoffkataster-software';
+import { KATASTER_SOFTWARE_SILO_CONFIG } from '@/config/seo-silo/pages/gefahrstoffkataster-software';
 import { KATASTER_SOFTWARE_PROSE, KATASTER_SOFTWARE_ROI_COPY } from '@/config/seo-silo/pages/gefahrstoffkataster-software-prose';
 
 export function GefahrstoffkatasterSoftwareSiloPage() {
@@ -21,7 +17,7 @@ export function GefahrstoffkatasterSoftwareSiloPage() {
  hero={KATASTER_SOFTWARE_SILO_CONFIG.hero}
  image={{
  src: '/images/app-screenshot-dashboard.png',
- alt: 'Gefahrstoffkataster Software: Dashboard mit Sicherheitsdatenblatt-Status, Filtern und Compliance-KPIs',
+ alt: 'Gefahrstoffkataster Software: Dashboard mit Status der Sicherheitsdatenblätter und Filtern',
  width: 1024,
  height: 580,
  }}
@@ -50,11 +46,11 @@ export function GefahrstoffkatasterSoftwareSiloPage() {
  <Link href="/gefahrstoff-app/" className="gqr-link">
  Gefahrstoff App
  </Link>
- . Alle Bausteine der{' '}
+ . Den gesamten Umfang der{' '}
  <Link href="/" className="gqr-link">
  Chemikalienkataster Software
  </Link>{' '}
- finden Sie auf der Startseite, die Auswahlkriterien im{' '}
+ zeigt die Startseite. Wer noch zwischen mehreren Wegen schwankt, findet Kriterien im{' '}
  <Link href="/wissen/gefahrstoffmanagement-software/" className="gqr-link">
  Vergleich von Excel, EHS-System und Spezialsoftware
  </Link>

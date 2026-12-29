@@ -101,7 +101,7 @@ export function LandingSplitMediaSection({
         {title}
       </h2>
       <p className="gqr-section-sub mt-4">{lead}</p>
-      <ul className="mt-6 space-y-3" role="list">
+      <ul className="mt-6 list-none space-y-3 p-0" role="list">
         {bullets.map((item) => (
           <li key={item} className="flex gap-3 text-sm leading-relaxed text-gqr-muted">
             <span className="mt-0.5 font-bold text-gqr-trust" aria-hidden="true">

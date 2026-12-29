@@ -54,7 +54,7 @@ export function RoiEstimator() {
  </h3>
  <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#8fa4c0]">
  Schieben Sie den Regler, um eine typische Stückzahl abzubilden. Beide
- Spalten umfassen Erfassung und fachliche Freigabe — die Werte sind ein
+ Spalten umfassen Erfassung und fachliche Freigabe. Die Werte sind ein
  Plausibilitäts-Check, keine Garantie für Ihren Einzelfall.
  </p>
 
@@ -63,7 +63,7 @@ export function RoiEstimator() {
  htmlFor={id}
  className="flex flex-wrap items-center justify-between gap-2 text-sm font-semibold text-[#f0f6ff]"
  >
- <span>Anzahl Sicherheitsdatenblatt im Kataster</span>
+ <span>Anzahl Sicherheitsdatenblätter im Kataster</span>
  <span className="tabular-nums text-[#2dd4bf]">{count}</span>
  </label>
  <input

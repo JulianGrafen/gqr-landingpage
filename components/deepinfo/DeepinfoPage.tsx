@@ -64,7 +64,9 @@ export function DeepinfoPageTemplate({ page }: DeepinfoPageTemplateProps) {
             <Link href="/wissen/" className="gqr-post-back">
               ← Zurück zu Wissen
             </Link>
-            <span className="gqr-post-tag">{meta.targetAudience}</span>
+            <div>
+              <span className="gqr-post-tag">{meta.targetAudience}</span>
+            </div>
 
             <h1 className="gqr-post-headline">{meta.title}</h1>
 
