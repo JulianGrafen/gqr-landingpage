@@ -10,7 +10,7 @@ export const TRGS510_SEO_FAQ: readonly SeoFaqItem[] = [
   {
     question: 'Ersetzt der Check eine Gefährdungsbeurteilung?',
     answer:
-      'Nein. Der Check unterstützt bei der Orientierung an der TRGS 510. Die Gefährdungsbeurteilung und die fachliche Freigabe im Betrieb bleiben Aufgabe der SiFa bzw. Fachkraft.',
+      'Nein. Der Check unterstützt bei der Orientierung an der TRGS 510. Die Gefährdungsbeurteilung und die fachliche Freigabe im Betrieb bleiben Aufgabe des Arbeitgebers, die SiFa berät ihn dabei.',
   },
   {
     question: 'Was muss ich zusätzlich selbst prüfen?',

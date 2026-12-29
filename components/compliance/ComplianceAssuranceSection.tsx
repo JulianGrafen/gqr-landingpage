@@ -5,7 +5,12 @@ const PANEL = 'rounded-2xl border border-solid border-white/[0.08] bg-[#0f1e35]/
 const PANEL_TITLE = 'm-0 text-base font-bold text-[#f0f6ff] sm:text-lg';
 const ROW = 'border-0 border-t border-solid border-white/[0.08]';
 
-function ResponsibilitySteps() {
+type ComplianceAssuranceSectionProps = {
+  /** Rolle im Schritt „Fachliche Freigabe“; ohne Angabe gilt der gemeinsame Text. */
+  approvalOwner?: string;
+};
+
+function ResponsibilitySteps({ approvalOwner }: ComplianceAssuranceSectionProps) {
   return (
     <ol className="m-0 mt-5 list-none p-0">
       {copy.steps.map((step, index) => (
@@ -16,7 +21,7 @@ function ResponsibilitySteps() {
           <div>
             <p className="m-0 flex flex-wrap items-baseline justify-between gap-x-3">
               <span className="text-base font-bold leading-6 text-[#f0f6ff]">{step.title}</span>
-              <span className="text-xs font-semibold text-[#c5d0e2]">{step.owner}</span>
+              <span className="text-xs font-semibold text-[#c5d0e2]">{(step.isApproval && approvalOwner) || step.owner}</span>
             </p>
             <p className="m-0 mt-1 text-sm leading-relaxed text-[#8fa4c0]">{step.description}</p>
           </div>
@@ -40,7 +45,7 @@ function EvidenceList() {
 }
 
 /** Freigabeprozess und Nachweise nebeneinander: für SiFa, Datenschutz und Einkauf. */
-export function ComplianceAssuranceSection() {
+export function ComplianceAssuranceSection({ approvalOwner }: ComplianceAssuranceSectionProps) {
   const headlineId = `${copy.id}-headline`;
 
   return (
@@ -56,7 +61,7 @@ export function ComplianceAssuranceSection() {
         <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
           <div className={PANEL}>
             <h3 className={PANEL_TITLE}>{copy.stepsTitle}</h3>
-            <ResponsibilitySteps />
+            <ResponsibilitySteps approvalOwner={approvalOwner} />
           </div>
           <div className={PANEL}>
             <h3 className={PANEL_TITLE}>{copy.evidenceTitle}</h3>

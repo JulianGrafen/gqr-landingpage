@@ -66,7 +66,7 @@ function IndustryAdvantageSection({ industry }: SectionProps) {
           Gefahrstoff-QR liefert einen KI-gestützten Entwurf (gemäß TRGS 555) für das{' '}
           <strong className="font-semibold text-[#c5d0e2]">Gefahrstoffverzeichnis nach §&nbsp;6 GefStoffV</strong> und die{' '}
           <strong className="font-semibold text-[#c5d0e2]">Betriebsanweisungen</strong>. Er dient als Vorprüfung zur
-          fachlichen Freigabe durch die SiFa / den Arbeitgeber (§&nbsp;14 GefStoffV).
+          fachlichen Freigabe durch den Arbeitgeber (§&nbsp;14 GefStoffV).
         </p>
       </div>
     </section>

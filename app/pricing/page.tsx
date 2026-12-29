@@ -1,3 +1,4 @@
+import { APPROVAL_OWNER_EMPLOYER } from '@/config/compliance/assurance';
 import type { Metadata } from 'next';
 import { ComplianceAssuranceSection } from '@/components/compliance/ComplianceAssuranceSection';
 import { StrikingDistanceMidPageCta } from '@/components/marketing/StrikingDistanceMidPageCta';
@@ -15,7 +16,7 @@ export default function PricingPage() {
     <div className="bg-[#0a1628] py-6 text-[#f0f6ff] antialiased">
       <PricingPageHeader />
       <PricingSectionClient />
-      <ComplianceAssuranceSection />
+      <ComplianceAssuranceSection approvalOwner={APPROVAL_OWNER_EMPLOYER} />
       <StrikingDistanceMidPageCta copy={PRICING_STRIKING_2026_12_21.midPageCta} variant="wissen" />
       <PricingStrikingContext />
     </div>

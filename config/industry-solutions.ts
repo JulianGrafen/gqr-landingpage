@@ -209,7 +209,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie gelingt der Umstieg von der Excel-Liste auf Gefahrstoff-QR?',
  answer:
- 'Sie laden die vorhandenen Sicherheitsdatenblätter als PDF hoch. Für jeden Stoff entsteht ein KI-gestützter Entwurf mit H- und P-Sätzen, Piktogrammen und Lagerklasse, als Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV). Ihre bisherige Excel-Liste dient als Abgleich, ob alle Produkte aus Werkstatt, Lager und Lackierbereich erfasst sind.',
+ 'Sie laden die vorhandenen Sicherheitsdatenblätter als PDF hoch. Für jeden Stoff entsteht ein KI-gestützter Entwurf mit H- und P-Sätzen, Piktogrammen und Lagerklasse, als Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV). Ihre bisherige Excel-Liste dient als Abgleich, ob alle Produkte aus Werkstatt, Lager und Lackierbereich erfasst sind.',
  },
  {
  question: 'Muss Bremsenreiniger ins Gefahrstoffverzeichnis der Werkstatt?',
@@ -306,7 +306,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  'Spezialverbrauchsmaterialien mit CLP-Kennzeichnung',
  ],
  spezifischerVorteil:
- 'Neue oder aktualisierte Sicherheitsdatenblätter können KI-gestützt strukturiert übernommen werden — Freigabe durch SiFa / Arbeitgeber; weniger Abtippen bei H/P-Sätzen.',
+ 'Neue oder aktualisierte Sicherheitsdatenblätter können KI-gestützt strukturiert übernommen werden — Freigabe durch den Arbeitgeber; weniger Abtippen bei H/P-Sätzen.',
  handwerkAbsatz:
     'Labore arbeiten mit vielen Stoffen geringer Menge aber hoher Einstufungsvielfalt. Ein Gefahrstoffverzeichnis mit Revisionsverlauf zu führen und schnelle Synchronisierung bei Lieferantenupdates sind entscheidend, ohne den Fachkräfte-Alltag zu blockieren.',
  brancheGenitiv: 'Labor',
@@ -411,7 +411,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Felder in Excel von Hand aus dem PDF übertragen',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Abschnittsbezug, Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Abschnittsbezug, Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -438,7 +438,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie dokumentiere ich Umfüllen von Entwickler in Messbecher?',
  answer:
- 'Beim Umfüllen entsteht ein neues Arbeitsmittel nach TRGS 201. Es braucht eine Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Parallel gehört das Gebinde ins Gefahrstoffverzeichnis. Eine Betriebsanweisung nach TRGS 555 wird für den Umgang am Waschbecken benötigt und von der SiFa freigegeben.',
+ 'Beim Umfüllen entsteht ein neues Arbeitsmittel nach TRGS 201. Es braucht eine Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Parallel gehört das Gebinde ins Gefahrstoffverzeichnis. Eine Betriebsanweisung nach TRGS 555 wird für den Umgang am Waschbecken benötigt. Die SiFa berät, der Arbeitgeber gibt sie frei.',
  },
  {
  question: 'Wie oft muss ich Betriebsanweisungen im Salon aktualisieren?',
@@ -522,7 +522,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Technisches Büro tippt Spalten am Desktop ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -633,7 +633,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Landwirt oder Lohnbüro trägt Stoffe saisonweise nach',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -725,7 +725,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Natriumhypochlorit-Lösung (Bleaching-Hilfsstoff)',
  gebinde: 'Flasche, Ampulle',
  hazardKind: 'ätzend, oxidierend',
- workplaceDuty: 'Verzeichnis, BA mit Freigabe SiFa, Dokumentation Unterweisung',
+ workplaceDuty: 'Verzeichnis, BA mit Freigabe durch Arbeitgeber, Dokumentation Unterweisung',
  },
  {
  product: 'Handdesinfektion (WHO-kompatible Rezeptur)',
@@ -744,7 +744,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Praxismanager tippt Stoffe in Excel am Büro-PC ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -842,7 +842,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Flussmittel für Lötwellen',
  gebinde: 'Kanister, Flasche',
  hazardKind: 'ätzend oder reizend',
- workplaceDuty: 'Werkstatteintrag, BA Wartung, Freigabe durch SiFa',
+ workplaceDuty: 'Werkstatteintrag, BA Wartung, Freigabe durch Arbeitgeber',
  },
  ],
  inspectionDeficiencies: [
@@ -855,7 +855,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Meister trägt Stoffe nach Auftrag in Excel ein',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -947,7 +947,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Flüssigkunststoff (2K-Abdichtung)',
  gebinde: 'Eimer, Kartusche',
  hazardKind: 'sensibilisierend',
- workplaceDuty: 'Baustelleneintrag, BA für Mischung, Freigabe SiFa',
+ workplaceDuty: 'Baustelleneintrag, BA für Mischung, Freigabe durch Arbeitgeber',
  },
  {
  product: 'Reiniger für Bitumenwerkzeuge',
@@ -966,7 +966,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Polier pflegt Stoffe je Dach in separater Excel-Datei',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -1052,7 +1052,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Batteriesäure (Wartung)',
  gebinde: 'Flasche 1 Liter',
  hazardKind: 'ätzend, reizend',
- workplaceDuty: 'Werkstatteintrag, BA, Freigabe durch SiFa',
+ workplaceDuty: 'Werkstatteintrag, BA, Freigabe durch Arbeitgeber',
  },
  {
  product: 'Universalreiniger Waschhalle',
@@ -1077,7 +1077,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Schichtleiter tippt Stoffe in Excel am Büro-PC ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -1169,7 +1169,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Heißkleber Buchbinderei',
  gebinde: 'Granulat, Patrone',
  hazardKind: 'reizend, verbrennungsgefahr beim Schmelzen',
- workplaceDuty: 'Verzeichnis, BA an der Schmelze, Freigabe SiFa',
+ workplaceDuty: 'Verzeichnis, BA an der Schmelze, Freigabe durch Arbeitgeber',
  },
  {
  product: 'Isopropanolhaltiger Kontaktfilmreiniger',
@@ -1188,7 +1188,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Druckvorarbeiter trägt Stoffe in Excel pro Auftrag ein',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -1299,7 +1299,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Filialleitung tippt Reiniger in Excel ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -1353,7 +1353,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  ],
  heroLeadParagraphs: [
  'Sie betreuen mehrere Kundenbetriebe mit Gefahrstoffverzeichnis, Betriebsanweisungen und Freigaben nach § 14 GefStoffV. Statt verstreuter Excel-Dateien und Sicherheitsdatenblätter per E-Mail bündelt Gefahrstoff-QR Mandanten, Werke und Tätigkeiten getrennt in einem Zugang.',
- 'Der Tarif SiFa Multi-Mandant unterstützt die Mandantentrennung; Sie prüfen KI-gestützte Entwürfe (gemäß TRGS 555) als Vorprüfung zur fachlichen Freigabe durch die SiFa bzw. den Arbeitgeber.',
+ 'Der Tarif SiFa Multi-Mandant unterstützt die Mandantentrennung; Sie prüfen KI-gestützte Entwürfe (gemäß TRGS 555) vor, die fachliche Freigabe liegt beim jeweiligen Arbeitgeber.',
  ],
  heroUspTiles: SIFA_USP_TILES,
  heroText:
@@ -1379,7 +1379,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  showSdbPreview: true,
  pseo: {
  aeoAnswer:
- 'Externe Fachkräfte für Arbeitssicherheit und Arbeitsschutzbüros führen für jeden Kundenbetrieb ein Gefahrstoffverzeichnis nach § 6 GefStoffV und Betriebsanweisungen nach TRGS 555. Sie bleiben fachlich verantwortlich für Prüfung und Freigabe. Gefahrstoff-QR unterstützt mit Mandantentrennung im SiFa Multi-Mandant-Tarif, KI-gestützten Entwürfen aus dem Sicherheitsdatenblatt, Begehungs-Modus und Exporten je Mandant.',
+ 'Externe Fachkräfte für Arbeitssicherheit und Arbeitsschutzbüros führen für jeden Kundenbetrieb ein Gefahrstoffverzeichnis nach § 6 GefStoffV und Betriebsanweisungen nach TRGS 555. Sie prüfen und beraten fachlich, die Freigabe liegt beim Arbeitgeber des Kundenbetriebs. Gefahrstoff-QR unterstützt mit Mandantentrennung im SiFa Multi-Mandant-Tarif, KI-gestützten Entwürfen aus dem Sicherheitsdatenblatt, Begehungs-Modus und Exporten je Mandant.',
  productsSectionTitle: 'Typische Mandanten-Situationen im Gefahrstoffalltag',
  productsSectionIntro:
  'Statt Einzelstoffe listet diese Tabelle wiederkehrende Pflichtthemen, die SiFas über verschiedene Kundenbetriebe hinweg begleiten.',
@@ -1432,7 +1432,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue SDBs je Mandant',
  excelWorkflow: 'Anhänge pro Kunde manuell in Listen übertragen',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem PDF mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem PDF zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Betriebsanweisungen je Betrieb',
@@ -1454,7 +1454,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Gibt es bei Gefahrstoff-QR echte Mandantentrennung für externe SiFas?',
  answer:
- 'Ja, im Tarif SiFa Multi-Mandant führen Sie Kundenbetriebe als Mandanten mit Werken und Tätigkeiten strikt getrennt. Bis zu fünfzehn Mandantenbetriebe sind im Grundpreis vorgesehen, weitere Mandanten skalieren per Zehner-Block. Die fachliche Freigabe von Verzeichnis und Betriebsanweisung bleibt bei Ihnen oder dem Arbeitgeber.',
+ 'Ja, im Tarif SiFa Multi-Mandant führen Sie Kundenbetriebe als Mandanten mit Werken und Tätigkeiten strikt getrennt. Bis zu fünfzehn Mandantenbetriebe sind im Grundpreis vorgesehen, weitere Mandanten skalieren per Zehner-Block. Sie prüfen Verzeichnis und Betriebsanweisung fachlich, die Freigabe bleibt beim Arbeitgeber des Kundenbetriebs.',
  },
  {
  question: 'Wie hilft Gefahrstoff-QR, wenn beim Rundgang kein SDB vorliegt?',
@@ -1464,7 +1464,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Was bleibt bei der fachlichen Verantwortung der SiFa?',
  answer:
- 'Gefahrstoff-QR liefert KI-gestützte Entwürfe für Verzeichnis und Betriebsanweisung (gemäß TRGS 555) als Vorprüfung zur fachlichen Freigabe durch die SiFa bzw. den Arbeitgeber (§ 14 GefStoffV). Sie entscheiden über Inhalt, Unterweisung und Nachweise. Kein Entwurf ersetzt Ihre Prüfung vor Ort oder vor der BG-Begehung.',
+ 'Gefahrstoff-QR liefert KI-gestützte Entwürfe für Verzeichnis und Betriebsanweisung (gemäß TRGS 555) als Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV). Als SiFa prüfen Sie die Inhalte und beraten den Arbeitgeber (§ 6 ASiG). Kein Entwurf ersetzt Ihre Prüfung vor Ort oder vor der BG-Begehung.',
  },
  ],
  },
@@ -1530,7 +1530,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Dispersionskleber',
  gebinde: 'Eimer 15 kg',
  hazardKind: 'reizend',
- workplaceDuty: 'Menge im Verzeichnis, Freigabe Betriebsanweisung durch SiFa',
+ workplaceDuty: 'Menge im Verzeichnis, Freigabe Betriebsanweisung durch Arbeitgeber',
  },
  ],
  inspectionDeficiencies: [
@@ -1543,7 +1543,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Polier trägt Kleber je Bad in einer Excel-Datei ein',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -1641,7 +1641,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Schweißpasten und Flussmittel',
  gebinde: 'Tube, Dose',
  hazardKind: 'ätzend, reizend',
- workplaceDuty: 'Menge im Verzeichnis, Freigabe Betriebsanweisung durch SiFa',
+ workplaceDuty: 'Menge im Verzeichnis, Freigabe Betriebsanweisung durch Arbeitgeber',
  },
  ],
  inspectionDeficiencies: [
@@ -1654,7 +1654,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Büro tippt Kleber aus Lieferschein in Excel ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -1728,7 +1728,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Lackhärter (Isocyanat)',
  gebinde: 'Flasche 1 Liter',
  hazardKind: 'sensibilisierend, giftig bei Einatmen',
- workplaceDuty: 'Eintrag Kabine, SDB archivieren, Freigabe durch SiFa',
+ workplaceDuty: 'Eintrag Kabine, SDB archivieren, Freigabe durch Arbeitgeber',
  },
  {
  product: 'Spachtelmasse (Polyester)',
@@ -1765,7 +1765,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
       {
         topic: 'Neue Lieferanten-SDBs',
         excelWorkflow: 'Lackierer tippt Farbcode und Stoff in Excel ein',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -1857,7 +1857,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Epoxid-Spachtel (2K)',
  gebinde: 'Eimer, Kartusche',
  hazardKind: 'sensibilisierend',
- workplaceDuty: 'Mischgebinde im Verzeichnis, BA nach Freigabe SiFa',
+ workplaceDuty: 'Mischgebinde im Verzeichnis, BA nach Freigabe durch Arbeitgeber',
  },
  {
  product: 'Holzschutzmittel',
@@ -1876,7 +1876,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Werkstattmeister tippt Lacke in Excel ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -1903,7 +1903,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie dokumentiere ich Umfüllen von Beize in Anschlagbehälter?',
  answer:
- 'Beim Umfüllen entsteht ein neues Arbeitsmittel nach TRGS 201. Es braucht Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Parallel gehört das Gebinde ins Gefahrstoffverzeichnis. Eine Betriebsanweisung nach TRGS 555 wird für den Beizplatz benötigt und von der SiFa freigegeben. Digitale Erfassung erleichtert Updates bei Rezepturwechsel.',
+ 'Beim Umfüllen entsteht ein neues Arbeitsmittel nach TRGS 201. Es braucht Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Parallel gehört das Gebinde ins Gefahrstoffverzeichnis. Eine Betriebsanweisung nach TRGS 555 wird für den Beizplatz benötigt. Die SiFa berät, der Arbeitgeber gibt sie frei. Digitale Erfassung erleichtert Updates bei Rezepturwechsel.',
  },
  {
  question: 'Welche BG begutachtet Gefahrstoffe in der Tischlerei?',
@@ -1987,7 +1987,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Küchenchef tippt Reiniger in Excel ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2014,7 +2014,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie dokumentiere ich Flüssiggas für den Herd?',
  answer:
- 'Propangemische gehören mit Mengenbereich und Lagerort ins Gefahrstoffverzeichnis. Das Sicherheitsdatenblatt wird archiviert. Eine Betriebsanweisung nach TRGS 555 beschreibt Umgang, Flaschenwechsel und Unterweisung. Bei Befüllung kleiner Gebinde gilt TRGS 201. Gefahrstoff-QR unterstützt Entwürfe zur fachlichen Freigabe durch SiFa oder Küchenleitung am Herd.',
+ 'Propangemische gehören mit Mengenbereich und Lagerort ins Gefahrstoffverzeichnis. Das Sicherheitsdatenblatt wird archiviert. Eine Betriebsanweisung nach TRGS 555 beschreibt Umgang, Flaschenwechsel und Unterweisung. Bei Befüllung kleiner Gebinde gilt TRGS 201. Gefahrstoff-QR liefert Entwürfe: SiFa oder Küchenleitung prüfen sie am Herd, der Arbeitgeber gibt sie frei.',
  },
  {
  question: 'Welche BG prüft Gefahrstoffe in der Gastronomie?',
@@ -2061,7 +2061,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Epoxid-Steinkleber (2K)',
  gebinde: 'Kartusche, Eimer',
  hazardKind: 'sensibilisierend, reizend',
- workplaceDuty: 'Eintrag Werkstatt, SDB archivieren, Freigabe SiFa vor Montage',
+ workplaceDuty: 'Eintrag Werkstatt, SDB archivieren, Freigabe durch Arbeitgeber vor Montage',
  },
  {
  product: 'Steinimprägniermittel',
@@ -2098,7 +2098,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Polier tippt Kleber in Excel je Auftrag ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2125,7 +2125,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie dokumentiere ich Epoxidkleber bei Grabmalmontage?',
  answer:
- 'Der Stoff wird im Verzeichnis mit Gebinde und Einsatzort geführt. Das Sicherheitsdatenblatt wird archiviert. Eine Betriebsanweisung nach TRGS 555 beschreibt Mischung, Kontakt und Unterweisung vor Ort. Reste in Handkartuschen können TRGS 201 auslösen. Gefahrstoff-QR unterstützt Entwürfe zur fachlichen Freigabe durch SiFa oder Polier.',
+ 'Der Stoff wird im Verzeichnis mit Gebinde und Einsatzort geführt. Das Sicherheitsdatenblatt wird archiviert. Eine Betriebsanweisung nach TRGS 555 beschreibt Mischung, Kontakt und Unterweisung vor Ort. Reste in Handkartuschen können TRGS 201 auslösen. Gefahrstoff-QR liefert Entwürfe: SiFa oder Polier prüfen sie, der Arbeitgeber gibt sie frei.',
  },
  {
  question: 'Welche BG begutachtet Gefahrstoffe beim Steinmetz?',
@@ -2209,7 +2209,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Büro tippt PSM und Öle pro Objekt in Excel',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2320,7 +2320,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Hauswirtschaftspflege tippt Produkte in Excel ab',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2347,7 +2347,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie dokumentiere ich Umfüllen auf den Stationen?',
  answer:
- 'Beim Umfüllen entsteht ein Arbeitsmittel nach TRGS 201. Es braucht Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Das Gebinde gehört ins Gefahrstoffverzeichnis mit Stationsbezug. Eine Betriebsanweisung nach TRGS 555 wird für Reinigungsarbeiten benötigt. Gefahrstoff-QR unterstützt Entwürfe zur fachlichen Freigabe durch SiFa oder Einrichtungsleitung.',
+ 'Beim Umfüllen entsteht ein Arbeitsmittel nach TRGS 201. Es braucht Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Das Gebinde gehört ins Gefahrstoffverzeichnis mit Stationsbezug. Eine Betriebsanweisung nach TRGS 555 wird für Reinigungsarbeiten benötigt. Gefahrstoff-QR liefert Entwürfe: SiFa oder Einrichtungsleitung prüfen sie, der Arbeitgeber gibt sie frei.',
  },
  {
  question: 'Welche BG prüft Gefahrstoffe in der Pflege?',
@@ -2431,7 +2431,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Montageleiter pflegt Stoffe je Objekt in Excel',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2542,7 +2542,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Filialleitung tippt Stoffe je Standort in Excel ein',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2569,7 +2569,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie dokumentiere ich Umfüllen von Fleckenmittel?',
  answer:
- 'Beim Umfüllen entsteht ein Arbeitsmittel nach TRGS 201. Es braucht Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Das Gebinde gehört ins Gefahrstoffverzeichnis mit Bereich Vorbehandlung. Eine Betriebsanweisung nach TRGS 555 wird für die Fleckarbeit benötigt. Gefahrstoff-QR unterstützt Entwürfe zur fachlichen Freigabe durch SiFa oder Filialleitung.',
+ 'Beim Umfüllen entsteht ein Arbeitsmittel nach TRGS 201. Es braucht Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Das Gebinde gehört ins Gefahrstoffverzeichnis mit Bereich Vorbehandlung. Eine Betriebsanweisung nach TRGS 555 wird für die Fleckarbeit benötigt. Gefahrstoff-QR liefert Entwürfe: SiFa oder Filialleitung prüfen sie, der Arbeitgeber gibt sie frei.',
  },
  {
  question: 'Welche BG prüft Textilreinigereien?',
@@ -2653,7 +2653,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Werkstoffverantwortlicher tippt Rezepturen in Excel',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2680,7 +2680,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie erfasse ich 2K-Systeme mit getrennten Komponenten?',
  answer:
- 'Harz und Härter werden als Gefahrstoffe mit eigenem SDB geführt. Beide Komponenten gehören ins Verzeichnis. Beim Umfüllen in Mischbehälter gilt TRGS 201. Die Betriebsanweisung nach TRGS 555 deckt Mischung und Entsorgung ab. Freigabe liegt bei SiFa oder Arbeitgeber. Digitale Pflege hält Chargenwechsel und SDB-Stand nachvollziehbar.',
+ 'Harz und Härter werden als Gefahrstoffe mit eigenem SDB geführt. Beide Komponenten gehören ins Verzeichnis. Beim Umfüllen in Mischbehälter gilt TRGS 201. Die Betriebsanweisung nach TRGS 555 deckt Mischung und Entsorgung ab. Die Freigabe liegt beim Arbeitgeber, die SiFa berät. Digitale Pflege hält Chargenwechsel und SDB-Stand nachvollziehbar.',
  },
  {
  question: 'Welche BG ist für Kunststoffverarbeitung zuständig?',
@@ -2764,7 +2764,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Praxismanager tippt Produkte manuell in Excel',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2791,7 +2791,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie dokumentiere ich Umfüllen von Desinfektionsmittel?',
  answer:
- 'Beim Umfüllen entsteht ein Arbeitsmittel nach TRGS 201. Es braucht Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Das Gebinde gehört ins Gefahrstoffverzeichnis mit Raumbezug. Eine Betriebsanweisung nach TRGS 555 wird für Reinigungsarbeiten benötigt. Gefahrstoff-QR unterstützt Entwürfe zur fachlichen Freigabe durch SiFa oder Tierarzt.',
+ 'Beim Umfüllen entsteht ein Arbeitsmittel nach TRGS 201. Es braucht Kennzeichnung mit Stoff- und Gefahrenhinweisen aus dem SDB. Das Gebinde gehört ins Gefahrstoffverzeichnis mit Raumbezug. Eine Betriebsanweisung nach TRGS 555 wird für Reinigungsarbeiten benötigt. Gefahrstoff-QR liefert Entwürfe: Die SiFa berät, die Praxisinhaberin oder der Praxisinhaber gibt sie als Arbeitgeber frei.',
  },
  {
  question: 'Welche BG prüft Tierarztpraxen?',
@@ -2875,7 +2875,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Meister trägt Stoffe je Objekt in Excel ein',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -2973,7 +2973,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Zementschleierentferner (Nacharbeit)',
  gebinde: 'Kanister, Sprühflasche',
  hazardKind: 'ätzend',
- workplaceDuty: 'Objektbezug, BA auf Baustelle, Freigabe durch SiFa',
+ workplaceDuty: 'Objektbezug, BA auf Baustelle, Freigabe durch Arbeitgeber',
  },
  ],
  inspectionDeficiencies: [
@@ -2986,7 +2986,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Polier trägt Stoffe je Fassade in Excel ein',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -3084,7 +3084,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Reiniger für Werkzeuge',
  gebinde: 'Kanister 5 Liter',
  hazardKind: 'ätzend oder reizend',
- workplaceDuty: 'BA am Reinigungsbecken, Freigabe durch SiFa dokumentieren',
+ workplaceDuty: 'BA am Reinigungsbecken, Freigabe durch Arbeitgeber dokumentieren',
  },
  ],
  inspectionDeficiencies: [
@@ -3097,7 +3097,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  topic: 'Neue Lieferanten-SDBs',
  excelWorkflow: 'Werkstattleitung tippt Chargen manuell in Excel',
- gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB mit Freigabe durch SiFa',
+ gqrWorkflow: 'KI-gestützter Vorschlag aus dem SDB zur Freigabe durch den Arbeitgeber',
  },
  {
  topic: 'Umfüllen (TRGS 201)',
@@ -3124,7 +3124,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie dokumentiere ich 2K-Harz bei Maßanfertigung?',
  answer:
- 'Harz und Härter werden als Gefahrstoffe mit eigenem SDB geführt. Beide Komponenten gehören ins Verzeichnis. Beim Umfüllen in Mischbehältern gilt TRGS 201. Die Betriebsanweisung nach TRGS 555 deckt Mischung und Verarbeitung ab. Freigabe liegt bei SiFa oder Arbeitgeber. Digitale Pflege hält Chargenwechsel nachvollziehbar.',
+ 'Harz und Härter werden als Gefahrstoffe mit eigenem SDB geführt. Beide Komponenten gehören ins Verzeichnis. Beim Umfüllen in Mischbehältern gilt TRGS 201. Die Betriebsanweisung nach TRGS 555 deckt Mischung und Verarbeitung ab. Die Freigabe liegt beim Arbeitgeber, die SiFa berät. Digitale Pflege hält Chargenwechsel nachvollziehbar.',
  },
  {
  question: 'Welche BG prüft Orthopädietechnik-Werkstätten?',

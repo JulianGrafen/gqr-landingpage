@@ -93,7 +93,7 @@ export const SUBSTITUTION_TEMPLATE: PrintableTemplate = {
           rows: 3,
         },
         { kind: 'date', id: 'wiedervorlage', label: 'Wiedervorlage am' },
-        { kind: 'text', id: 'freigabe', label: 'Fachliche Freigabe durch Arbeitgeber / SiFa (Name, Datum)' },
+        { kind: 'text', id: 'freigabe', label: 'Freigabe durch den Arbeitgeber (Name, Datum)' },
       ],
     },
   ],

@@ -81,7 +81,7 @@ export const REINIGUNG_KATASTER_ARTICLE_CRO: ArticleCroPage = {
     ],
     draftBadges: ['TRGS-555-BA-Entwurf', 'QR-Etikett für Kanister & Putzraum'],
     reviewNote:
-      'Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
+      'Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
   },
 
   screenshots: [

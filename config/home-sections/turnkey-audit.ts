@@ -23,7 +23,7 @@ export const TURNKEY_AUDIT = {
     'Komplette SDB-Digitalisierung (bis 150 Stoffe): Sie schicken uns Ihren unsortierten PDF-Ordner oder Ihre alte Excel-Liste – wir übernehmen den kompletten Import.',
     'Gefahrstoffverzeichnis (§ 6 GefStoffV): Strukturierung nach Arbeitsbereichen, Mengen, CLP-Einstufung, H-/P-Sätzen und KMR-Hinweisen zur Vorprüfung.',
     'TRGS-510-Lagerklassen-Abgleich: Automatische Identifikation von Zusammenlagerungskonflikten und Separatlagerungspflichten pro Lagerort.',
-    'Betriebsanweisungen (TRGS 555) & wetterfeste QR-Etiketten: KI-gestützte BA-Entwürfe zur fachlichen Freigabe durch die SiFa bzw. den Arbeitgeber sowie fertig gedruckte QR-Plaketten für Ihre Regale und Gebinde.',
+    'Betriebsanweisungen (TRGS 555) & wetterfeste QR-Etiketten: KI-gestützte BA-Entwürfe zur fachlichen Freigabe durch den Arbeitgeber sowie fertig gedruckte QR-Plaketten für Ihre Regale und Gebinde.',
     TURNKEY_INCLUDED_SOFTWARE_PILLAR,
   ] as const,
   accordion: {
@@ -62,12 +62,12 @@ export const TURNKEY_AUDIT = {
     {
       question: 'Wie läuft der schlüsselfertige Gefahrstoffkataster-Service ab?',
       answer:
-        'Sie senden uns Ihren PDF- oder Excel-Bestand. Wir importieren und strukturieren das Gefahrstoffverzeichnis nach § 6 GefStoffV, prüfen TRGS-510-Zusammenlagerungen, bereiten KI-gestützte BA-Entwürfe (gemäß TRGS 555) vor und liefern QR-Etiketten. Nach 48 Stunden erhalten Sie Zugang zur Software inkl. Freigabe-Workflow für SiFa bzw. Arbeitgeber.',
+        'Sie senden uns Ihren PDF- oder Excel-Bestand. Wir importieren und strukturieren das Gefahrstoffverzeichnis nach § 6 GefStoffV, prüfen TRGS-510-Zusammenlagerungen, bereiten KI-gestützte BA-Entwürfe (gemäß TRGS 555) vor und liefern QR-Etiketten. Nach 48 Stunden erhalten Sie Zugang zur Software inkl. Freigabe-Workflow für den Arbeitgeber.',
     },
     {
       question: 'Ersetzt der Service die Fachkraft für Arbeitssicherheit (SiFa)?',
       answer:
-        'Nein. Wir liefern die technische Aufbereitung, Datenerfassung und Entwürfe. Die finale fachliche Freigabe vor Ort erfolgt durch Ihre SiFa oder Geschäftsführung — in Gefahrstoff-QR per dokumentiertem Freigabe-Schritt (§ 14 GefStoffV).',
+        'Nein. Wir liefern die technische Aufbereitung, Datenerfassung und Entwürfe. Die finale fachliche Freigabe vor Ort erfolgt durch den Arbeitgeber (§ 14 GefStoffV), in Gefahrstoff-QR per dokumentiertem Freigabe-Schritt. Ihre SiFa berät dabei.',
     },
     {
       question: 'Wie schnell ist unser Betrieb prüfungsbereit für die Berufsgenossenschaft (BG)?',

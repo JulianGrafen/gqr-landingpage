@@ -2,7 +2,7 @@
  * Copy für /so-funktioniert-die-ki/ (Decision-Layer: KI & fachliche Sicherheit).
  * Konsument: app/so-funktioniert-die-ki/page.tsx
  * Compliance: AGENTS.md § 3 — Begriffe „KI-gestützter Entwurf (gemäß TRGS 555)“ und
- * „Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV)“.
+ * „Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV)“.
  */
 import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import { APP_REGISTER_URL } from '@/config/aeo-config';
@@ -25,7 +25,7 @@ export const KI_PIPELINE_PAGE: TrustPageConfig = {
     eyebrow: 'KI & fachliche Sicherheit',
     h1: 'So funktioniert die KI in Gefahrstoff-QR',
     answer:
-      'Gefahrstoff-QR setzt KI als Extraktions- und Prüfassistent ein, nicht als freien Textgenerator. Sie liest Sicherheitsdatenblätter strukturiert aus, feste Regelwerke prüfen jeden extrahierten Wert, und jedes Feld lässt sich am Original-PDF nachprüfen. Das Ergebnis ist ein KI-gestützter Entwurf (gemäß TRGS 555) zur Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
+      'Gefahrstoff-QR setzt KI als Extraktions- und Prüfassistent ein, nicht als freien Textgenerator. Sie liest Sicherheitsdatenblätter strukturiert aus, feste Regelwerke prüfen jeden extrahierten Wert, und jedes Feld lässt sich am Original-PDF nachprüfen. Das Ergebnis ist ein KI-gestützter Entwurf (gemäß TRGS 555) zur Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
   },
   faq: [
     {
@@ -119,7 +119,7 @@ export const KI_BOUNDARIES: readonly ChecklistItem[] = [
   {
     title: 'Keine Haftungsübernahme anstelle der fachkundigen Person',
     description:
-      'Das System liefert nachvollziehbar versionierte Entwürfe nach § 6 / § 14 GefStoffV und TRGS 555. Fachliche Freigabe und Verantwortung verbleiben bei SiFa bzw. Arbeitgeber.',
+      'Das System liefert nachvollziehbar versionierte Entwürfe nach § 6 / § 14 GefStoffV und TRGS 555. Fachliche Freigabe und Verantwortung verbleiben beim Arbeitgeber, die SiFa berät.',
   },
 ];
 

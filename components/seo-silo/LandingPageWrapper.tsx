@@ -14,6 +14,8 @@ import { LegalSourcesSection } from '@/components/seo/LegalSourcesSection';
 
 type LandingPageWrapperProps = {
   config: SeoSiloPageConfig;
+  /** Rolle im Schritt „Fachliche Freigabe“ des Nachweis-Bausteins */
+  approvalOwner?: string;
   /** Ersetzt Standard-Hero (z. B. Lead-Magnet mit Download-Formular) */
   heroSlot?: ReactNode;
   /** Zusätzliche Sektionen zwischen Features und FAQ (z. B. Vergleichstabelle, Download-Form) */
@@ -26,6 +28,7 @@ type LandingPageWrapperProps = {
  */
 export function LandingPageWrapper({
   config,
+  approvalOwner,
   heroSlot,
   children,
 }: LandingPageWrapperProps) {
@@ -92,7 +95,7 @@ export function LandingPageWrapper({
 
       {children}
 
-      <ComplianceAssuranceSection />
+      <ComplianceAssuranceSection approvalOwner={approvalOwner} />
 
       <LandingFaqSection faq={config.faq} />
 

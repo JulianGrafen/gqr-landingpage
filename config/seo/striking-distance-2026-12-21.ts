@@ -137,7 +137,7 @@ export const WISSEN_KFZ_MUSTER_STRIKING_2026_12_21 = {
     'Gefahrstoffverzeichnis Kfz-Werkstatt: Muster, Pflichtfelder nach § 6 GefStoffV und SDB-Livetest für Kataster und BA-Entwurf. Ohne Login auf der Startseite.',
   midPageCta: {
     headline: 'Kfz-Werkstatt: Verzeichnis aus SDB statt nur Muster tippen',
-    body: 'Laden Sie ein Lieferanten-SDB in den Livetest, prüfen Sie den Entwurf für Verzeichnis und Betriebsanweisungen und planen Sie QR-Codes an Schrank und Hebebühne. Freigabe bleibt bei SiFa und Arbeitgeber.',
+    body: 'Laden Sie ein Lieferanten-SDB in den Livetest, prüfen Sie den Entwurf für Verzeichnis und Betriebsanweisungen und planen Sie QR-Codes an Schrank und Hebebühne. Die Freigabe bleibt beim Arbeitgeber, die SiFa berät.',
     primaryLabel: 'Livetest auf der Startseite öffnen',
     primaryHref: `${SITE_URL}${HOME_LIVE_DEMO_PATH}`,
     secondaryLabel: 'Zur Kfz-Werkstatt-Lösung',

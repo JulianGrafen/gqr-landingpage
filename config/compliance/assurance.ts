@@ -8,8 +8,13 @@ export interface ResponsibilityStep {
   title: string;
   /** Verantwortliche Rolle. */
   owner: string;
+  /** Schritt, dessen Rolle die Seite überschreiben kann. */
+  isApproval?: boolean;
   description: string;
 }
+
+/** Wer freigibt (§ 14 GefStoffV): der Arbeitgeber, die SiFa berät (§ 6 ASiG). */
+export const APPROVAL_OWNER_EMPLOYER = 'Arbeitgeber';
 
 export interface EvidenceItem {
   label: string;
@@ -37,13 +42,14 @@ export const COMPLIANCE_ASSURANCE = {
       title: 'Fachliche Freigabe',
       owner: 'SiFa / Arbeitgeber',
       description: 'Gibt Betriebsanweisung und Eintrag frei (§ 14 GefStoffV).',
+      isApproval: true,
     },
     {
       title: 'Protokoll',
       owner: 'Software',
       description: 'Hält Änderungen mit Zeitstempel und Nutzer im Revisionsverlauf fest.',
     },
-  ] satisfies readonly ResponsibilityStep[],
+  ] as readonly ResponsibilityStep[],
   evidenceTitle: 'Für Audit, Datenschutz und Einkauf',
   evidence: [
     { label: 'Datenhaltung', description: 'Datenbank und Dateiablage in EU-Rechenzentren, Übertragung per TLS.' },
