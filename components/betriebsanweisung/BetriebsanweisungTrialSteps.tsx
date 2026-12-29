@@ -13,7 +13,7 @@ export function BetriebsanweisungTrialSteps({ substanceName, registerUrl }: Prop
   return (
     <section className={BA_SECTION_MUTED} aria-labelledby="ba-trial-steps-heading">
       <div className={BA_CONTAINER}>
-        <h2 id="ba-trial-steps-heading" className="text-2xl font-bold text-[#f0f6ff] sm:text-3xl">
+        <h2 id="ba-trial-steps-heading" className="m-0 text-2xl font-bold text-[#f0f6ff] sm:text-3xl">
           {copy.headline(substanceName)}
         </h2>
         <ol className="m-0 mt-6 grid list-none grid-cols-1 gap-3 p-0 sm:gap-4 md:grid-cols-3" role="list">
@@ -29,7 +29,7 @@ export function BetriebsanweisungTrialSteps({ substanceName, registerUrl }: Prop
             {REGISTER_CTA_LABEL}
           </Link>
         </div>
-        <p className="mt-3 text-xs text-[#8fa4c0]">{BA_TRIAL_SCOPE_LINE}</p>
+        <p className="m-0 mt-3 text-xs text-[#8fa4c0]">{BA_TRIAL_SCOPE_LINE}</p>
       </div>
     </section>
   );

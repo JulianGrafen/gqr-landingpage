@@ -44,7 +44,7 @@ export const BA_TRIAL_STEPS = {
       text: 'Sie erhalten einen KI-gestützten Entwurf (gemäß TRGS 555) und passen ihn an Arbeitsplatz, Tätigkeit und Ihre Gefährdungsbeurteilung an.',
     },
     {
-      title: '3. Freigeben und bereitstellen',
+      title: '3. Freigeben',
       text: 'Nach Ihrer fachlichen Freigabe laden Sie die Betriebsanweisung als PDF. Verantwortlich bleibt der Arbeitgeber (§ 14 GefStoffV).',
     },
   ],
