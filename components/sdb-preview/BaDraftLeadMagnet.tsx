@@ -7,7 +7,7 @@ import { trackFunnelEvent } from '@/lib/analytics/funnel';
 import { downloadBytes } from '@/lib/download-bytes';
 import type { SdbPreviewTeaser } from '@/lib/sdb-preview/api-contract';
 import { createBaDraftPdf, type BaDraftPdfFile } from '@/lib/sdb-preview/create-ba-draft-pdf';
-import { mobileLeadEmailSchema } from '@/lib/sdb-preview/submit-mobile-lead';
+import { leadEmailSchema } from '@/lib/sdb-preview/lead-email-schema';
 import { useRegisterCta } from '@/lib/sdb-preview/use-register-cta';
 import { submitVorlageLead } from '@/lib/submit-vorlage-lead';
 
@@ -41,7 +41,6 @@ export function BaDraftLeadMagnet({ teaser, previewToken, draftToken, className 
     fallbackHref: REGISTER_FALLBACK_URL,
     utmMedium: 'ba-entwurf-lead',
     utmContent: 'ba-entwurf-download',
-    placement: 'ba-draft-lead-magnet',
   });
   const pdfAccountCta = useRegisterCta({
     previewToken,
@@ -49,14 +48,13 @@ export function BaDraftLeadMagnet({ teaser, previewToken, draftToken, className 
     fallbackHref: REGISTER_FALLBACK_URL,
     utmMedium: 'ba-entwurf-pdf',
     utmContent: 'ba-entwurf-pdf-link',
-    placement: 'ba-draft-pdf',
   });
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setErrorMessage(null);
 
-    const parsed = mobileLeadEmailSchema.safeParse(email);
+    const parsed = leadEmailSchema.safeParse(email);
     if (!parsed.success) {
       setState('error');
       setErrorMessage(copy.invalidEmail);
@@ -66,7 +64,7 @@ export function BaDraftLeadMagnet({ teaser, previewToken, draftToken, className 
     setState('submitting');
     // Lead-Speicherung blockiert den Download nicht (Fehler werden in submitVorlageLead geloggt).
     void submitVorlageLead(parsed.data, { source: BA_DRAFT_LEAD_SOURCE });
-    trackFunnelEvent('ba_draft_lead_submitted', { hasDraft: Boolean(draftToken) });
+    trackFunnelEvent('ba_draft_lead_submitted');
 
     try {
       const file = await createBaDraftPdf(teaser, pdfAccountCta.href);

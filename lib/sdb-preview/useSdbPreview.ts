@@ -101,7 +101,7 @@ export function useSdbPreview(): SdbPreviewController {
       setEarlyTradeName(null);
       setDraftToken(null);
       startProgress(progressOptions);
-      trackFunnelEvent('dropzone_interaction', { isExample: nextSource.kind !== 'upload' });
+      trackFunnelEvent('dropzone_interaction');
 
       let result: PreviewRunResult;
       try {

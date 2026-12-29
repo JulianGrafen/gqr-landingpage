@@ -16,7 +16,7 @@ import {
   type SdbPreviewController,
   type SdbPreviewPhase,
 } from '@/lib/sdb-preview/useSdbPreview';
-import { MobileLeadCapture } from '@/components/sdb-preview/MobileLeadCapture';
+import { MobileRegisterCta } from '@/components/sdb-preview/MobileRegisterCta';
 import { BaDraftLeadMagnet } from '@/components/sdb-preview/BaDraftLeadMagnet';
 
 const DROPZONE_ANCHOR_ID = 'ba-sdb-dropzone';
@@ -182,7 +182,7 @@ export const SdbLivePreviewDropzoneView = forwardRef<SdbLivePreviewDropzoneHandl
         ) : null}
         {/* Im Ergebnis übernimmt der BA-Entwurf-Lead-Magnet die E-Mail-Erfassung. */}
         {!embedded && phase !== 'processing' && phase !== 'ready' ? (
-          <MobileLeadCapture draftToken={controller.draftToken} previewToken={transferablePreviewToken} />
+          <MobileRegisterCta draftToken={controller.draftToken} previewToken={transferablePreviewToken} />
         ) : null}
       </>
     );
