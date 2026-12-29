@@ -175,7 +175,7 @@ export const KATASTER_ERSTELLEN_SILO_CONFIG: SeoSiloPageConfig = {
  {
  question: 'Wo beschleunigt GQR den Ablauf konkret?',
  answer:
- 'Schritt 2 und 4: Sicherheitsdatenblatt-Import per KI, Lagerkonflikt-Prüfung, Aktivitätsprotokoll, QR-Abruf für Betriebsanweisung und Notfallinfos. SiFa-Zeit fließt in Freigabe und Bewertung — nicht in Abtippen und Ordnerpflege.',
+ 'Schritt 2 und 4: Sicherheitsdatenblatt-Import per KI, Lagerkonflikt-Prüfung, Aktivitätsprotokoll, QR-Abruf für Betriebsanweisung und Notfallinfos. SiFa-Zeit fließt in Prüfung und Bewertung, nicht in Abtippen und Ordnerpflege.',
  },
  ],
  closingCta: {

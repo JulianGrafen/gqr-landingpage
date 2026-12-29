@@ -75,7 +75,7 @@ const STRUC_DATA = {
  {
  '@type': 'HowToStep',
  name: 'Fachlich prüfen und freigeben',
- text: 'SiFa oder andere Fachkräfte prüfen die Angaben, korrigieren Abweichungen und geben das Verzeichnis für den Betrieb frei.',
+ text: 'SiFa oder andere Fachkräfte prüfen die Angaben und korrigieren Abweichungen. Der Arbeitgeber gibt das Verzeichnis für den Betrieb frei.',
  },
  {
  '@type': 'HowToStep',

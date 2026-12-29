@@ -35,7 +35,7 @@ export const KATASTER_PFLICHTFELDER_ARTICLE_CRO: ArticleCroBlocks = {
     ],
     draftBadges: ['TRGS-555-BA-Entwurf', 'QR-Etikett für Gebinde & Schrank'],
     reviewNote:
-      'Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
+      'Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
   },
 
   comparison: {

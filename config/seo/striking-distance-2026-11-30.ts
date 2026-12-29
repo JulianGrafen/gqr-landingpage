@@ -117,7 +117,7 @@ export const KATASTER_ERSTELLEN_STRIKING = {
     'Gefahrstoffkataster erstellen: Verzeichnis nach § 6 GefStoffV, Lagerung TRGS 510 und BA-Entwurf TRGS 555. Schrittfolge mit Livetest-SDB auf der Startseite.',
   midPageCta: {
     headline: 'Gefahrstoffkataster: SDB-Upload als erster Schritt',
-    body: 'Statt nur eine Checkliste abzuhaken: Lieferanten-PDF in den Livetest laden, Entwurf für Verzeichnis und Betriebsanweisungen prüfen. Freigabe bleibt bei SiFa und Arbeitgeber.',
+    body: 'Statt nur eine Checkliste abzuhaken: Lieferanten-PDF in den Livetest laden, Entwurf für Verzeichnis und Betriebsanweisungen prüfen. Die Freigabe bleibt beim Arbeitgeber, die SiFa berät.',
     primaryLabel: 'Livetest auf der Startseite öffnen',
     secondaryLabel: 'Zum Zusammenlagerungs-Check TRGS 510',
     secondaryHref: '/trgs-510-zusammenlagerungs-check/',
