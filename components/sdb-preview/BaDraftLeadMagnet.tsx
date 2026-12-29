@@ -1,17 +1,15 @@
 'use client';
 
-import { useId, useState, type FormEvent } from 'react';
+import { useState } from 'react';
 import { APP_URL } from '@/config/app-endpoints';
-import { BA_DRAFT_COMPLIANCE_LINE, BA_DRAFT_LEAD_COPY, BA_DRAFT_LEAD_SOURCE } from '@/config/sdb-preview/ba-draft-lead-copy';
+import { BA_DRAFT_COMPLIANCE_LINE, BA_DRAFT_LEAD_COPY } from '@/config/sdb-preview/ba-draft-lead-copy';
 import { trackFunnelEvent } from '@/lib/analytics/funnel';
 import { downloadBytes } from '@/lib/download-bytes';
 import type { SdbPreviewTeaser } from '@/lib/sdb-preview/api-contract';
 import { createBaDraftPdf, type BaDraftPdfFile } from '@/lib/sdb-preview/create-ba-draft-pdf';
-import { leadEmailSchema } from '@/lib/sdb-preview/lead-email-schema';
 import { useRegisterCta } from '@/lib/sdb-preview/use-register-cta';
-import { submitVorlageLead } from '@/lib/submit-vorlage-lead';
 
-type FormState = 'idle' | 'submitting' | 'success' | 'error';
+type DownloadState = 'idle' | 'submitting' | 'success' | 'error';
 
 type Props = {
   teaser: SdbPreviewTeaser;
@@ -25,13 +23,11 @@ const copy = BA_DRAFT_LEAD_COPY;
 const REGISTER_FALLBACK_URL = `${APP_URL}/register`;
 
 /**
- * Lead-Magnet unter dem SDB-Live-Ergebnis: E-Mail → BA-Entwurf (PDF) wird im Browser erzeugt und heruntergeladen.
+ * Download am SDB-Live-Ergebnis: Der BA-Entwurf (PDF) wird im Browser erzeugt und heruntergeladen.
  * Der Testzugang-CTA bleibt vor und nach dem Download sichtbar.
  */
 export function BaDraftLeadMagnet({ teaser, previewToken, draftToken, className = '' }: Props) {
-  const fieldId = useId();
-  const [email, setEmail] = useState('');
-  const [state, setState] = useState<FormState>('idle');
+  const [state, setState] = useState<DownloadState>('idle');
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [pdfFile, setPdfFile] = useState<BaDraftPdfFile | null>(null);
 
@@ -50,20 +46,9 @@ export function BaDraftLeadMagnet({ teaser, previewToken, draftToken, className 
     utmContent: 'ba-entwurf-pdf-link',
   });
 
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
+  async function handleDownload() {
     setErrorMessage(null);
-
-    const parsed = leadEmailSchema.safeParse(email);
-    if (!parsed.success) {
-      setState('error');
-      setErrorMessage(copy.invalidEmail);
-      return;
-    }
-
     setState('submitting');
-    // Lead-Speicherung blockiert den Download nicht (Fehler werden in submitVorlageLead geloggt).
-    void submitVorlageLead(parsed.data, { source: BA_DRAFT_LEAD_SOURCE });
     trackFunnelEvent('ba_draft_lead_submitted');
 
     try {
@@ -110,48 +95,22 @@ export function BaDraftLeadMagnet({ teaser, previewToken, draftToken, className 
           </button>
         </div>
       ) : (
-        <form onSubmit={handleSubmit} noValidate aria-label={copy.title}>
+        <>
           <p className="m-0 mt-1 text-base font-bold leading-snug text-[#f0f6ff]">{copy.title}</p>
-          <label htmlFor={fieldId} className="sr-only">
-            {copy.emailLabel}
-          </label>
-          <div className="mt-3 flex flex-col gap-2">
-            <input
-              id={fieldId}
-              name="email"
-              type="email"
-              inputMode="email"
-              autoComplete="email"
-              required
-              placeholder={copy.placeholder}
-              value={email}
-              onChange={(event) => {
-                setEmail(event.target.value);
-                if (state === 'error') setState('idle');
-              }}
-              disabled={state === 'submitting'}
-              className="min-h-[48px] w-full rounded-xl border border-solid border-white/15 bg-[#0a1628]/70 px-3 text-base text-[#f0f6ff] placeholder:text-[#8fa4c0] focus:border-[#2dd4bf]/50 focus:outline-none focus:ring-2 focus:ring-[#2dd4bf]/25 disabled:opacity-60"
-            />
-            <button
-              type="submit"
-              disabled={state === 'submitting'}
-              className="btn-cta-orange sdb-unlock-cta !mt-0 cursor-pointer disabled:cursor-not-allowed disabled:opacity-70"
-            >
-              {state === 'submitting' ? copy.submitting : copy.submit}
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={() => void handleDownload()}
+            disabled={state === 'submitting'}
+            className="btn-cta-orange sdb-unlock-cta !mt-3 w-full cursor-pointer disabled:cursor-not-allowed disabled:opacity-70"
+          >
+            {state === 'submitting' ? copy.submitting : copy.submit}
+          </button>
           {state === 'error' && errorMessage ? (
             <p className="m-0 mt-2 text-sm text-red-400" role="alert">
               {errorMessage}
             </p>
           ) : null}
-          <p className="m-0 mt-3 text-xs leading-relaxed text-[#8fa4c0]">
-            {copy.privacyPrefix}{' '}
-            <a href={copy.privacyHref} className="text-[#5eead4] underline hover:text-[#99f6e4]">
-              {copy.privacyLinkLabel}
-            </a>
-          </p>
-        </form>
+        </>
       )}
 
       {accountBlock}

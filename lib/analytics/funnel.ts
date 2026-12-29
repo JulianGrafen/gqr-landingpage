@@ -11,6 +11,7 @@ export type FunnelEventName =
   | 'landing_view'
   | 'dropzone_interaction'
   | 'overlay_cta_click'
+  /** Download angefordert: BA-Entwurf (SDB-Vorschau) oder Excel-Vorlage (Seitentyp „vorlage“). Name bleibt für die Zeitreihe. */
   | 'ba_draft_lead_submitted'
   /** CTA-Klick in Blog-Artikeln und auf Wissensseiten. */
   | 'article_cta_click'

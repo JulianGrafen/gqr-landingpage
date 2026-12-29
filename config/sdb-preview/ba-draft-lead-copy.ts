@@ -1,22 +1,17 @@
 /**
- * Lead-Magnet im SDB-Live-Ergebnis: E-Mail eingeben → BA-Entwurf (PDF) herunterladen.
+ * Download im SDB-Live-Ergebnis: BA-Entwurf (PDF) direkt herunterladen, ohne E-Mail-Adresse.
  * Compliance: Entwurf ausschließlich als „KI-gestützter Entwurf (gemäß TRGS 555)“ mit
  * Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV) bezeichnen.
  */
-
-export const BA_DRAFT_LEAD_SOURCE = 'sdb-ba-entwurf-pdf';
 
 export const BA_DRAFT_COMPLIANCE_LINE =
   'KI-gestützter Entwurf (gemäß TRGS 555). Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV).';
 
 export const BA_DRAFT_LEAD_COPY = {
   eyebrow: 'Download',
-  title: 'BA-Entwurf als PDF per E-Mail-Adresse sichern',
-  emailLabel: 'E-Mail-Adresse für den Download',
-  placeholder: 'name@firma.de',
+  title: 'Ihr BA-Entwurf als PDF',
   submit: 'BA-Entwurf herunterladen',
   submitting: 'PDF wird erstellt…',
-  invalidEmail: 'Bitte eine gültige E-Mail-Adresse eingeben.',
   pdfError: 'Das PDF konnte gerade nicht erstellt werden. Bitte erneut versuchen.',
   successTitle: 'Ihr BA-Entwurf wird heruntergeladen.',
   successRetry: 'PDF erneut herunterladen',
@@ -24,9 +19,6 @@ export const BA_DRAFT_LEAD_COPY = {
   accountHint:
     'Abschnitte 4 bis 6 (Gefahrfall, Erste Hilfe, Entsorgung) und den Notfall-QR-Code vervollständigen Sie im Testzugang.',
   accountCta: 'Testzugang starten & BA vervollständigen',
-  privacyPrefix: 'Wir speichern Ihre E-Mail-Adresse nur zu dieser Anforderung und senden Ihnen keine Werbung.',
-  privacyLinkLabel: 'Datenschutz',
-  privacyHref: '/datenschutz/',
 } as const;
 
 /**

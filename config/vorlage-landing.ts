@@ -8,8 +8,16 @@ export const VORLAGE_LANDING_PATH = '/gefahrstoffverzeichnis-excel-vorlage/';
 /** Pfad zur XLSX */
 export const VORLAGE_DOWNLOAD_FILE = '/downloads/gefahrstoffverzeichnis-vorlage.xlsx';
 
-/** Lead-Endpoint: vorlage-lead-config.json (Google Apps Script Web-App-URL) */
-export const VORLAGE_LEAD_CONFIG_PATH = '/vorlage-lead-config.json';
+export const VORLAGE_DOWNLOAD_NAME = 'Gefahrstoffverzeichnis-Mustervorlage.xlsx';
+
+export const VORLAGE_DOWNLOAD_COPY = {
+  submit: 'Excel-Vorlage herunterladen',
+  retry: 'Excel-Vorlage erneut herunterladen',
+  fileHint: 'XLSX-Datei. Der Download startet direkt, ohne E-Mail-Adresse.',
+  successTitle: 'Ihre Excel-Vorlage wird heruntergeladen.',
+  accountHint:
+    'Im Testzugang laden Sie bis zu 3 Sicherheitsdatenblätter hoch und prüfen die ausgelesenen Angaben, statt sie abzutippen.',
+} as const;
 
 export const VORLAGE_LANDING_SEO = {
  title: 'Excel-Vorlage Gefahrstoffverzeichnis: Download | GQR',

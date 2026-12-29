@@ -128,8 +128,8 @@ export const SdbLivePreviewDropzoneView = forwardRef<SdbLivePreviewDropzoneHandl
         </div>
       ) : null;
 
-    // E-Mail-Erfassung steht direkt über dem Ergebnis (erster Blickkontakt nach der Analyse),
-    // nicht darunter – dort ging sie zwischen Vorschau und Dropzone unter.
+    // BA-Download steht direkt über dem Ergebnis (erster Blickkontakt nach der Analyse),
+    // nicht darunter – dort ging er zwischen Vorschau und Dropzone unter.
     const resultBlock =
       phase === 'ready' && teaser ? (
         <>
@@ -180,7 +180,7 @@ export const SdbLivePreviewDropzoneView = forwardRef<SdbLivePreviewDropzoneHandl
             Datei: {fileLabel}
           </p>
         ) : null}
-        {/* Im Ergebnis übernimmt der BA-Entwurf-Lead-Magnet die E-Mail-Erfassung. */}
+        {/* Im Ergebnis enthält der BA-Download den Weg in den Testzugang. */}
         {!embedded && phase !== 'processing' && phase !== 'ready' ? (
           <MobileRegisterCta draftToken={controller.draftToken} previewToken={transferablePreviewToken} />
         ) : null}
