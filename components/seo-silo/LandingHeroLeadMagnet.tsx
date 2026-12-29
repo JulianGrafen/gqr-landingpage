@@ -1,5 +1,5 @@
 import { PSEO_HERO_TITLE_SIZE } from '@/components/programmatic-seo/slug-page-layout';
-import { VorlageDownloadForm } from '@/components/lead-magnet/VorlageDownloadForm';
+import { VorlageDownload } from '@/components/lead-magnet/VorlageDownload';
 import type { SeoSiloHero } from '@/config/seo-silo/types';
 
 type LandingHeroLeadMagnetProps = {
@@ -33,7 +33,7 @@ export function LandingHeroLeadMagnet({ hero, image }: LandingHeroLeadMagnetProp
               <p className="mt-4 max-w-2xl text-sm leading-relaxed text-gqr-muted">{hero.proofLine}</p>
             ) : null}
 
-            <VorlageDownloadForm className="mt-8" tone="dark" />
+            <VorlageDownload className="mt-8" />
 
             {hero.trustBullets?.length ? (
               <ul

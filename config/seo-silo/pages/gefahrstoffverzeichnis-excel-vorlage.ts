@@ -92,7 +92,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  {
  question: 'Was brauche ich für den Download und wo liegen die Daten bei GQR?',
  answer:
- 'Der Download ist unverbindlich, ohne Kreditkarte. Für den Versand benötigen wir Ihre E-Mail; Verarbeitung gemäß Datenschutzerklärung. Sie erhalten die XLSX und optional praxisnahe Hinweise zum Gefahrstoffmanagement — Abmeldung jederzeit.',
+ 'Nichts weiter: Ein Klick startet den Download der XLSX, ohne E-Mail-Adresse und ohne Kreditkarte. Was Sie in die Tabelle eintragen, bleibt bei Ihnen.',
  },
  {
  question: 'Wie geht es nach dem Excel-Start mit GQR weiter?',

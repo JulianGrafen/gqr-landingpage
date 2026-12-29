@@ -1,7 +1,7 @@
 import { REGISTER_CTA_LABEL } from '@/config/register-cta';
 import Link from 'next/link';
 import { ManualVsGqrComparison } from '@/components/deepinfo/ManualVsGqrComparison';
-import { VorlageDownloadForm } from '@/components/lead-magnet/VorlageDownloadForm';
+import { VorlageDownload } from '@/components/lead-magnet/VorlageDownload';
 import { LandingHeroLeadMagnet } from '@/components/seo-silo/LandingHeroLeadMagnet';
 import { LandingPageWrapper } from '@/components/seo-silo/LandingPageWrapper';
 import { LandingProseSection } from '@/components/seo-silo/LandingProseSection';
@@ -92,7 +92,7 @@ export function ExcelVorlageSiloPage() {
  <p className="mt-2 text-sm text-gqr-muted">
  {EXCEL_VORLAGE_SILO_CONFIG.seo.description}
  </p>
- <VorlageDownloadForm className="mt-6 !shadow-none" tone="dark" />
+ <VorlageDownload className="mt-6 !shadow-none" />
 
  <div className="mt-8 pt-6 border-t border-gqr-border/50">
  <h4 className="text-md font-semibold text-gqr-text mb-2">
