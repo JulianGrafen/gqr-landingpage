@@ -9,5 +9,5 @@ export const SDB_UNLOCK_RESULT_COPY = {
   headlineForProduct: (productName: string) => `Ihre Betriebsanweisung für „${productName}“ ist fertig`,
   cta: 'Vollständige BA & QR-Code im Testzugang freischalten',
   microTrust: 'Testzugang ohne Kreditkarte · Kein Verkaufsgespräch',
-  legalLine: 'Fachliche Prüfung & Freigabe gemäß § 14 GefStoffV durch SiFa/Arbeitgeber',
+  legalLine: 'Die SiFa prüft fachlich, der Arbeitgeber gibt frei (§ 14 GefStoffV)',
 } as const;

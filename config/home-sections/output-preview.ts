@@ -31,7 +31,7 @@ export const OUTPUT_PREVIEW = {
     kicker: 'TRGS 555',
     title: 'Sparen Sie sich das Abtippen.',
     lead:
-      'KI-gestützter Entwurf (gemäß TRGS 555) als Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV), als druckfertiges A4-PDF mit Firmenlogo.',
+      'KI-gestützter Entwurf (gemäß TRGS 555) als Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV), als druckfertiges A4-PDF mit Firmenlogo.',
     points: [
       'Gliederung in die sechs Abschnitte nach TRGS 555',
       'Eigenes Firmenlogo und anpassbare Rahmenfarbe',

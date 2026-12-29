@@ -8,7 +8,7 @@ import { SITE_URL } from '@/config/site-seo';
 import { ORGANIZATION_ID } from '@/lib/seo/build-software-application-schema';
 
 const ORGANIZATION_DESCRIPTION =
-  'Gefahrstoff-QR ist eine browserbasierte Software für das Gefahrstoffverzeichnis nach § 6 GefStoffV. Sie erstellt aus Sicherheitsdatenblättern KI-gestützte Entwürfe zur fachlichen Freigabe durch die SiFa oder den Arbeitgeber. Hosting in Deutschland.';
+  'Gefahrstoff-QR ist eine browserbasierte Software für das Gefahrstoffverzeichnis nach § 6 GefStoffV. Sie erstellt aus Sicherheitsdatenblättern KI-gestützte Entwürfe zur fachlichen Freigabe durch den Arbeitgeber. Hosting in Deutschland.';
 
 /** schema.org Organization — zentrale Entität (`@id`) für Startseite und JSON-LD-Verweise. */
 export function buildOrganizationSchema() {

@@ -15,8 +15,7 @@ const STATIC_DECISION_PAGES: readonly DecisionPageLink[] = [
     href: KI_PIPELINE_PATH,
     navLabel: 'So funktioniert die KI',
     teaserTitle: 'Wie die KI prüft',
-    teaserText: 'Extraktion, Regelprüfung, Abgleich am Original-SDB, Versions-Diff. Freigabe bleibt bei der SiFa.',
-    crossLinkText: 'Extraktion, Regelprüfung, Abgleich am Original-SDB, Versions-Diff. Freigabe bleibt beim Arbeitgeber.',
+    teaserText: 'Extraktion, Regelprüfung, Abgleich am Original-SDB, Versions-Diff. Die SiFa prüft fachlich, der Arbeitgeber gibt frei.',
     footerColumn: 'product',
   },
   {

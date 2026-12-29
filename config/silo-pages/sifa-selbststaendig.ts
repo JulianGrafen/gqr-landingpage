@@ -44,9 +44,9 @@ export const SIFA_SELBSTSTAENDIG = {
         `Der SiFa Multi-Mandant-Tarif beginnt bei 189 € pro Monat (159 €/Monat bei Jahreszahlung), bis ${SIFA_MANDANT_INCLUDED} Mandantenbetriebe inklusive. ${SIFA_MANDANT_EXTENSION_LABEL}. Kauf auf Rechnung ist möglich. Vorher testen Sie mit eigenen Sicherheitsdatenblättern im Browser.`,
     },
     {
-      question: 'Ersetzt die Software meine fachliche Freigabe als SiFa?',
+      question: 'Ersetzt die Software meine fachliche Prüfung als SiFa?',
       answer:
-        'Nein. Gefahrstoff-QR liefert KI-gestützte Entwürfe für Verzeichnis und Betriebsanweisungen (gemäß TRGS 555) als Vorprüfung. Die fachliche Freigabe erfolgt weiterhin durch Sie als SiFa bzw. den Arbeitgeber (§ 14 GefStoffV).',
+        'Nein. Gefahrstoff-QR liefert KI-gestützte Entwürfe für Verzeichnis und Betriebsanweisungen (gemäß TRGS 555) als Vorprüfung. Sie prüfen als SiFa weiterhin fachlich, der Arbeitgeber gibt frei (§ 14 GefStoffV).',
     },
     {
       question: 'Wie starte ich ohne Verkaufsgespräch?',

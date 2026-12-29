@@ -79,7 +79,5 @@ export interface DecisionPageLink {
   /** Teaser-Titel für Kacheln (Preis-Sektion, Querverweise). */
   teaserTitle: string;
   teaserText: string;
-  /** Abweichender Text für die Querverweise auf den Trust-Seiten. */
-  crossLinkText?: string;
   footerColumn: 'product' | 'legal';
 }

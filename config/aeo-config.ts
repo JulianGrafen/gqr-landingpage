@@ -29,14 +29,14 @@ export const SIFA_GROSS_INQUIRY_SUBJECT = 'Beratungshaus / Groß-SiFa Tarif Anfr
 export const SIFA_GROSS_INQUIRY_MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(SIFA_GROSS_INQUIRY_SUBJECT)}`;
 
 /** Stand von /llms.txt; bei Änderungen an Inhalt oder Struktur der Datei anpassen. */
-export const LLMS_TXT_UPDATED = '2026-12-26';
+export const LLMS_TXT_UPDATED = '2026-12-29';
 
 /** Stand der AEO-Inhalte der Startseite und statischen Landings (dateModified); bei inhaltlichen Änderungen anpassen. */
-export const AEO_CONTENT_UPDATED = '2026-12-26';
+export const AEO_CONTENT_UPDATED = '2026-12-29';
 
 /** Pflichtformulierung Human-in-the-Loop (AGENTS.md, § 14 GefStoffV). */
 export const HUMAN_IN_THE_LOOP_NOTICE =
-  'Jeder KI-gestützte Entwurf (gemäß TRGS 555) ist eine Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).';
+  'Jeder KI-gestützte Entwurf (gemäß TRGS 555) ist eine Vorprüfung. Die SiFa prüft fachlich, der Arbeitgeber gibt frei (§ 14 GefStoffV).';
 
 /** B2B-Einschränkung des Angebots. */
 export const B2B_NOTICE =

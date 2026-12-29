@@ -172,7 +172,7 @@ export const SIFA_SELBSTSTAENDIG_STRIKING = {
     'Chemikalienkataster für externe SiFas: Mandantentrennung, SDB-Import, TRGS-555-Entwürfe und § 6 Verzeichnis. Livetest ohne Login auf der Startseite.',
   midPageCta: {
     headline: 'Chemikalienkataster: SDB-Upload je Mandant testen',
-    body: 'Legen Sie ein Kunden-SDB in den Livetest und prüfen Sie Entwürfe für Verzeichnis und Betriebsanweisungen. Die fachliche Freigabe bleibt bei Ihnen als SiFa.',
+    body: 'Legen Sie ein Kunden-SDB in den Livetest und prüfen Sie Entwürfe für Verzeichnis und Betriebsanweisungen. Sie prüfen als SiFa fachlich, der Arbeitgeber gibt frei.',
     primaryLabel: 'Zur Dropzone auf der Startseite',
     secondaryLabel: 'SiFa Multi-Mandant Lösung',
     secondaryHref: '/loesungen/sifa-mehrere-mandanten/',

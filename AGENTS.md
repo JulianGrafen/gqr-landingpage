@@ -15,7 +15,7 @@ Unser Ziel ist 100 % Product-Led Growth (Self-Serve ohne Verkaufsgespräche).
 
 ## 3. Rechtliche Brandmauer (Compliance-Pflicht)
 - Verwende im gesamten UI und auf allen Landingpages niemals Formulierungen wie "vollautomatisch nachvollziehbar" oder "ersetzt die Fachkraft".
-- Nutze konsequent die Begriffe "KI-gestützter Entwurf (gemäß TRGS 555)" und "Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV)".
+- Nutze konsequent die Begriffe "KI-gestützter Entwurf (gemäß TRGS 555)" und "Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV)". Zuständigkeit immer so beschreiben: "Die SiFa prüft fachlich, der Arbeitgeber gibt frei." Nie schreiben, dass die SiFa freigibt.
 
 ## 4. Programmatische Slug-Seiten (`[slug]`)
 Neue dynamische SEO-Routen (Betriebsanweisung, Lösungen, künftige Serien) bauen auf **gemeinsamen Bausteinen** auf — keine Einzelkopien im `page.tsx`:
