@@ -15,6 +15,7 @@ export const DEEPINFO_SLUGS = [
   'gefahrstoffkataster-erstellen-lassen',
   'substitutionspruefung-vorlage',
   'gefahrstoffunterweisung-vorlage',
+  'gefahrstoffschrank-pruefen',
 ] as const;
 
 export type DeepinfoSlug = (typeof DEEPINFO_SLUGS)[number];

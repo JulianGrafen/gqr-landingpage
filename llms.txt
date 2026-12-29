@@ -71,15 +71,19 @@ Stand: 2026-12-26. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 - [Gefahrstoffkataster erstellen lassen: Express oder digital](https://gefahrstoff-qr.de/wissen/gefahrstoffkataster-erstellen-lassen/): Wer keinen Bock auf Selbermachen hat, bekommt das komplette Kataster schlüsselfertig — wer skalieren will, digitalisiert den Pflegeprozess.
 - [Substitutionsprüfung Vorlage nach § 6 GefStoffV und TRGS 600](https://gefahrstoff-qr.de/wissen/substitutionspruefung-vorlage/): Die Substitutionsprüfung klärt, ob ein Gefahrstoff durch einen weniger gefährlichen Stoff oder ein sichereres Verfahren ersetzt werden kann. Unten finden Sie eine direkt ausfüllbare, druckbare Vorlage und ein ausgefülltes Praxis-Beispiel.
 - [Gefahrstoffunterweisung Vorlage: § 14 GefStoffV](https://gefahrstoff-qr.de/wissen/gefahrstoffunterweisung-vorlage/): Unterweisungen nach § 14 GefStoffV sind mündlich, arbeitsplatzbezogen und nachweisbar zu dokumentieren. Diese Vorlage-Struktur hilft SiFa und Arbeitgebern bei der Gliederung ohne vorgefüllte Stoffdaten.
+- [Gefahrstoffschrank prüfen: Fristen, Prüfer, Checkliste](https://gefahrstoff-qr.de/wissen/gefahrstoffschrank-pruefen/): Sicherheitsschränke müssen regelmäßig geprüft werden. Eine feste gesetzliche Frist gibt es nicht: Der Arbeitgeber legt sie in der Gefährdungsbeurteilung fest.
 
 ## Rechtsgrundlagen (amtliche Quellen)
 
 - [§ 6 GefStoffV](https://www.gesetze-im-internet.de/gefstoffv_2010/__6.html): Informationsermittlung und Gefährdungsbeurteilung (Gefahrstoffverzeichnis: Abs. 12), Bundesministerium der Justiz, gesetze-im-internet.de
 - [§ 7 GefStoffV](https://www.gesetze-im-internet.de/gefstoffv_2010/__7.html): Grundpflichten (Substitution und Rangfolge der Schutzmaßnahmen), Bundesministerium der Justiz, gesetze-im-internet.de
 - [§ 14 GefStoffV](https://www.gesetze-im-internet.de/gefstoffv_2010/__14.html): Unterrichtung und Unterweisung der Beschäftigten, Bundesministerium der Justiz, gesetze-im-internet.de
+- [§ 14 BetrSichV](https://www.gesetze-im-internet.de/betrsichv_2015/__14.html): Prüfung von Arbeitsmitteln, Bundesministerium der Justiz, gesetze-im-internet.de
+- [§ 4 ArbStättV](https://www.gesetze-im-internet.de/arbst_ttv_2004/__4.html): Besondere Anforderungen an das Betreiben von Arbeitsstätten, Bundesministerium der Justiz, gesetze-im-internet.de
 - [TRGS 201](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-201): Einstufung und Kennzeichnung bei Tätigkeiten mit Gefahrstoffen, BAuA, Ausgabe Februar 2017
 - [TRGS 400](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-400): Gefährdungsbeurteilung für Tätigkeiten mit Gefahrstoffen, BAuA, Ausgabe Juli 2017
 - [TRGS 510](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-510): Lagerung von Gefahrstoffen in ortsbeweglichen Behältern, BAuA, Ausgabe Dezember 2020
+- [TRGS 526](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-526): Laboratorien, BAuA, Ausgabe Februar 2008
 - [TRGS 555](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-555): Betriebsanweisung und Information der Beschäftigten, BAuA, Ausgabe Februar 2017
 - [TRGS 600](https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-600): Substitution, BAuA, Ausgabe Juli 2020
 
