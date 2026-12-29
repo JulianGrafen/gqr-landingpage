@@ -144,8 +144,8 @@ const BANNED = [
   { id: 'vollautomatisch-aus', re: /vollautomatisch aus/i },
   {
     id: 'kostenlos',
-    // Ausnahmen: Anker #gratis-vorlage; „2 Monate gratis“ (Preis-Umschalter), bis die Umstellung auf „Jahrespreis“ live ist.
-    re: /(?<!2 Monate )\b(?:kostenlos|kostenfrei|gratis(?!-vorlage))/i,
+    // Ausnahme: Anker #gratis-vorlage.
+    re: /\b(?:kostenlos|kostenfrei|gratis(?!-vorlage))/i,
     hint: 'Use "Testzugang" / "ohne Kreditkarte"',
   },
   { id: '90-prozent-marketing', re: /\b90\s*%\s*(weniger|sparen|Reduktion|Genauigkeit)|spart aber 90\s*%/i },

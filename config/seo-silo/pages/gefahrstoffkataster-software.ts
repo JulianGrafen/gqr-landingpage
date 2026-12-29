@@ -89,6 +89,11 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  sources: ['gefstoffv-6', 'trgs-400', 'trgs-510', 'trgs-555'],
  faq: [
  {
+ question: 'Was ist Gefahrstoffkataster Software?',
+ answer:
+ 'Eine Anwendung, in der Gefahrstoffverzeichnis nach § 6 GefStoffV, Sicherheitsdatenblätter und Betriebsanweisungen nach TRGS 555 auf derselben Datenbasis liegen, statt in getrennten Excel-, Word- und PDF-Dateien. Chemikalienkataster Software meint in der Praxis dasselbe.',
+ },
+ {
  question: 'Was unterscheidet Gefahrstoffkataster-Software von Excel?',
  answer:
  'Excel erfasst Stoffe — es führt sie nicht. Keine Sicherheitsdatenblatt-Historie mit Revisionsverlauf-Historie, keine automatische CLP-Aktualisierung, keine TRGS-510-Prüfung, kein Nachweis der Datenherkunft beim Export. Software adressiert genau die Mängel, die bei BG-Kontrollen zu Beanstandungen führen: fehlende Aktualität, undokumentierte Änderungen, getrennte Ablage von Sicherheitsdatenblatt-PDF und Tabellenzeile.',

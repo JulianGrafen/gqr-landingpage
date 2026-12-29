@@ -34,7 +34,6 @@ const LEGACY_LENGTH_EXCEPTIONS = new Set<string>([
   'trgs-510-zusammenlagerungs-check/index.html',
   'wissen/gefahrstoffkataster-erstellen/index.html',
   'wissen/gefahrstoffkataster-erstellen-lassen/index.html',
-  'wissen/gefahrstoffkataster-software/index.html',
   'wissen/gefahrstoffkataster-was-muss-rein/index.html',
   'wissen/gefahrstoffverzeichnis-arztpraxis-muster/index.html',
 ]);

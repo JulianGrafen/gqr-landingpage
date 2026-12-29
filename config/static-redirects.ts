@@ -79,6 +79,13 @@ export const STATIC_REDIRECTS: readonly StaticRedirect[] = [
     label: 'Gefahrstoffverzeichnis Muster für Kfz-Werkstätten',
   },
 
+  // Zwei Seiten zu „Gefahrstoffkataster Software“ zusammengelegt (GSC-Auswertung 29.12.2026).
+  {
+    sourceFile: 'wissen/gefahrstoffkataster-software/index.html',
+    target: '/gefahrstoffkataster-software/',
+    label: 'Gefahrstoffkataster Software',
+  },
+
   // SiFa-Landingpage: Umlaut-URL → ASCII-URL.
   {
     sourceFile: `${SIFA_SELBSTSTAENDIG_LEGACY_DIR}/index.html`,
