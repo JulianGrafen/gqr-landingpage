@@ -24,7 +24,7 @@ export function resolveMarketingHomeHref(): string {
  * Startseite (statisches index.html): Head-Meta wird per `npm run sync:home` aus diesem Objekt
  * in den Marker AEO:HEAD_META geschrieben (lib/seo/render-static-head-meta.ts).
  * Ziel-Keywords (GSC 11/2026): gefahrstoff software, gefahrstoff app, gefahrstoffmanagement plattform,
- * gefahrstoffkataster software kostenlos.
+ * chemikalienkataster software.
  * Bewusst ohne feste Zeitversprechen („in 30 Sek.“), siehe scripts/validate-legal-copy.mjs.
  */
 export const HOME_SEO: SeoMetaInput = {
@@ -40,12 +40,12 @@ export const HOME_SEO: SeoMetaInput = {
 /** Speakable-Bereiche der statischen Marketing-Seiten (gleiches Hero-/FAQ-Markup wie index.html). */
 export const HOME_SPEAKABLE_SELECTORS = ['#heroHeadline', '.sds-hero__subtitle', '#faq summary'] as const;
 
-/** Lead-Magnet: Gratis Excel-Vorlage Download — siehe config/vorlage-landing.ts */
+/** Lead-Magnet: Excel-Vorlage Download — siehe config/vorlage-landing.ts */
 export const VORLAGE_DOWNLOAD_SEO = {
  path: '/gefahrstoffverzeichnis-excel-vorlage/',
- title: 'Excel-Vorlage Gefahrstoffverzeichnis: Gratis Download | GQR',
+ title: 'Excel-Vorlage Gefahrstoffverzeichnis: Download | GQR',
  description:
- 'Gratis Excel-Vorlage: Gefahrstoffverzeichnis für Audit & Gefährdungsbeurteilung. Pflichtfelder-orientiert · Download ohne Registrierung.',
+ 'Excel-Vorlage: Gefahrstoffverzeichnis für Audit & Gefährdungsbeurteilung. Pflichtfelder-orientiert · Download ohne Registrierung.',
 } as const;
 
 /** Expert-Landing Excel-Intent — Title 2 + Description 1 */
@@ -74,7 +74,7 @@ export const GSC_TARGET_KEYWORDS = [
  'gefahrstoffverzeichnis vorlage excel',
  'gefahrstoff app',
  'gefahrstoffverzeichnis excel',
- 'gefahrstoffkataster software kostenlos',
+ 'chemikalienkataster software',
  'gefahrstoffkataster erstellen lassen',
  'gefahrstoffkataster vorlage',
 ] as const;

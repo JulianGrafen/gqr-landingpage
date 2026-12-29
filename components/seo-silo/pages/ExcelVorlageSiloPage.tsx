@@ -69,12 +69,12 @@ export function ExcelVorlageSiloPage() {
  >
  <h3>Der pragmatische Einstieg: Wann Excel ausreicht</h3>
  <p>
- Lassen Sie uns realistisch bleiben: Wenn Ihr Betrieb lediglich 10 Standard-Reinigungsmittel verwaltet, brauchen Sie keine komplexe Software. Nutzen Sie unsere kostenlose XLSX-Vorlage. Sie liefert Ihnen die strukturierte Vorlage (Produktname, GHS-Kennzeichnung, Lagerklasse, Mengen, Verwendungsort), die Auditoren im ersten Schritt sehen wollen. Sie sparen sich die Formatierungsarbeit und haben ein solides Grundgerüst.
+ Lassen Sie uns realistisch bleiben: Wenn Ihr Betrieb lediglich 10 Standard-Reinigungsmittel verwaltet, brauchen Sie keine komplexe Software. Nutzen Sie unsere XLSX-Vorlage. Sie liefert Ihnen die strukturierte Vorlage (Produktname, GHS-Kennzeichnung, Lagerklasse, Mengen, Verwendungsort), die Auditoren im ersten Schritt sehen wollen. Sie sparen sich die Formatierungsarbeit und haben ein solides Grundgerüst.
  </p>
 
  <h3>Der Tipping-Point: Versteckte Personalkosten</h3>
  <p>
- Der faktische Nachteil der Vorlage ist der manuelle Wartungsaufwand. Excel ist nicht kostenlos. Wenn Ihre Sicherheitsfachkraft (bei einem Stundensatz von 60 € bis 80 €) wöchentlich mehrere Stunden damit verbringt, Hersteller-Websites nach Sicherheitsdatenblatt-Updates abzusuchen, PDF-Texte in Tabellen zu kopieren und Word-Betriebsanweisungen zu formatieren, übersteigen die Prozesskosten die Lizenzgebühren für ein automatisiertes SaaS-Tool um ein Vielfaches.
+ Der faktische Nachteil der Vorlage ist der manuelle Wartungsaufwand. Auch Excel verursacht Kosten. Wenn Ihre Sicherheitsfachkraft (bei einem Stundensatz von 60 € bis 80 €) wöchentlich mehrere Stunden damit verbringt, Hersteller-Websites nach Sicherheitsdatenblatt-Updates abzusuchen, PDF-Texte in Tabellen zu kopieren und Word-Betriebsanweisungen zu formatieren, übersteigen die Prozesskosten die Lizenzgebühren für ein automatisiertes SaaS-Tool um ein Vielfaches.
  </p>
 
  <h3>Die rationale Alternative: Digitales Gefahrstoffmanagement</h3>
@@ -87,7 +87,7 @@ export function ExcelVorlageSiloPage() {
  className="gqr-content-panel mt-10 scroll-mt-28"
  >
  <h3 className="text-lg font-bold text-gqr-text">
- Der erste Schritt: Gratis Excel-Vorlage jetzt sichern
+ Der erste Schritt: Excel-Vorlage herunterladen
  </h3>
  <p className="mt-2 text-sm text-gqr-muted">
  {EXCEL_VORLAGE_SILO_CONFIG.seo.description}

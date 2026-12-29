@@ -130,7 +130,7 @@ export function VorlageDownloadForm({
           disabled={state === 'submitting'}
           className="gqr-cta-primary gqr-cta-primary--lg shrink-0 cursor-pointer border-0 disabled:cursor-not-allowed disabled:opacity-70"
         >
-          {state === 'submitting' ? 'Wird gesendet…' : 'Jetzt gratis Vorlage sichern'}
+          {state === 'submitting' ? 'Wird gesendet…' : 'Excel-Vorlage herunterladen'}
         </button>
       </div>
       {state === 'error' && errorMessage && (

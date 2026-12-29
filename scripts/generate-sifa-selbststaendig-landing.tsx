@@ -89,7 +89,7 @@ html = html.replace(
  <div class="container cta-banner-inner">
  <h2>Testen Sie Ihren ersten Mandanten in Minuten.</h2>
  <p>Laden Sie ein Sicherheitsdatenblatt hoch, prüfen Sie den KI-gestützten Entwurf und entscheiden Sie selbst — ohne Verkaufsgespräch.</p>
- <a class="btn btn-primary btn-large" href="https://app.gefahrstoff-qr.de/register" title="SiFa-Tarif kostenlos testen">Jetzt kostenlos testen</a>
+ <a class="btn btn-primary btn-large" href="https://app.gefahrstoff-qr.de/register" title="SiFa-Tarif testen">Testzugang starten</a>
  <p class="mt-4 text-sm opacity-[0.78]">SiFa Multi-Mandant ab 189&nbsp;€/Monat · <a href="#preise" class="text-inherit underline">Preise ansehen</a></p>
  </div>
  </section>

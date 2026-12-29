@@ -8,9 +8,9 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  path: KATASTER_SOFTWARE_SILO_PATH,
  intent: 'software-buy',
  seo: {
- title: 'Gefahrstoffkataster Software kostenlos testen | GQR',
+ title: 'Gefahrstoffkataster Software: § 6, TRGS 510 & QR-Codes',
  description:
- 'Gefahrstoffkataster Software im Browser: KI-gestützter SDB-Import, Verzeichnis nach § 6 GefStoffV mit Versionsstand, TRGS 510 & QR-Codes. Kostenlos testen.',
+ 'Gefahrstoffkataster Software im Browser: KI-gestützter SDB-Import, Verzeichnis nach § 6 GefStoffV mit Versionsstand, TRGS 510 & QR-Codes. Jetzt testen.',
  ogImageAlt:
  'Cloud Gefahrstoffmanagement Software Gefahrstoff-QR — Dashboard mit Sicherheitsdatenblatt-Status und Compliance-KPIs',
  canonicalPath: KATASTER_SOFTWARE_SILO_PATH,
@@ -96,7 +96,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  {
  question: 'Lohnt sich GQR für kleine Betriebe mit unter 20 Stoffen?',
  answer:
- 'Abhängig von Update-Frequenz und Haftungsexposition. Auch kleine Betriebe mit wenigen, aber hochriskanten Stoffen profitieren von schnellem Sicherheitsdatenblatt-Import und QR-Notfallpass. Der kostenlose Einstieg erlaubt einen Realitätscheck ohne IT-Projekt — ob sich der Wechsel lohnt, sehen Sie am Aufwand für die nächste Sicherheitsdatenblatt-Runde.',
+ 'Abhängig von Update-Frequenz und Haftungsexposition. Auch kleine Betriebe mit wenigen, aber hochriskanten Stoffen profitieren von schnellem Sicherheitsdatenblatt-Import und QR-Notfallpass. Der Testzugang erlaubt einen Realitätscheck ohne IT-Projekt — ob sich der Wechsel lohnt, sehen Sie am Aufwand für die nächste Sicherheitsdatenblatt-Runde.',
  },
  {
  question: 'Wie unterstützt GQR die Gefährdungsbeurteilung nach TRGS 400?',
@@ -116,7 +116,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  {
  question: 'Was kostet Gefahrstoff-QR?',
  answer:
- 'Einstieg kostenlos für die ersten Stoffe ohne Kreditkarte. Professional-Pakete skalieren mit Nutzerzahl und Standorten — in der Regel deutlich unter dem Jahresaufwand einer SiFa für manuelle Excel- und Word-Pflege. Konkrete Preise finden Sie auf der Homepage unter Preise.',
+ 'Im Testzugang prüfen Sie bis zu 3 eigene Sicherheitsdatenblätter ohne Kreditkarte. Professional-Pakete skalieren mit Nutzerzahl und Standorten — in der Regel deutlich unter dem Jahresaufwand einer SiFa für manuelle Excel- und Word-Pflege. Konkrete Preise finden Sie auf der Homepage unter Preise.',
  },
  ],
  closingCta: {

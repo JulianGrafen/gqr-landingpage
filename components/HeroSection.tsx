@@ -251,7 +251,7 @@ export default function HeroSection() {
                 href="/pricing"
                 icon={<ChevronRight className="h-4 w-4" />}
               >
-                Kostenlos testen
+                Testzugang starten
               </CtaButton>
               <CtaButton
                 variant="secondary"

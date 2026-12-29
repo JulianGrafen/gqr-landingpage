@@ -34,7 +34,7 @@ export function BetriebsanweisungHubHero({ breadcrumbs, substanceCount }: Props)
           href="https://app.gefahrstoff-qr.de/register"
           className="gqr-cta-primary gqr-cta-primary--md inline-flex justify-center"
         >
-          Eigenes SDB kostenlos auslesen
+          Eigenes SDB auslesen
         </Link>
       </div>
       <p className="mt-3 text-xs text-[#8fa4c0]">{SLUG_HERO_PROOF_LINE}</p>

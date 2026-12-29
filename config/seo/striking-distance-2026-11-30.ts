@@ -59,7 +59,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_11_30: Partial<
     ],
     descriptionCandidates: [
       'Betriebsanweisung Klarspüler nach TRGS 555: Muster, SDB-Upload und Entwurf zur fachlichen Prüfung. Für Spültechnik und Hauswirtschaft. Livetest ohne Login.',
-      'TRGS-555-Muster Klarspüler: Lieferanten-SDB hochladen, Entwurf zur SiFa-Freigabe. Kostenloser Livetest.',
+      'TRGS-555-Muster Klarspüler: Lieferanten-SDB hochladen, Entwurf zur SiFa-Freigabe. Livetest ohne Login.',
     ],
     midPageCta: {
       headline: 'Klarspüler: Vorschau sehen, dann Ihr SDB-PDF testen',
@@ -75,7 +75,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_11_30: Partial<
     ],
     descriptionCandidates: [
       'Betriebsanweisung Mineralöl nach TRGS 555 mit Muster und SDB-Upload. Entwurf zur fachlichen Prüfung in Werkstatt und Industrie. Livetest ohne Login.',
-      'TRGS-555-Vorlage Mineralöl: SDB hochladen, Entwurf zur Freigabe durch SiFa. Kostenloser Livetest.',
+      'TRGS-555-Vorlage Mineralöl: SDB hochladen, Entwurf zur Freigabe durch SiFa. Livetest ohne Login.',
     ],
     midPageCta: {
       headline: 'Mineralöl: TRGS-555-Entwurf aus Ihrem Lieferanten-PDF',
@@ -91,7 +91,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_11_30: Partial<
     ],
     descriptionCandidates: [
       'Betriebsanweisung Bremsflüssigkeit nach TRGS 555: Muster, SDB-Upload und Entwurf zur fachlichen Prüfung für Kfz-Betriebe. Livetest ohne Login.',
-      'TRGS-555-Muster Bremsflüssigkeit: SDB hochladen, Entwurf zur SiFa-Freigabe. Kostenloser Livetest.',
+      'TRGS-555-Muster Bremsflüssigkeit: SDB hochladen, Entwurf zur SiFa-Freigabe. Livetest ohne Login.',
     ],
     midPageCta: {
       headline: 'Bremsflüssigkeit: Entwurf aus dem Hersteller-SDB',

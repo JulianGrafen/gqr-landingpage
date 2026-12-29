@@ -38,14 +38,14 @@ export const TURNKEY_AUDIT = {
     priceNote: 'netto einmalig · inkl. 12 Monate Software',
     capacityBadge: 'Nur 3 Onboarding-Slots pro Monat für persönliche 4-Augen-Prüfung',
     guarantee:
-      'Audit-Vorbereitung mit Nachbesserungszusage: Falls ein Prüfer der BG oder Gewerbeaufsicht formale Pflichtangaben nach § 6 GefStoffV im exportierten Verzeichnis bemängelt, passen wir die Struktur innerhalb von 24h kostenfrei an.',
+      'Audit-Vorbereitung mit Nachbesserungszusage: Falls ein Prüfer der BG oder Gewerbeaufsicht formale Pflichtangaben nach § 6 GefStoffV im exportierten Verzeichnis bemängelt, passen wir die Struktur innerhalb von 24h ohne Aufpreis an.',
   },
   cta: {
     label: 'Schlüsselfertiges Kataster anfragen (48h-Express)',
     href: 'mailto:info@gefahrstoff-qr.de?subject=Anfrage%20Schl%C3%BCsselfertiges%20Gefahrstoffkataster%20(2.900%20EUR)&body=Hallo%20Herr%20Gr%C3%A4fen,%0A%0Awir%20interessieren%20uns%20f%C3%BCr%20das%20schl%C3%BCsselfertige%20Gefahrstoffkataster-Paket%20(2.900%20%E2%82%AC%20netto).%0A%0AAktuelle%20Anzahl%20unserer%20Gefahrstoffe%20(ca.):%20%0ABranche%20/%20Unternehmen:%20%0ATelefonnummer%20f%C3%BCr%20kurze%20R%C3%BCcksprache:%20',
   },
   secondaryCta: {
-    label: 'Oder zuerst kostenlos mit 3 SDBs testen',
+    label: 'Oder zuerst mit 3 eigenen SDBs testen',
     href: APP_REGISTER_URL,
   },
   deepinfoPath: `/wissen/${TURNKEY_AUDIT_SLUG}/`,

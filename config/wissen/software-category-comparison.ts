@@ -122,7 +122,7 @@ export interface LongtailSection {
 
 export const SOFTWARE_LONGTAIL_SECTIONS: readonly LongtailSection[] = [
   {
-    id: 'kostenlos-testen',
+    id: 'software-testen',
     heading: `Gefahrstoffkataster Software testen (${freePlan.limits})`,
     body: 'Laden Sie bis zu 3 eigene Sicherheitsdatenblätter im Testzugang hoch und prüfen Sie die Entwürfe der Betriebsanweisungen direkt im Browser, ohne Kreditkarte. Exporte ohne Testkennzeichnung gibt es ab den KMU-Tarifen.',
     link: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL },

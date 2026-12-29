@@ -70,7 +70,7 @@ export const BETRIEBSANWEISUNG_STRIKING_OVERRIDES: Partial<
 export const KFZ_WERKSTATT_STRIKING = {
   title: 'Gefahrstoffverzeichnis Kfz-Werkstatt: Kataster & QR',
   description:
-    'Gefahrstoffverzeichnis Kfz-Werkstatt: SDB einlesen, Betriebsanweisungen und QR-Codes an Schrank und Hebebühne. Kostenlos testen, ohne Excel.',
+    'Gefahrstoffverzeichnis Kfz-Werkstatt: SDB einlesen, Betriebsanweisungen und QR-Codes an Schrank und Hebebühne. Ohne Kreditkarte testen.',
 } as const;
 
 export const WISSEN_KFZ_MUSTER_STRIKING = {
