@@ -24,7 +24,7 @@ export const BA_DRAFT_LEAD_COPY = {
   accountHint:
     'Abschnitte 4 bis 6 (Gefahrfall, Erste Hilfe, Entsorgung) und den Notfall-QR-Code vervollständigen Sie im Testzugang.',
   accountCta: 'Testzugang starten & BA vervollständigen',
-  privacyPrefix: 'Mit dem Download erhalten Sie gelegentlich Praxistipps zum Gefahrstoffmanagement. Abmeldung jederzeit.',
+  privacyPrefix: 'Wir speichern Ihre E-Mail-Adresse nur zu dieser Anforderung und senden Ihnen keine Werbung.',
   privacyLinkLabel: 'Datenschutz',
   privacyHref: '/datenschutz/',
 } as const;

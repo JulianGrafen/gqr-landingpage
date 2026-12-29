@@ -137,8 +137,7 @@ export function VorlageDownloadForm({
         <p className="mt-2 text-sm text-red-400" role="alert">{errorMessage}</p>
       )}
       <p className={`mt-4 text-xs leading-relaxed ${hintCls}`}>
-        Mit dem Download erhältst du die Vorlage und gelegentlich praxisnahe Tipps zum
-        Gefahrstoffmanagement. Abmeldung jederzeit.{' '}
+        Wir speichern deine E-Mail-Adresse nur zu dieser Anforderung und senden dir keine Werbung.{' '}
         <a href="/datenschutz/" className={linkCls}>Datenschutz</a>
       </p>
     </form>
