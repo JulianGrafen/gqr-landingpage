@@ -1,9 +1,8 @@
 /**
- * Schlankes, anonymes Funnel-Tracking (ohne Cookies, ohne personenbezogene Daten).
+ * Anonyme Zählung ohne Cookies, ohne Browser-Speicher und ohne Kennung.
  *
- * - `session_id`: zufällige ID pro Browser-Tab-Session (`sessionStorage`)
- * - `device_type`: `mobile` (< md, 768 px) oder `desktop`
- * - Versand non-blocking per `fetch(..., { keepalive: true })`; Fehler werden verworfen.
+ * Die App erhöht je Meldung nur eine Tagessumme (Ereignis, Seitentyp, Geräteart).
+ * `text/plain` vermeidet den CORS-Preflight, damit Klicks beim Seitenwechsel nicht verloren gehen.
  */
 import { APP_PUBLIC_API } from '@/config/app-endpoints';
 
@@ -11,92 +10,71 @@ export type FunnelEventName =
   | 'landing_view'
   | 'dropzone_interaction'
   | 'overlay_cta_click'
-  | 'mobile_lead_submitted'
   | 'ba_draft_lead_submitted'
-  /** CTA-Klick in statischen Blog-Artikeln; `meta.cta_location` / `meta.cta_target`. */
+  /** CTA-Klick in Blog-Artikeln und auf Wissensseiten. */
   | 'article_cta_click'
-  /** Video-Landingpage `/sifa-einblick/` (erstes Abspielen, Kapitel-Sprung, CTA-Klick). */
+  /** Video-Landingpage `/sifa-einblick/`. */
   | 'sifa_video_play'
   | 'sifa_video_chapter_click'
-  | 'sifa_video_cta_click';
+  | 'sifa_video_cta_click'
+  /** Klick auf einen Link zur Registrierung, auf allen Seiten. */
+  | 'register_click';
 
-export type FunnelEventMeta = Record<string, string | number | boolean | null>;
+type DeviceType = 'mobile' | 'desktop';
 
-export type DeviceType = 'mobile' | 'desktop';
-
-export type FunnelEventPayload = {
+type FunnelEventPayload = {
   event: FunnelEventName;
-  session_id: string;
-  device_type: DeviceType;
   page_path: string;
-  occurred_at: string;
-  meta?: FunnelEventMeta;
+  device_type: DeviceType;
+  internal: boolean;
 };
 
-const SESSION_STORAGE_KEY = 'gqr_funnel_session_id';
-/** Tailwind `md` (768 px): darunter gilt das Gerät als mobil. */
-export const MOBILE_MAX_WIDTH_PX = 767;
-
-let memorySessionId: string | null = null;
-let lastLandingViewPath: string | null = null;
-
-function createSessionId(): string {
-  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') return crypto.randomUUID();
-  return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
-}
-
-export function getFunnelSessionId(): string {
-  try {
-    const existing = window.sessionStorage.getItem(SESSION_STORAGE_KEY);
-    if (existing) return existing;
-    const created = createSessionId();
-    window.sessionStorage.setItem(SESSION_STORAGE_KEY, created);
-    return created;
-  } catch {
-    // sessionStorage gesperrt (z. B. Privatmodus): ID nur für diese Seite.
-    memorySessionId ??= createSessionId();
-    return memorySessionId;
+declare global {
+  interface Window {
+    /** Zuletzt gezählter Pfad; gemeinsam für alle Bundles einer Seite, nur im Arbeitsspeicher. */
+    __gqrCountedViewPath?: string;
   }
 }
 
-export function getDeviceType(): DeviceType {
-  if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return 'desktop';
-  return window.matchMedia(`(max-width: ${MOBILE_MAX_WIDTH_PX}px)`).matches ? 'mobile' : 'desktop';
+/** Tailwind `md` (768 px): darunter gilt das Gerät als mobil. */
+const MOBILE_QUERY = '(max-width: 767px)';
+
+/** `?intern=1` markiert eigene Testaufrufe; sie werden getrennt gezählt. */
+export const INTERNAL_VISIT_PARAM = 'intern';
+export const INTERNAL_VISIT_VALUE = '1';
+
+export function isInternalVisit(): boolean {
+  return new URLSearchParams(window.location.search).get(INTERNAL_VISIT_PARAM) === INTERNAL_VISIT_VALUE;
 }
 
-export function trackFunnelEvent(event: FunnelEventName, meta?: FunnelEventMeta): void {
+export function trackFunnelEvent(event: FunnelEventName): void {
   if (typeof window === 'undefined' || typeof fetch !== 'function') return;
 
   const payload: FunnelEventPayload = {
     event,
-    session_id: getFunnelSessionId(),
-    device_type: getDeviceType(),
     page_path: window.location.pathname,
-    occurred_at: new Date().toISOString(),
-    ...(meta ? { meta } : {}),
+    device_type: window.matchMedia(MOBILE_QUERY).matches ? 'mobile' : 'desktop',
+    internal: isInternalVisit(),
   };
 
   try {
     void fetch(APP_PUBLIC_API.funnelEvents, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'text/plain' },
       body: JSON.stringify(payload),
       keepalive: true,
       credentials: 'omit',
     }).catch(() => undefined);
   } catch {
-    // Tracking darf den Funnel nie blockieren.
+    // Die Zählung darf die Seite nie blockieren.
   }
 }
 
-/**
- * Genau einmal pro Seitenaufruf: mehrere Dropzone-Mounts auf einer statischen Seite teilen sich
- * das Modul; bei Next-Client-Navigation zählt jeder neue Pfad als eigener Aufruf.
- */
+/** Genau einmal pro Seitenaufruf, auch wenn mehrere Bundles auf der Seite laufen. */
 export function trackLandingViewOnce(): void {
   if (typeof window === 'undefined') return;
   const path = window.location.pathname;
-  if (lastLandingViewPath === path) return;
-  lastLandingViewPath = path;
+  if (window.__gqrCountedViewPath === path) return;
+  window.__gqrCountedViewPath = path;
   trackFunnelEvent('landing_view');
 }

@@ -40,7 +40,6 @@ function HeroBaUnlockCta({ previewToken, draftToken }: { previewToken: string | 
     utmMedium: 'hero',
     utmCampaign: 'sdb-live-preview',
     utmContent: 'hero-ba-vorschau',
-    placement: 'hero-ba-overlay',
   });
 
   return (

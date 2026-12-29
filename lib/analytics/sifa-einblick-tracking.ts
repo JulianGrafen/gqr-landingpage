@@ -1,22 +1,14 @@
-/**
- * Anonyme Funnel-Events der Video-Landingpage `/sifa-einblick/`.
- * Nutzt ausschließlich `trackFunnelEvent` (Session-ID im sessionStorage, keine Cookies,
- * keine personenbezogenen Daten, keine Drittanbieter-Skripte).
- */
-import type { SifaCtaLocation } from '@/config/sifa-einblick';
+/** Anonyme Zählung der Video-Landingpage `/sifa-einblick/` (nur Tagessummen, siehe `funnel.ts`). */
 import { trackFunnelEvent } from './funnel';
 
-export function trackSifaVideoPlay(positionSeconds: number): void {
-  trackFunnelEvent('sifa_video_play', { position_seconds: Math.round(positionSeconds) });
+export function trackSifaVideoPlay(): void {
+  trackFunnelEvent('sifa_video_play');
 }
 
-export function trackSifaVideoChapterClick(startSeconds: number, chapterLabel: string): void {
-  trackFunnelEvent('sifa_video_chapter_click', {
-    chapter_start_seconds: startSeconds,
-    chapter_label: chapterLabel,
-  });
+export function trackSifaVideoChapterClick(): void {
+  trackFunnelEvent('sifa_video_chapter_click');
 }
 
-export function trackSifaVideoCtaClick(location: SifaCtaLocation, target: string): void {
-  trackFunnelEvent('sifa_video_cta_click', { cta_location: location, cta_target: target });
+export function trackSifaVideoCtaClick(): void {
+  trackFunnelEvent('sifa_video_cta_click');
 }

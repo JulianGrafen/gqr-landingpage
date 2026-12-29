@@ -1,6 +1,7 @@
 import { createRoot } from 'react-dom/client';
 import { SdbLivePreviewDropzone } from '../components/sdb-preview/SdbLivePreviewDropzone';
 import { trackLandingViewOnce } from '../lib/analytics/funnel';
+import { bindRegisterLinks } from '../lib/analytics/register-link-source';
 import { triggerHeroQuickExample } from '../lib/sdb-preview/trigger-hero-quick-example';
 import type { SdbPreviewExampleId } from '../lib/sdb-preview/api-contract';
 
@@ -23,6 +24,7 @@ function bindHeroQuickExampleButtons() {
 
 function mountSdbLivePreview() {
   trackLandingViewOnce();
+  bindRegisterLinks();
   bindHeroQuickExampleButtons();
   document.querySelectorAll<HTMLElement>('[data-sdb-live-preview]').forEach((el) => {
     if (el.dataset.sdbLivePreviewMounted === 'true') return;

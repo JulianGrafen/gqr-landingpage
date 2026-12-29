@@ -18,9 +18,7 @@ export const APP_URL = resolveAppUrl();
 export const APP_PUBLIC_API = {
   /** Übergabe eines geprüften Stoffs in den späteren Account (`?draft={token}`). */
   drafts: `${APP_URL}/api/public/drafts`,
-  /** Muster-BA & Desktop-Link per E-Mail (mobiler Fallback). */
-  mobileLead: `${APP_URL}/api/public/mobile-lead`,
-  /** Anonyme Funnel-Events (Session-ID, Gerätetyp). */
+  /** Anonyme Tageszähler (Ereignis, Seitentyp, Gerätetyp). */
   funnelEvents: `${APP_URL}/api/public/funnel-events`,
 } as const;
 

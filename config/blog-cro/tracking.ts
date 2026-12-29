@@ -9,4 +9,4 @@ export const ARTICLE_CTA_DATA_ATTRIBUTES = {
 } as const;
 
 /** Bundle-Pfad; einmal pro Artikel vor `</body>` einbinden. */
-export const ARTICLE_CTA_TRACKING_SCRIPT_SRC = '/scripts/article-cta-tracking.js';
+export const ARTICLE_CTA_TRACKING_SCRIPT_SRC = '/scripts/article-cta-tracking.js?v=2';

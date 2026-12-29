@@ -36,7 +36,7 @@ export function SifaVideoPlayer({ video, chapters, chaptersAriaLabel }: SifaVide
   const handlePlay = useCallback(() => {
     if (hasTrackedPlay.current) return;
     hasTrackedPlay.current = true;
-    trackSifaVideoPlay(videoRef.current?.currentTime ?? 0);
+    trackSifaVideoPlay();
   }, []);
 
   const handleTimeUpdate = useCallback(() => {
@@ -49,7 +49,7 @@ export function SifaVideoPlayer({ video, chapters, chaptersAriaLabel }: SifaVide
   const handleChapterSelect = useCallback((chapter: VideoChapter) => {
     const element = videoRef.current;
     if (!element) return;
-    trackSifaVideoChapterClick(chapter.startSeconds, chapter.label);
+    trackSifaVideoChapterClick();
     element.currentTime = chapter.startSeconds;
     setActiveChapterStart(chapter.startSeconds);
     // Autoplay-Sperren (z. B. iOS Low Power) still ignorieren: Nutzer kann manuell starten.

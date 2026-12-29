@@ -12,6 +12,7 @@ await esbuild.build({
   platform: 'browser',
   target: ['es2020'],
   absWorkingDir: process.cwd(),
+  alias: { '@': process.cwd() },
   define: {
     'process.env.NODE_ENV': '"production"',
     'process.env.NEXT_PUBLIC_APP_URL': JSON.stringify(process.env.NEXT_PUBLIC_APP_URL ?? ''),

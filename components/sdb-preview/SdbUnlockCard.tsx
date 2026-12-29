@@ -27,7 +27,6 @@ export function SdbUnlockCard({
     previewToken,
     draftToken,
     fallbackHref: '#',
-    placement: `unlock-card-${placement}`,
   });
   const isStatic = variant === 'static';
   const framed = placement === 'overlay';

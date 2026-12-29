@@ -15,7 +15,7 @@ export function SifaCtaLink({ cta, className }: SifaCtaLinkProps) {
       href={cta.href}
       className={className}
       data-cta-location={cta.location}
-      onClick={() => trackSifaVideoCtaClick(cta.location, cta.href)}
+      onClick={() => trackSifaVideoCtaClick()}
     >
       {cta.label}
     </a>

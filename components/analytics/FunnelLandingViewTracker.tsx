@@ -3,10 +3,13 @@
 import { usePathname } from 'next/navigation';
 import { useEffect } from 'react';
 import { trackLandingViewOnce } from '@/lib/analytics/funnel';
+import { bindRegisterLinks } from '@/lib/analytics/register-link-source';
 
-/** Sendet `landing_view` für jede Next-Route (einmal pro Pfad). Rendert nichts. */
+/** Zählt jede Next-Route einmal pro Pfad und bindet die Registrierungslinks. Rendert nichts. */
 export function FunnelLandingViewTracker() {
   const pathname = usePathname();
+
+  useEffect(() => bindRegisterLinks(), []);
 
   useEffect(() => {
     trackLandingViewOnce();

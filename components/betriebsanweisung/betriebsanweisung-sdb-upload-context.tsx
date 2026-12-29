@@ -51,7 +51,6 @@ export function BetriebsanweisungSdbUploadProvider({ children, slug, cluster, fa
   const { href: unlockHref, onClick: handOffToRegistration } = useRegisterCta({
     previewToken: transferableToken,
     draftToken,
-    placement: 'ba-live-preview',
     fallbackHref: fallbackRegisterUrl,
     returnTo: buildBetriebsanweisungPath(slug),
     utmSource: 'landing',
