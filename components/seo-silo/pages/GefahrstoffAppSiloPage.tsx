@@ -21,11 +21,11 @@ export function GefahrstoffAppSiloPage() {
  hero={GEFAHrstoff_APP_SILO_CONFIG.hero}
  imageVariant="portrait"
  image={{
- src: '/images/app-gefahrstoff-detail-mobile.jpg',
- webpSrc: '/images/app-gefahrstoff-detail-mobile.webp',
- alt: 'Gefahrstoff App: mobile Ansicht mit GHS-Piktogrammen, P-Sätzen und Notfall-Buttons',
- width: 390,
- height: 844,
+ src: '/images/notfallansicht-ethanol-mobile.jpg',
+ webpSrc: '/images/notfallansicht-ethanol-mobile.webp',
+ alt: 'Notfallansicht für Ethanol nach dem QR-Scan: Signalwort, Piktogramm, Erste Hilfe, Tasten für Notruf und Giftnotruf',
+ width: 590,
+ height: 975,
  }}
  />
  }
@@ -60,13 +60,13 @@ export function GefahrstoffAppSiloPage() {
 
  <LandingSplitMediaSection
  id="qr-scan-demo"
- eyebrow="Ad-hoc Informationsbeschaffung"
- title="Im Ernstfall entscheidet die Reaktionszeit, nicht die Ablage im Büro"
- lead="Ein Gefahrstoffaustritt wartet nicht, bis das richtige Sicherheitsdatenblatt auf dem Firmenserver gefunden ist. Der Scan am Gebinde liefert Ersthelfern direkt die Hinweise aus dem freigegebenen Datensatz – ohne Barriere, direkt am Gefahrenherd."
+ eyebrow="So läuft der Scan ab"
+ title="Vom Gebinde zur Ersten Hilfe, ohne Umweg über das Büro"
+ lead="Jemand bekommt einen Spritzer ins Auge. Wer daneben steht, scannt den Code am Kanister und liest, was zu tun ist."
  bullets={[
- 'Scan an Regalen, IBC-Containern oder Werkstattwagen',
- 'Direkter Zugriff auf Erste-Hilfe-Maßnahmen (Sicherheitsdatenblatt Abschnitt 4) ohne Login',
- 'Aktualität durch Echtzeit-Synchronisation mit dem Hauptkataster',
+ 'QR-Code an Kanister, Fass, Regal oder Werkstattwagen',
+ 'Erste-Hilfe-Maßnahmen aus Abschnitt 4 des Sicherheitsdatenblatts, ohne Login',
+ 'Die Ansicht zeigt immer den Stand, der im Verzeichnis hinterlegt ist',
  ]}
  media={{
  kind: 'video',
@@ -79,26 +79,26 @@ export function GefahrstoffAppSiloPage() {
  mediaVariant="portrait"
  reverse
  cta={{
- label: 'QR-Notfall-Workflow testen',
+ label: 'Testzugang starten',
  href: 'https://app.gefahrstoff-qr.de/register',
  external: true,
  }}
  />
 
  <LandingProseSection
- id="regulatorik-haftung"
- eyebrow="Compliance nach TRGS 400 & § 6 GefStoffV"
- title="Die Illusion der digitalen Ablage: Warum Server-Sicherheitsdatenblätter rechtlich oft wertlos sind"
- intro="Arbeitsschutzinformationen müssen am Arbeitsplatz wirksam sein. Ein PDF im Intranet nützt dem Mechaniker an der Hebebühne nichts, wenn er mit einem ätzenden Stoff in Kontakt kommt."
+ id="zugang-am-arbeitsplatz"
+ eyebrow="§ 14 GefStoffV und TRGS 555"
+ title="Was beim Zugang am Arbeitsplatz gilt"
+ intro="Die Gefahrstoffverordnung schreibt keine App vor. Sie verlangt, dass Beschäftigte an die Informationen kommen, die sie für ihre Arbeit brauchen."
  >
  <p>
- Der Gesetzgeber ist eindeutig: <strong>§ 6 der Gefahrstoffverordnung (GefStoffV)</strong> verpflichtet den Arbeitgeber zur aktiven Bereitstellung von Gefahrstoffinformationen. Die <strong>TRGS 400</strong> präzisiert diesen Anspruch: Unterweisung und Information müssen für die Beschäftigten verständlich und vor allem am jeweiligen Arbeitsplatz jederzeit zugänglich sein. Ein zentrales Netzlaufwerk erfüllt diese Anforderung in der Praxis dezentraler Teams nicht.
+ <strong>Betriebsanweisung:</strong> Sie muss schriftlich vorliegen, verständlich sein und den Beschäftigten zugänglich gemacht werden (§ 14 Absatz 1 GefStoffV). TRGS 555 nennt dafür eine geeignete Stelle an der Arbeitsstätte, möglichst in Arbeitsplatznähe. Ändern sich die Arbeitsbedingungen maßgeblich, muss sie aktualisiert werden.
  </p>
  <p>
- Der Versuch, dieses Problem mit Papierausdrucken zu lösen, führt unweigerlich in eine Haftungsfalle. Papier veraltet stillschweigend. Durch Lieferantenwechsel, Rezepturanpassungen oder die <strong>neuen CLP-Gefahrenklassen</strong> ändern sich Gefahrenklassen und Schutzmaßnahmen kontinuierlich. Der laminierte Ausdruck am Regal zeigt alte, teils gefährliche P-Sätze, während die Sicherheitsfachkraft (SiFa) die neue Sicherheitsdatenblatt-Version längst im Büro abgelegt hat. Bei BG-Kontrollen oder nach Arbeitsunfällen wird genau diese Diskrepanz geprüft.
+ <strong>Sicherheitsdatenblatt:</strong> Beschäftigte brauchen Zugang zu den Datenblättern der Stoffe, mit denen sie arbeiten. Das ist in Papierform oder digital möglich (TRGS 555 Nummer 4). Erklären Sie in der Unterweisung, wie der Zugang funktioniert.
  </p>
  <p>
- <strong>Der First-Responder-Faktor:</strong> Ersthelfer benötigen im Notfall sofortige, unmissverständliche Anweisungen. Wer in einer Stresssituation erst Vorgesetzte anrufen oder in Leitz-Ordnern blättern muss, verliert wertvolle Zeit. Ein QR-Code-basierter Ansatz schließt diese Lücke, indem er die tagesaktuellen Notfallmaßnahmen physisch an das Gebinde bindet – ohne den administrativen Overhead einer parallelen Papierpflege.
+ <strong>Unterweisung:</strong> Sie bleibt mündlich, findet vor Aufnahme der Beschäftigung und danach mindestens jährlich statt und wird von den Unterwiesenen unterschrieben (§ 14 Absatz 2 GefStoffV). Der QR-Code ersetzt sie nicht.
  </p>
  </LandingProseSection>
 
@@ -106,8 +106,8 @@ export function GefahrstoffAppSiloPage() {
  <ManualVsGqrComparison
  targetAudience={GEFAHrstoff_APP_COMPARISON.targetAudience}
  comparison={{
- leftColumnTitle: 'Klassischer Ordner / Papier am Lager',
- rightColumnTitle: 'Gefahrstoff-QR (Mobile Ansicht)',
+ leftColumnTitle: 'Ordner und Ausdruck',
+ rightColumnTitle: 'Gefahrstoff-QR am Smartphone',
  rows: [...GEFAHrstoff_APP_COMPARISON.rows],
  }}
  />
@@ -115,35 +115,33 @@ export function GefahrstoffAppSiloPage() {
 
  <LandingProseSection
  id="einsatzszenarien"
- eyebrow="Praxisanwendung"
- title="Werkstatt, Baustelle, Produktion: Eine Architektur für jeden Einsatzort"
+ eyebrow="Aus der Praxis"
+ title="Wo sich der QR-Code am Gebinde lohnt"
  variant="raised"
  >
- <h3>Baustellen und temporäre Arbeitsplätze</h3>
  <p>
- Auf Baustellen fehlt oft die grundlegende IT-Infrastruktur für klassische Softwarelösungen. Gefahrstoffe wandern mit den Subunternehmern und Teams. QR-Labels, die direkt auf die Behälter geklebt werden, lösen die Ortsbindung auf. Die SiFa pflegt die Daten zentral und mit Revisionsverlauf im Kataster; die Teams vor Ort scannen das Gebinde mit jedem handelsüblichen Smartphone, ohne dicke Excel-Mappen mitschleppen zu müssen.
+ <strong>Werkstatt:</strong> Bremsenreiniger, Kühlschmierstoff und Lack stehen direkt am Arbeitsplatz. Ausdrucke werden dort schnell ölig oder verschwinden. Ein Etikett am Gebinde bleibt, wo es gebraucht wird.
  </p>
-
- <h3>Produktion und Werkstätten</h3>
  <p>
- Im Umgang mit Schmierstoffen, Industriereinigern oder Lacken ist die Unfallwahrscheinlichkeit hoch. Eine verschmutzte Arbeitsumgebung zerstört Papierdokumente schnell. Die mobile Ansicht liefert hier nicht nur Erste-Hilfe-Maßnahmen, sondern auch den freigegebenen <strong>Betriebsanweisungs-Entwurf nach § 14 GefStoffV</strong>. Das reduziert das Risiko, dass Mitarbeiter nach veralteten Word-Dokumenten arbeiten, die seit dem letzten Sicherheitsdatenblatt-Update nicht mehr manuell ausgetauscht wurden.
+ <strong>Baustelle:</strong> Gebinde wandern zwischen Containern und Kolonnen. Der Code wandert mit. Prüfen Sie vorher, ob vor Ort Internetempfang besteht.
  </p>
-
- <h3>Das Fundament: Verknüpfung zum digitalen Kataster</h3>
  <p>
- Die mobile App-Ansicht ist keine isolierte Insellösung. Sie ist das Frontend für das zentrale{' '}
+ <strong>Lager:</strong> Für die Frage, was neben wem stehen darf, reicht der Scan allein nicht. Dafür gibt es im Verzeichnis die Prüfung der Zusammenlagerung und auf der Website den{' '}
+ <Link href="/trgs-510-zusammenlagerungs-check/" className="gqr-link">
+ Check nach TRGS 510
+ </Link>
+ .
+ </p>
+ <p>
+ Grundlage für alle QR-Codes ist das{' '}
  <Link href="/gefahrstoffkataster-software/" className="gqr-link">
  Gefahrstoffkataster
  </Link>
- . Jede Änderung, die durch den KI-gestützten Sicherheitsdatenblatt-Import vorgenommen wird, synchronisiert sich in Echtzeit auf alle QR-Codes. Dies ermöglicht zudem einen strukturierten{' '}
- <Link href="/trgs-510-zusammenlagerungs-check/" className="gqr-link">
- TRGS-510-Check
- </Link>
- . Für Unternehmen, die den ersten Schritt aus der Zettelwirtschaft machen wollen, bietet unsere{' '}
+ . Wer noch keines hat, kann mit der{' '}
  <Link href="/gefahrstoffverzeichnis-excel-vorlage/" className="gqr-link">
  Excel-Vorlage
  </Link>{' '}
- einen Einstieg – der Wechsel zum mobilen QR-System ist danach das logische Upgrade zur besserer Nachweisführung.
+ anfangen und später umsteigen.
  </p>
  </LandingProseSection>
  </LandingPageWrapper>
