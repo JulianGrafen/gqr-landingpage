@@ -1349,7 +1349,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  heroSecondaryLinks: [
  { label: 'Startseite', href: '/' },
  { label: 'TRGS-510-Checker', href: '/trgs-510-zusammenlagerungs-check/' },
- { label: 'Gefahrstoffmanagement Software', href: '/wissen/gefahrstoffmanagement-software/' },
+ { label: 'Software im Vergleich', href: '/wissen/gefahrstoffmanagement-software/' },
  ],
  heroLeadParagraphs: [
  'Sie betreuen mehrere Kundenbetriebe mit Gefahrstoffverzeichnis, Betriebsanweisungen und Freigaben nach § 14 GefStoffV. Statt verstreuter Excel-Dateien und Sicherheitsdatenblätter per E-Mail bündelt Gefahrstoff-QR Mandanten, Werke und Tätigkeiten getrennt in einem Zugang.',

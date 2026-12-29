@@ -55,8 +55,8 @@ export interface HeroCtaRow {
 export const HOME_HERO_H1_UNBROKEN_COMPOUND = 'Gefahrstoffmanagement';
 
 export const HOME_HERO = {
-  eyebrow: 'Gefahrstoffmanagement-Software für KMU, Träger & SiFas',
-  headline: `${HOME_HERO_H1_UNBROKEN_COMPOUND} ohne Excel-Pflege`,
+  eyebrow: 'Digitales Chemikalienkataster für KMU, Träger & SiFas',
+  headline: `${HOME_HERO_H1_UNBROKEN_COMPOUND} Software ohne Excel-Pflege`,
   headlineAccent: 'und Audit-Hektik.',
   subheadlineParagraphs: [
     'Sicherheitsdatenblatt hochladen, KI-gestützten Entwurf für Verzeichnis und Betriebsanweisung prüfen, freigeben.',

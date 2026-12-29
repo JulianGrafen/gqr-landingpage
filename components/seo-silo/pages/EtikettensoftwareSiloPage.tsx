@@ -9,6 +9,7 @@ import {
   ETIKETTEN_FORMATS,
   ETIKETTEN_INTENT_CARDS,
   ETIKETTEN_PROBLEMS,
+  ETIKETTEN_SCOPE,
   ETIKETTEN_SILO_CONFIG,
 } from '@/config/seo-silo/pages/etikettensoftware-gefahrstoffe';
 
@@ -26,6 +27,36 @@ export function EtikettensoftwareSiloPage() {
       </section>
 
       <StrikingDistanceMidPageCta copy={ETIKETTEN_STRIKING_2026_12_28.midPageCta} variant="wissen" />
+
+      <LandingProseSection
+        id={ETIKETTEN_SCOPE.id}
+        eyebrow={ETIKETTEN_SCOPE.eyebrow}
+        title={ETIKETTEN_SCOPE.title}
+        intro={ETIKETTEN_SCOPE.intro}
+        variant="raised"
+      >
+        <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0" tabIndex={0} role="region" aria-label={ETIKETTEN_SCOPE.caption}>
+          <table className="w-full min-w-[36rem] border-collapse text-left text-[#c8d4e6]">
+            <caption className="sr-only">{ETIKETTEN_SCOPE.caption}</caption>
+            <thead className="bg-[#162340] text-[#f0f6ff]">
+              <tr>
+                {ETIKETTEN_SCOPE.columns.map((column) => (
+                  <th key={column} scope="col" className={`${CELL} font-bold`}>{column}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {ETIKETTEN_SCOPE.rows.map((row) => (
+                <tr key={row.criterion}>
+                  <th scope="row" className={`${CELL} font-semibold text-[#f0f6ff]`}>{row.criterion}</th>
+                  <td className={CELL}>{row.internal}</td>
+                  <td className={CELL}>{row.supply}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </LandingProseSection>
 
       <LandingProseSection
         id={ETIKETTEN_PROBLEMS.id}

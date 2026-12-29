@@ -14,9 +14,9 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
   path: ETIKETTEN_SILO_PATH,
   intent: 'labeling',
   seo: {
-    title: 'Etikettensoftware Gefahrstoffe: TRGS-201-Etiketten aus dem SDB',
+    title: 'Gefahrstoffkennzeichnung Software: GHS-Etiketten aus SDB',
     description:
-      'Etikettensoftware für Gefahrstoffe: GHS-Etiketten für Umfüllgebinde nach TRGS 201 KI-gestützt aus dem SDB, mit QR-Code. Livetest auf der Startseite.',
+      'Software für Gefahrstoffkennzeichnung im Betrieb: GHS-Etiketten nach TRGS 201 aus dem Lieferanten-SDB, drei Formate, QR-Code. Im Browser testen.',
     ogImageAlt: 'Etikettensoftware Gefahrstoffe: GHS-Etikett nach TRGS 201 mit QR-Code aus Gefahrstoff-QR',
     canonicalPath: ETIKETTEN_SILO_PATH,
   },
@@ -26,11 +26,11 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
   ],
   hero: {
     eyebrow: 'Etikettensoftware für Gefahrstoffe · CLP-Verordnung · TRGS 201',
-    h1: 'Etikettensoftware für Gefahrstoffe: Etiketten aus dem Sicherheitsdatenblatt statt aus Word-Vorlagen',
+    h1: 'Software zur Kennzeichnung von Gefahrstoffen: GHS-Etiketten aus dem SDB',
     lead:
       'Wer Reiniger in Sprühflaschen umfüllt oder Lösemittel in Laborflaschen abfüllt, muss das neue Gebinde kennzeichnen. Gefahrstoff-QR übernimmt Signalwort, GHS-Piktogramme sowie H- und P-Sätze aus dem Sicherheitsdatenblatt des Lieferanten und erstellt daraus ein druckfertiges Etikett nach TRGS 201, mit QR-Code zur Notfallansicht.',
     proofLine:
-      'TarifVorschau ohne Kreditkarte, bis zu 3 SDB-Uploads. Dauerhaft aktive QR-Codes ab KMU Basis.',
+      'Testzugang ohne Kreditkarte, bis zu 3 SDB-Uploads. Dauerhaft aktive QR-Codes ab KMU Basis.',
     primaryCta: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL, external: true },
     secondaryCta: { label: 'Für externe SiFas', href: '#fuer-sifas', external: false },
     trustBullets: [
@@ -85,6 +85,11 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
   sources: ['trgs-201', 'gefstoffv-14'],
   faq: [
     {
+      question: 'Welche Software eignet sich für die Gefahrstoffkennzeichnung im Betrieb?',
+      answer:
+        'Das hängt davon ab, wer das Gebinde erhält. Für die innerbetriebliche Kennzeichnung nach TRGS 201, zum Beispiel an Sprühflaschen und Umfüllgebinden, genügt eine Software, die Signalwort, Piktogramme sowie H- und P-Sätze aus dem Sicherheitsdatenblatt des Lieferanten übernimmt. So arbeitet Gefahrstoff-QR. Wer eigene Gemische einstuft und verkauft, braucht zusätzlich eine Einstufungssoftware für Hersteller.',
+    },
+    {
       question: 'Welche Etikettensoftware eignet sich für Gefahrstoffe im Betrieb?',
       answer:
         'Für Betriebe eignet sich eine Etikettensoftware, die Gefahrstoffetiketten direkt aus dem Sicherheitsdatenblatt erzeugt statt aus Freitext. Gefahrstoff-QR liest Signalwort, GHS-Piktogramme sowie H- und P-Sätze KI-gestützt aus dem SDB aus und erstellt daraus Etiketten in drei Formaten nach CLP-Verordnung und TRGS 201. Jedes Etikett trägt einen QR-Code zur Notfallansicht. Die Angaben prüft die SiFa vor dem Druck.',
@@ -92,7 +97,7 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
     {
       question: 'Was muss nach TRGS 201 auf einem Gefahrstoffetikett für Umfüllgebinde stehen?',
       answer:
-        'Nach TRGS 201 dürfen Gebinde, die nur innerbetrieblich verwendet werden, vereinfacht gekennzeichnet werden. Das Etikett nennt mindestens die Bezeichnung des Stoffes oder Gemisches und die Gefahrenpiktogramme. Signalwort sowie die wesentlichen H- und P-Sätze sollten ergänzt werden. Grundlage ist das Sicherheitsdatenblatt des Lieferanten; die Kennzeichnung muss dauerhaft lesbar sein.',
+        'Nach TRGS 201 dürfen Gebinde, die nur innerbetrieblich verwendet werden, vereinfacht gekennzeichnet werden, wenn die Gefährdungsbeurteilung keine vollständige Kennzeichnung verlangt. Das Etikett nennt mindestens die Bezeichnung des Stoffes oder Gemisches und die Gefahrenpiktogramme. Signalwort sowie die wesentlichen H- und P-Sätze sollten ergänzt werden. Grundlage ist das Sicherheitsdatenblatt des Lieferanten; die Kennzeichnung muss dauerhaft lesbar sein.',
     },
     {
       question: 'Wie erstelle ich Gefahrstoffetiketten direkt aus dem Sicherheitsdatenblatt?',
@@ -107,6 +112,39 @@ export const ETIKETTEN_SILO_CONFIG: SeoSiloPageConfig = {
     disclaimer: 'Unverbindlich · Keine Kreditkarte · Angebot ausschließlich für Unternehmen (§ 14 BGB)',
   },
 };
+
+/** Abgrenzung nach Anwendungsfall: beantwortet die Kaufabsicht "Gefahrstoffkennzeichnung Software". */
+export const ETIKETTEN_SCOPE = {
+  id: 'kennzeichnung-anwendungsfall',
+  eyebrow: 'Passt die Software zu Ihrem Fall?',
+  title: 'Gefahrstoffkennzeichnung: innerbetrieblich oder für den Verkauf?',
+  intro:
+    'Software für Gefahrstoffkennzeichnung löst zwei verschiedene Aufgaben. Klären Sie vor der Auswahl, ob das Gebinde im Betrieb bleibt oder an Kunden geht.',
+  caption: 'Innerbetriebliche Kennzeichnung und Kennzeichnung für das Inverkehrbringen im Vergleich',
+  columns: ['Frage', 'Im eigenen Betrieb', 'Für den Verkauf'],
+  rows: [
+    {
+      criterion: 'Typischer Fall',
+      internal: 'Reiniger, Lösemittel oder Konzentrate werden in andere Gebinde umgefüllt',
+      supply: 'Hersteller, Importeure und Umfüller geben Produkte an Dritte ab',
+    },
+    {
+      criterion: 'Grundlage',
+      internal: 'GefStoffV und TRGS 201, vereinfachte Kennzeichnung nur, wenn die Gefährdungsbeurteilung das zulässt',
+      supply: 'CLP-Verordnung mit vollständiger Kennzeichnung',
+    },
+    {
+      criterion: 'Datenquelle',
+      internal: 'Sicherheitsdatenblatt des Lieferanten',
+      supply: 'Eigene Einstufung des Stoffs oder Gemischs',
+    },
+    {
+      criterion: 'Gefahrstoff-QR',
+      internal: 'Geeignet: Etikett aus dem SDB, Prüfung durch SiFa oder Arbeitgeber, Druck in drei Formaten',
+      supply: 'Keine Einstufung eigener Gemische und keine Erstellung von Sicherheitsdatenblättern',
+    },
+  ],
+} as const;
 
 /** Problem-Sektion: warum selbst gebaute Etiketten bei Begehungen beanstandet werden. */
 export const ETIKETTEN_PROBLEMS = {
