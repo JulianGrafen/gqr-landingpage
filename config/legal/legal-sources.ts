@@ -8,9 +8,12 @@ export type LegalSourceId =
   | 'gefstoffv-6'
   | 'gefstoffv-7'
   | 'gefstoffv-14'
+  | 'betrsichv-14'
+  | 'arbstaettv-4'
   | 'trgs-201'
   | 'trgs-400'
   | 'trgs-510'
+  | 'trgs-526'
   | 'trgs-555'
   | 'trgs-600';
 
@@ -46,6 +49,18 @@ export const LEGAL_SOURCES: Readonly<Record<LegalSourceId, LegalSource>> = {
     publisher: GEFSTOFFV_PUBLISHER,
     url: 'https://www.gesetze-im-internet.de/gefstoffv_2010/__14.html',
   },
+  'betrsichv-14': {
+    label: '§ 14 BetrSichV',
+    title: 'Prüfung von Arbeitsmitteln',
+    publisher: GEFSTOFFV_PUBLISHER,
+    url: 'https://www.gesetze-im-internet.de/betrsichv_2015/__14.html',
+  },
+  'arbstaettv-4': {
+    label: '§ 4 ArbStättV',
+    title: 'Besondere Anforderungen an das Betreiben von Arbeitsstätten',
+    publisher: GEFSTOFFV_PUBLISHER,
+    url: 'https://www.gesetze-im-internet.de/arbst_ttv_2004/__4.html',
+  },
   'trgs-201': {
     label: 'TRGS 201',
     title: 'Einstufung und Kennzeichnung bei Tätigkeiten mit Gefahrstoffen',
@@ -66,6 +81,13 @@ export const LEGAL_SOURCES: Readonly<Record<LegalSourceId, LegalSource>> = {
     publisher: TRGS_PUBLISHER,
     edition: 'Dezember 2020',
     url: 'https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-510',
+  },
+  'trgs-526': {
+    label: 'TRGS 526',
+    title: 'Laboratorien',
+    publisher: TRGS_PUBLISHER,
+    edition: 'Februar 2008',
+    url: 'https://www.baua.de/DE/Angebote/Regelwerk/TRGS/TRGS-526',
   },
   'trgs-555': {
     label: 'TRGS 555',
