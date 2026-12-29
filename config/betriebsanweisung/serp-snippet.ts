@@ -10,9 +10,8 @@
 
 type SnippetCandidates = readonly ((substanceName: string) => string)[];
 
-/** Standard-Snippet: Muster & PDF, Stand und QR-Aushang sofort sichtbar (GSC-Auswertung 29.12.2026). */
+/** Standard-Snippet: Muster, Stand und QR-Aushang sofort sichtbar. Kein „PDF“ im Titel: Die Seiten bieten kein fertiges PDF zum Herunterladen. */
 export const BA_SERP_TITLE_CANDIDATES: SnippetCandidates = [
-  (name) => `Betriebsanweisung ${name} (TRGS 555): Muster & PDF`,
   (name) => `Betriebsanweisung ${name} (TRGS 555): Muster`,
   (name) => `Betriebsanweisung ${name} (TRGS 555)`,
   (name) => `Betriebsanweisung ${name}`,
@@ -40,7 +39,7 @@ export const BA_SERP_FROZEN_SLUGS: ReadonlySet<string> = new Set([
 ]);
 
 export const BA_SERP_FROZEN_TITLE_CANDIDATES: SnippetCandidates = [
-  (name) => `Betriebsanweisung ${name} (TRGS 555): Muster & PDF`,
+  (name) => `Betriebsanweisung ${name} (TRGS 555): Muster`,
 ];
 
 export const BA_SERP_FROZEN_DESCRIPTION_CANDIDATES: SnippetCandidates = [
