@@ -24,7 +24,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_21: Partial<
     ],
     midPageCta: {
       headline: 'Isopropanol: Betriebsanweisung aus Ihrem Lieferanten-PDF',
-      body: 'Reiniger und Lösemittel unterscheiden sich je Marke. Laden Sie Ihr Sicherheitsdatenblatt in den Livetest und prüfen Sie den TRGS-555-Entwurf vor der SiFa-Freigabe.',
+      body: 'Reiniger und Lösemittel unterscheiden sich je Marke. Laden Sie Ihr Sicherheitsdatenblatt in den Livetest und prüfen Sie den TRGS-555-Entwurf vor der Freigabe.',
       primaryLabel: 'SDB-Livetest auf der Startseite öffnen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -39,7 +39,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_21: Partial<
     ],
     midPageCta: {
       headline: 'Waschbenzin: TRGS-555-Entwurf aus dem Werkstatt-SDB',
-      body: 'Teilereinigung und Lacklöser variieren je Produkt. Der Entwurf orientiert sich an Ihrem PDF und unterstützt SiFa und Arbeitgeber bei der Freigabe nach § 14 GefStoffV.',
+      body: 'Teilereinigung und Lacklöser variieren je Produkt. Der Entwurf orientiert sich an Ihrem PDF und hilft bei der Prüfung vor der Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
       primaryLabel: 'Zur Dropzone auf der Startseite',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -100,7 +100,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_21: Partial<
     ],
     midPageCta: {
       headline: 'Toluol: TRGS-555-Vorschlag aus Ihrem SDB',
-      body: 'Lösemittel in Lack und Industrie brauchen eine betriebliche Betriebsanweisung. Gefahrstoff-QR unterstützt den Entwurf aus Ihrem PDF, SiFa und Arbeitgeber geben frei.',
+      body: 'Lösemittel in Lack und Industrie brauchen eine betriebliche Betriebsanweisung. Gefahrstoff-QR unterstützt den Entwurf aus Ihrem PDF, freigegeben wird er im Betrieb.',
       primaryLabel: 'Zur Dropzone auf der Startseite',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },

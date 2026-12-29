@@ -29,7 +29,7 @@ export const DEFAULT_USP_TILES: readonly UspTile[] = [
 export const BETRIEBSANWEISUNG_USP_TILES: readonly UspTile[] = [
   { icon: 'document', title: 'Kein Abtippen', text: 'Angaben aus Ihrem Lieferanten-SDB' },
   { icon: 'audit', title: 'KI-gestützter Entwurf', text: 'Gemäß TRGS 555 gegliedert' },
-  { icon: 'approval', title: 'Freigabe bei Ihnen', text: 'Durch SiFa / Arbeitgeber (§ 14 GefStoffV)' },
+  { icon: 'approval', title: 'Freigabe bei Ihnen', text: 'Durch den Arbeitgeber (§ 14 GefStoffV)' },
   { icon: 'qr', title: 'QR-Code am Gebinde', text: 'Mit Kataster und Anweisung verknüpft' },
 ];
 

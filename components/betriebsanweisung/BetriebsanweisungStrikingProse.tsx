@@ -30,7 +30,7 @@ export function BetriebsanweisungStrikingProse({ slug, substanceName }: Props) {
             <a href={resolveMarketingHomeHref()} className={LINK_CLASS}>
               digitalen Kataster-Entwurf auf der Startseite
             </a>{' '}
-            und gibt jeden TRGS-555-Entwurf nach der SiFa-Prüfung frei.
+            und gibt jeden TRGS-555-Entwurf nach fachlicher Prüfung frei.
           </p>
         </div>
       );

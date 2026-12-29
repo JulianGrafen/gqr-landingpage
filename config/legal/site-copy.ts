@@ -9,7 +9,7 @@ export const FOOTER_COPYRIGHT =
   '© 2026 Gefahrstoff-QR · Das Angebot richtet sich ausschließlich an Unternehmen, Gewerbetreibende, Freiberufler und juristische Personen des öffentlichen Rechts im Sinne des § 14 BGB.';
 
 export const BETRIEBSANWEISUNG_HERO_DISCLAIMER =
-  'KI-gestützter Entwurf (gemäß TRGS 555): Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).';
+  'KI-gestützter Entwurf (gemäß TRGS 555): Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV).';
 
 export const BETRIEBSANWEISUNG_REGISTER_CTA = 'Entwurf jetzt in der App erstellen';
 

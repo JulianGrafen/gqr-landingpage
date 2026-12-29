@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { BA_CONTAINER, BA_PROSE, BA_SECTION } from '@/components/betriebsanweisung/ba-page-layout';
+import { BA_DROPZONE_HREF } from '@/config/betriebsanweisung/conversion-copy';
 import type { GeminiCroDualMidCta, GeminiCroProseLink } from '@/config/seo/gemini-cro-2026-11-27';
 
 const linkClass =
@@ -71,14 +72,14 @@ type DualMidCtaProps = {
   copy: GeminiCroDualMidCta;
 };
 
-/** Kompakter Doppel-CTA vor der Seitenmitte: Live-Demo + SiFa-Tarif. */
+/** Kompakter Doppel-CTA vor der Seitenmitte: SDB-Upload dieser Seite + SiFa-Tarif. */
 export function BetriebsanweisungGeminiCroDualMidCta({ copy }: DualMidCtaProps) {
   return (
     <section className={BA_SECTION} aria-label="SDB-Test und SiFa-Tarif">
       <div className={BA_CONTAINER}>
         <div className="flex flex-col items-stretch justify-center gap-4 sm:flex-row sm:items-center sm:justify-start">
           <a
-            href={copy.primaryHref}
+            href={BA_DROPZONE_HREF}
             className="gqr-cta-primary gqr-cta-primary--md inline-flex justify-center no-underline sm:w-auto"
           >
             {copy.primaryLabel}

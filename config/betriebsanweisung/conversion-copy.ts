@@ -21,9 +21,39 @@ export const SUPPLIER_COMPATIBILITY_HINTS: Record<SubstanceClusterId, string> = 
   general: REACH_COMPATIBILITY_HINT,
 };
 
+/** Anker der SDB-Dropzone auf jeder Stoffseite. */
+export const BA_DROPZONE_ID = 'ba-sdb-dropzone';
+export const BA_DROPZONE_HREF = `#${BA_DROPZONE_ID}`;
+
+export const BA_UPLOAD_CTA_LABEL = 'Sicherheitsdatenblatt hochladen';
+
+/** Umfang des Testzugangs, wie ihn die App begrenzt (3 Gefahrstoffe, 1 Betriebsanweisung). */
+export const BA_TRIAL_SCOPE_LINE =
+  'Im Test: 3 eigene SDBs und 1 Betriebsanweisung · ohne Kreditkarte · Hosting in Deutschland';
+
+/** Drei Schritte vom SDB zur freigegebenen Betriebsanweisung, direkt unter der Vorschau. */
+export const BA_TRIAL_STEPS = {
+  headline: (substanceName: string) => `So entsteht Ihre Betriebsanweisung für ${substanceName}`,
+  steps: [
+    {
+      title: '1. SDB hochladen',
+      text: 'Sie laden das Sicherheitsdatenblatt Ihres Lieferanten als PDF hoch. Gefahrstoff-QR liest die Angaben zum Produkt aus.',
+    },
+    {
+      title: '2. Entwurf prüfen',
+      text: 'Sie erhalten einen KI-gestützten Entwurf (gemäß TRGS 555) und passen ihn an Arbeitsplatz, Tätigkeit und Ihre Gefährdungsbeurteilung an.',
+    },
+    {
+      title: '3. Freigeben',
+      text: 'Nach Ihrer fachlichen Freigabe laden Sie die Betriebsanweisung als PDF. Verantwortlich bleibt der Arbeitgeber (§ 14 GefStoffV).',
+    },
+  ],
+  utmContent: 'drei-schritte',
+} as const;
+
 export const MOBILE_UPLOAD_FALLBACK = {
-  label:
-    'Auf dem Smartphone unterwegs? Testzugang anlegen und das SDB später am Rechner hochladen →',
+  hint: 'SDB gerade nicht auf dem Smartphone? Legen Sie den Testzugang an und laden Sie es später am Rechner hoch.',
+  label: REGISTER_CTA_LABEL,
   utmContent: 'mobile-fallback',
 } as const;
 
@@ -45,7 +75,7 @@ export const INTENT_SWITCH = {
     id: 'schluesselfertig',
     audience: 'Für KMU mit mehr als 30 Stoffen',
     title: 'Keine Zeit, alle SDBs selbst zu suchen und hochzuladen?',
-    body: 'Mit dem Schlüsselfertig-Service (2.900 € Festpreis, netto zzgl. MwSt.) erstellen wir Ihr Gefahrstoffverzeichnis nach § 6 GefStoffV inklusive KI-gestützter BA-Entwürfe (gemäß TRGS 555) und QR-Etiketten. Die fachliche Freigabe bleibt bei der SiFa / dem Arbeitgeber.',
+    body: 'Mit dem Schlüsselfertig-Service (2.900 € Festpreis, netto zzgl. MwSt.) erstellen wir Ihr Gefahrstoffverzeichnis nach § 6 GefStoffV inklusive KI-gestützter BA-Entwürfe (gemäß TRGS 555) und QR-Etiketten. Die fachliche Freigabe bleibt beim Arbeitgeber.',
     cta: { label: 'Schlüsselfertig-Service ansehen →', target: { kind: 'path', href: `/wissen/${TURNKEY_AUDIT_SLUG}/` } },
   },
   sifa: {

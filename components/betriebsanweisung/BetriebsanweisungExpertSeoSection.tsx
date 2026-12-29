@@ -52,7 +52,7 @@ export function BetriebsanweisungExpertSeoSection({ entry, faqItems }: Props) {
           </p>
           <p>
             Gefahrstoff-QR erstellt einen KI-gestützten Entwurf (gemäß TRGS 555) als Vorprüfung zur fachlichen Freigabe
-            durch die SiFa / den Arbeitgeber (§ 14 GefStoffV). Freigabe, Unterweisung und die Dokumentation im
+            durch den Arbeitgeber (§ 14 GefStoffV). Die SiFa berät ihn dabei (§ 6 ASiG). Freigabe, Unterweisung und die Dokumentation im
             Gefahrstoffverzeichnis nach § 6 GefStoffV bleiben betriebliche Pflichten.
           </p>
           <p>

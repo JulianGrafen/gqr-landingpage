@@ -32,7 +32,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_11_30: Partial<
     ],
     midPageCta: {
       headline: 'Acryllack: eigenes SDB in einen TRGS-555-Entwurf übernehmen',
-      body: 'Lackierbetrieb und Werkstatt: Lieferanten-PDF hochladen, Entwurf zur fachlichen Prüfung durch SiFa oder Arbeitgeber vorbereiten. Livetest ohne Login.',
+      body: 'Lackierbetrieb und Werkstatt: Lieferanten-PDF hochladen, Entwurf zur fachlichen Prüfung im Betrieb vorbereiten. Livetest ohne Login.',
       primaryLabel: 'SDB-Livetest auf der Startseite öffnen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -43,11 +43,11 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_11_30: Partial<
       'Betriebsanweisung Scheuermilch (TRGS 555): Vorlage',
     ],
     descriptionCandidates: [
-      'Betriebsanweisung Scheuermilch nach TRGS 555: Muster und SDB-Upload. Entwurf zur fachlichen Prüfung durch SiFa oder Arbeitgeber. Livetest ohne Login.',
+      'Betriebsanweisung Scheuermilch nach TRGS 555: Muster und SDB-Upload. Entwurf zur fachlichen Prüfung im Betrieb. Livetest ohne Login.',
     ],
     midPageCta: {
       headline: 'Scheuermilch: Betriebsanweisung aus Ihrem Sicherheitsdatenblatt',
-      body: 'Reinigungsmittel variieren je Lieferant. Der Entwurf orientiert sich an Ihrem SDB und unterstützt SiFa und Arbeitgeber bei der Freigabe nach § 14 GefStoffV.',
+      body: 'Reinigungsmittel variieren je Lieferant. Der Entwurf orientiert sich an Ihrem SDB und hilft bei der Prüfung vor der Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
       primaryLabel: 'Livetest mit eigener SDB-Datei',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -59,7 +59,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_11_30: Partial<
     ],
     descriptionCandidates: [
       'Betriebsanweisung Klarspüler nach TRGS 555: Muster, SDB-Upload und Entwurf zur fachlichen Prüfung. Für Spültechnik und Hauswirtschaft. Livetest ohne Login.',
-      'TRGS-555-Muster Klarspüler: Lieferanten-SDB hochladen, Entwurf zur SiFa-Freigabe. Livetest ohne Login.',
+      'TRGS-555-Muster Klarspüler: Lieferanten-SDB hochladen, Entwurf zur Freigabe im Betrieb. Livetest ohne Login.',
     ],
     midPageCta: {
       headline: 'Klarspüler: Vorschau sehen, dann Ihr SDB-PDF testen',
@@ -75,7 +75,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_11_30: Partial<
     ],
     descriptionCandidates: [
       'Betriebsanweisung Mineralöl nach TRGS 555 mit Muster und SDB-Upload. Entwurf zur fachlichen Prüfung in Werkstatt und Industrie. Livetest ohne Login.',
-      'TRGS-555-Vorlage Mineralöl: SDB hochladen, Entwurf zur Freigabe durch SiFa. Livetest ohne Login.',
+      'TRGS-555-Vorlage Mineralöl: SDB hochladen, Entwurf zur Freigabe im Betrieb. Livetest ohne Login.',
     ],
     midPageCta: {
       headline: 'Mineralöl: TRGS-555-Entwurf aus Ihrem Lieferanten-PDF',
@@ -91,11 +91,11 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_11_30: Partial<
     ],
     descriptionCandidates: [
       'Betriebsanweisung Bremsflüssigkeit nach TRGS 555: Muster, SDB-Upload und Entwurf zur fachlichen Prüfung für Kfz-Betriebe. Livetest ohne Login.',
-      'TRGS-555-Muster Bremsflüssigkeit: SDB hochladen, Entwurf zur SiFa-Freigabe. Livetest ohne Login.',
+      'TRGS-555-Muster Bremsflüssigkeit: SDB hochladen, Entwurf zur Freigabe im Betrieb. Livetest ohne Login.',
     ],
     midPageCta: {
       headline: 'Bremsflüssigkeit: Entwurf aus dem Hersteller-SDB',
-      body: 'In der Werkstatt hängt die BA am Ölschrank. Gefahrstoff-QR unterstützt den Entwurf aus Ihrem PDF, Meister und SiFa geben frei.',
+      body: 'In der Werkstatt hängt die BA am Ölschrank. Gefahrstoff-QR unterstützt den Entwurf aus Ihrem PDF, freigegeben wird er im Betrieb.',
       primaryLabel: 'SDB auf der Startseite hochladen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },

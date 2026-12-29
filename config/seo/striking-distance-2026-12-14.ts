@@ -18,7 +18,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_14: Partial<
     ],
     midPageCta: {
       headline: 'Bremsenreiniger: TRGS-555-Entwurf aus Ihrem Lieferanten-PDF',
-      body: 'Sprays unterscheiden sich je Marke. Laden Sie Ihr Sicherheitsdatenblatt in den Livetest und prüfen Sie den Entwurf vor der SiFa-Freigabe in der Werkstatt.',
+      body: 'Sprays unterscheiden sich je Marke. Laden Sie Ihr Sicherheitsdatenblatt in den Livetest und prüfen Sie den Entwurf vor der Freigabe in der Werkstatt.',
       primaryLabel: 'SDB-Livetest auf der Startseite öffnen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -34,7 +34,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_14: Partial<
     ],
     midPageCta: {
       headline: 'Ammoniumbifluorid: Entwurf aus dem Hersteller-SDB',
-      body: 'Säurehaltige Mittel brauchen passende PSA und Lagerung. Der Entwurf orientiert sich an Ihrem PDF und unterstützt SiFa und Arbeitgeber bei der Freigabe nach § 14 GefStoffV.',
+      body: 'Säurehaltige Mittel brauchen passende PSA und Lagerung. Der Entwurf orientiert sich an Ihrem PDF und hilft bei der Prüfung vor der Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
       primaryLabel: 'Zur Dropzone auf der Startseite',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },

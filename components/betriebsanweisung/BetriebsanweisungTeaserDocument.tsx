@@ -13,10 +13,14 @@ import { SDB_PREVIEW_EXAMPLES } from '@/config/sdb-preview-examples';
 import { formatApplicationAreaField } from '@/lib/betriebsanweisung/format-workplace-context';
 import type { SdbPreviewSource } from '@/lib/sdb-preview/useSdbPreview';
 
+const unlockCopy = LIVE_PREVIEW_COPY.substancePageUnlock;
+
 type Props = {
   entry: HazardousSubstanceSeoEntry;
   /** Einsatzbereich im Dokumentkopf der Live-Vorschau; Standard: Branchen des Eintrags. */
   applicationArea?: string;
+  /** Register-Link im Overlay der Muster-Vorschau. */
+  registerUrl: string;
 };
 
 function describeSource(source: SdbPreviewSource | null): string {
@@ -39,9 +43,11 @@ function describeSource(source: SdbPreviewSource | null): string {
 export function BetriebsanweisungTeaserDocument({
   entry,
   applicationArea = formatApplicationAreaField(entry.typicalIndustries),
+  registerUrl,
 }: Props) {
-  const { requestSdbUploadFromOverlay, scrollToDropzone, preview } = useBetriebsanweisungSdbUpload();
+  const { requestSdbUploadFromOverlay, preview } = useBetriebsanweisungSdbUpload();
   const articleRef = useRef<HTMLElement>(null);
+  const isDemo = preview.source?.kind === 'demo';
   const liveTeaser = preview.phase === 'ready' ? preview.teaser : null;
 
   useEffect(() => {
@@ -73,8 +79,15 @@ export function BetriebsanweisungTeaserDocument({
             <BaLiveExtractedDocument
               teaser={liveTeaser}
               applicationArea={applicationArea}
-              isDemo={preview.source?.kind === 'demo'}
-              unlockCta={<BaUnlockCta label={LIVE_PREVIEW_COPY.lockedOverlay.cta} tone="light" className="mt-3" />}
+              isDemo={isDemo}
+              lockedText={isDemo ? unlockCopy.demoText : unlockCopy.text}
+              unlockCta={
+                <BaUnlockCta
+                  label={isDemo ? unlockCopy.demoCta : unlockCopy.uploadCta}
+                  tone="light"
+                  className="mt-3"
+                />
+              }
             />
           </div>
         ) : (
@@ -109,13 +122,12 @@ export function BetriebsanweisungTeaserDocument({
                     <button type="button" onClick={requestSdbUploadFromOverlay} className="ba-teaser-overlay-cta mt-4">
                       {BETRIEBSANWEISUNG_OVERLAY_SDB_CTA}
                     </button>
-                    <button
-                      type="button"
-                      onClick={scrollToDropzone}
-                      className="mt-3 border-0 bg-transparent p-0 text-sm font-semibold text-slate-700 underline underline-offset-2 hover:text-slate-900"
+                    <a
+                      href={registerUrl}
+                      className="mt-3 inline-block text-sm font-semibold text-slate-700 underline underline-offset-2 hover:text-slate-900"
                     >
                       {copy.lockedOverlaySecondaryLabel}
-                    </button>
+                    </a>
                   </div>
                 </div>
               }
