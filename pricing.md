@@ -3,7 +3,7 @@
 Stand: Dezember 2026. Alle Preise verstehen sich netto zzgl. gesetzlicher Umsatzsteuer. Das Angebot richtet sich ausschließlich an Unternehmer, Freiberufler, Behörden und Träger (§ 14 BGB). Monatliche Abrechnung ist monatlich kündbar, die Standard-Ansicht zeigt die jährliche Vorauszahlung zum reduzierten Monatspreis.
 Registrierung ohne Kreditkarte: https://app.gefahrstoff-qr.de/register
 
-Hinweis: KI-Funktionen liefern Entwürfe. Jeder KI-gestützte Entwurf (gemäß TRGS 555) ist eine Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).
+Hinweis: KI-Funktionen liefern Entwürfe. Jeder KI-gestützte Entwurf (gemäß TRGS 555) ist eine Vorprüfung. Die SiFa prüft fachlich, der Arbeitgeber gibt frei (§ 14 GefStoffV).
 
 ## Testzugang
 - Preis: 0 €

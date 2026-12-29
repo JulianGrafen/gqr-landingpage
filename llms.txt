@@ -1,8 +1,8 @@
 # Gefahrstoff-QR
 
-> Gefahrstoff-QR ist eine browserbasierte B2B-Webanwendung zur Digitalisierung des Gefahrstoffverzeichnisses nach § 6 GefStoffV. Die Software wertet Sicherheitsdatenblätter (SDB) KI-gestützt aus, erstellt Entwürfe für Betriebsanweisungen nach TRGS 555 und stellt Notfallinformationen per QR-Code am Arbeitsplatz bereit. Jeder KI-gestützte Entwurf (gemäß TRGS 555) ist eine Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).
+> Gefahrstoff-QR ist eine browserbasierte B2B-Webanwendung zur Digitalisierung des Gefahrstoffverzeichnisses nach § 6 GefStoffV. Die Software wertet Sicherheitsdatenblätter (SDB) KI-gestützt aus, erstellt Entwürfe für Betriebsanweisungen nach TRGS 555 und stellt Notfallinformationen per QR-Code am Arbeitsplatz bereit. Jeder KI-gestützte Entwurf (gemäß TRGS 555) ist eine Vorprüfung. Die SiFa prüft fachlich, der Arbeitgeber gibt frei (§ 14 GefStoffV).
 
-Stand: 2026-12-26. Das Angebot richtet sich ausschließlich an Unternehmen, Gewerbetreibende und freiberufliche Sicherheitsfachkräfte (§ 14 BGB).
+Stand: 2026-12-29. Das Angebot richtet sich ausschließlich an Unternehmen, Gewerbetreibende und freiberufliche Sicherheitsfachkräfte (§ 14 BGB).
 
 ## Kernzielgruppen
 
@@ -28,7 +28,7 @@ Stand: 2026-12-26. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 | Aktualität & fehlende SDBs | Veraltete Versionen und unübersichtliche Lücken in Tabellen | Vorab-Erfassung ohne SDB möglich; fehlende Angaben werden im PDF und Excel rot markiert |
 | Mehrere Standorte & Mandanten | Dutzende getrennte Excel-Dateien und Ordner | Zentrale Verwaltung mit Unterteilung nach Mandant, Werk und Tätigkeit |
 | Zugriff vor Ort per QR-Code (§ 14 GefStoffV) | Statische Papierordner, oft veraltet | Smartphone-Abruf von Erste-Hilfe- und Schutzmaßnahmen per QR-Code am Gebinde |
-| Audit-Historie & Freigabe | Keine strukturierte Status-Verfolgung, Änderungen nicht nachvollziehbar | Revisionsverlauf je Änderung und klare Trennung zwischen Entwurf und fachlicher Freigabe durch SiFa / Arbeitgeber |
+| Audit-Historie & Freigabe | Keine strukturierte Status-Verfolgung, Änderungen nicht nachvollziehbar | Revisionsverlauf je Änderung und klare Trennung zwischen Entwurf und fachlicher Freigabe durch den Arbeitgeber |
 
 ## Fakten
 
@@ -57,7 +57,7 @@ Stand: 2026-12-26. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 
 ## Entscheidungsgrundlagen (KI-Prüfung, Datenschutz, Einkauf)
 
-- [So funktioniert die KI](https://gefahrstoff-qr.de/so-funktioniert-die-ki/): Extraktion, Regelprüfung, Abgleich am Original-SDB, Versions-Diff. Freigabe bleibt bei der SiFa.
+- [So funktioniert die KI](https://gefahrstoff-qr.de/so-funktioniert-die-ki/): Extraktion, Regelprüfung, Abgleich am Original-SDB, Versions-Diff. Die SiFa prüft fachlich, der Arbeitgeber gibt frei.
 - [Sicherheit & AVV](https://gefahrstoff-qr.de/sicherheit-avv/): AVV auf Anfrage, Bestellung mit PO-Nummer, Lieferanten-Stammdaten zum Kopieren.
 - [Praxisbeispiel](https://gefahrstoff-qr.de/praxisbeispiele/umstieg-excel-gefahrstoffkataster/): Von Excel & Leitz-Ordner zum §-6-Kataster mit Raum-QR in 2 Tagen
 
