@@ -28,7 +28,7 @@ export function buildBetriebsanweisungFaqItems(substanceName: string): Substance
     {
       question: 'Wer muss den KI-gestützten Entwurf freigeben?',
       answer:
-        'Die fachliche Prüfung und Freigabe liegt beim Arbeitgeber bzw. bei der beauftragten Fachkraft für Arbeitssicherheit (SiFa). Gefahrstoff-QR liefert einen KI-gestützten Entwurf (gemäß TRGS 555) als Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
+        'Verantwortlich ist der Arbeitgeber: Er muss sicherstellen, dass eine schriftliche Betriebsanweisung vorliegt (§ 14 GefStoffV). Die Fachkraft für Arbeitssicherheit (SiFa) unterstützt ihn dabei (§ 6 ASiG). Gefahrstoff-QR liefert dafür einen KI-gestützten Entwurf (gemäß TRGS 555).',
     },
   ];
 }

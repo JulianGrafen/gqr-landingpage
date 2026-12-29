@@ -11,6 +11,6 @@ export const BETRIEBSANWEISUNG_HUB_HERO_LEAD: readonly string[] = [
 export function buildBetriebsanweisungHeroSubheadlineParagraphs(substanceName: string): readonly string[] {
   return [
     `Lieferanten-SDB für ${substanceName} hochladen, KI-gestützten Entwurf (gemäß TRGS 555) und Kataster-Eintrag prüfen.`,
-    'Die Vorprüfung und Freigabe erfolgt durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
+    'Verantwortlich für Prüfung und Freigabe ist der Arbeitgeber (§ 14 GefStoffV), die SiFa berät.',
   ] as const;
 }

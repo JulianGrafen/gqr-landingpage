@@ -78,7 +78,7 @@ export const SAMPLE_PREVIEW_COPY = {
   headerKicker: 'Betriebsanweisung gemäß TRGS 555',
   sampleBadge: 'Muster-Vorschau · Produktabhängige Werte weichen je nach Lieferanten-SDB ab',
   legalNotice:
-    'Unverbindliches Muster-Beispiel: KI-gestützter Entwurf (gemäß TRGS 555) zur Vorprüfung und fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
+    'Unverbindliches Muster-Beispiel: KI-gestützter Entwurf (gemäß TRGS 555) zur Vorprüfung und fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
   formatBadge: 'Inkl. DIN-A4-PDF & TRGS-201-Etikett (für Sprühflaschen & Umfüllgebinde)',
   qrPlaceholderLabel: 'QR-Code zur Notfallansicht (Platzhalter)',
   signalWordField: 'Signalwort',

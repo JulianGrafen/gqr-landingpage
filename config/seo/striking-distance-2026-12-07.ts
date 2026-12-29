@@ -21,7 +21,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_07: Partial<
     ],
     midPageCta: {
       headline: 'Startpilot: TRGS-555-Entwurf aus Ihrem Lieferanten-PDF',
-      body: 'Winterstart und Pannendienst nutzen unterschiedliche Sprays. Laden Sie Ihr Sicherheitsdatenblatt in den Livetest und prüfen Sie den Entwurf vor der SiFa-Freigabe.',
+      body: 'Winterstart und Pannendienst nutzen unterschiedliche Sprays. Laden Sie Ihr Sicherheitsdatenblatt in den Livetest und prüfen Sie den Entwurf vor der Freigabe.',
       primaryLabel: 'SDB-Livetest auf der Startseite öffnen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -36,7 +36,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_07: Partial<
     ],
     midPageCta: {
       headline: 'Fensterkitt: eigenes SDB in einen TRGS-555-Entwurf übernehmen',
-      body: 'Kittmassen unterscheiden sich je Hersteller. Der Entwurf orientiert sich an Ihrem PDF und unterstützt SiFa und Arbeitgeber bei der Freigabe nach § 14 GefStoffV.',
+      body: 'Kittmassen unterscheiden sich je Hersteller. Der Entwurf orientiert sich an Ihrem PDF und hilft bei der Prüfung vor der Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
       primaryLabel: 'Zur Dropzone auf der Startseite',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -51,7 +51,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_07: Partial<
     ],
     midPageCta: {
       headline: 'Katalysatorreiniger: Entwurf aus dem Hersteller-SDB',
-      body: 'In der Werkstatt hängt die Betriebsanweisung am Reinigerregal. Gefahrstoff-QR unterstützt den strukturierten Entwurf aus Ihrem PDF, Meister und SiFa geben frei.',
+      body: 'In der Werkstatt hängt die Betriebsanweisung am Reinigerregal. Gefahrstoff-QR unterstützt den strukturierten Entwurf aus Ihrem PDF, freigegeben wird er im Betrieb.',
       primaryLabel: 'Livetest mit eigener SDB-Datei',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },

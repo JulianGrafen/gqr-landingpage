@@ -21,7 +21,7 @@ import { stickyCtaObstructProps } from '@/lib/marketing/sticky-header-cta';
 const canonical = `${SITE_URL}/betriebsanweisung/`;
 const pageTitle = 'Betriebsanweisungen nach TRGS 555 von A bis Z: Entwurf aus Ihrem SDB';
 const pageDescription =
-  'Betriebsanweisungen für über 100 Gefahrstoffe von Aceton bis Xylol: KI-gestützter Entwurf (gemäß TRGS 555) aus Ihrem Sicherheitsdatenblatt, Freigabe durch die SiFa. Ohne Kreditkarte testen.';
+  'Betriebsanweisungen für über 100 Gefahrstoffe von Aceton bis Xylol: KI-gestützter Entwurf (gemäß TRGS 555) aus Ihrem Sicherheitsdatenblatt, Freigabe durch den Arbeitgeber. Ohne Kreditkarte testen.';
 
 const BREADCRUMBS: BreadcrumbItem[] = [marketingHomeBreadcrumbItem(), { label: 'Betriebsanweisungen' }];
 

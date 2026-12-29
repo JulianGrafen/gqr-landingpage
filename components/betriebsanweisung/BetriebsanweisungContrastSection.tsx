@@ -52,7 +52,7 @@ export function BetriebsanweisungContrastSection({ entry }: Props) {
                   ✓
                 </span>
                 <span>
-                  <strong className="font-semibold text-[#f0f6ff]">Klare SiFa-Vorprüfung:</strong> Strukturierte
+                  <strong className="font-semibold text-[#f0f6ff]">Klare Vorprüfung:</strong> Strukturierte
                   Oberfläche zur Kontrolle, betrieblichen Anpassung und Dokumentation vor der Freigabe
                 </span>
               </li>

@@ -2,7 +2,7 @@
  * Texte der Live-Vorschau auf `/betriebsanweisung/[slug]` (nach SDB-Upload bzw. Demo-Extraktion).
  *
  * Compliance (AGENTS.md, scripts/validate-legal-copy.mjs): keine „konform“-Versprechen, kein Word-Export
- * (nicht im Produkt), Entwurf immer als KI-gestützt + Freigabe durch SiFa / Arbeitgeber kennzeichnen.
+ * (nicht im Produkt), Entwurf immer als KI-gestützt + Freigabe durch den Arbeitgeber kennzeichnen.
  */
 
 export const LIVE_PREVIEW_COPY = {
@@ -53,7 +53,7 @@ export const LIVE_PREVIEW_COPY = {
     pictograms: 'GHS-Piktogramme',
     noPictograms: 'keine erkannt',
     secondaryCta: 'Anderes SDB-PDF testen',
-    reviewHint: 'Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).',
+    reviewHint: 'Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
   },
   /** Micro-Trust direkt unter den Freischalt-CTAs. */
   trustBullets: [

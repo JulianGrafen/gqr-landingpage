@@ -14,7 +14,7 @@ const QUICK_FACTS = [
     detail: 'Anwendungsbereich, Gefahren, Schutzmaßnahmen, Verhalten im Gefahrfall, Erste Hilfe, Entsorgung',
   },
   { term: 'Unterweisung', detail: 'Vor Aufnahme der Tätigkeit, danach mindestens jährlich' },
-  { term: 'Freigabe', detail: 'Durch die SiFa / den Arbeitgeber, KI liefert nur den Entwurf' },
+  { term: 'Freigabe', detail: 'Durch den Arbeitgeber, die SiFa berät. Die KI liefert nur den Entwurf' },
 ] as const;
 
 export function BetriebsanweisungQuickFacts({ entry }: Props) {
@@ -29,7 +29,7 @@ export function BetriebsanweisungQuickFacts({ entry }: Props) {
           Eine Betriebsanweisung für {entry.substanceName} ist nach § 14 GefStoffV Pflicht, sobald Beschäftigte
           Tätigkeiten mit dem Gefahrstoff ausüben. Sie beruht auf dem Sicherheitsdatenblatt Ihres Lieferanten, folgt dem
           Aufbau der TRGS 555 und muss vor Arbeitsbeginn vorliegen. Gefahrstoff-QR erstellt daraus einen KI-gestützten
-          Entwurf zur fachlichen Freigabe durch die SiFa / den Arbeitgeber.
+          Entwurf zur fachlichen Freigabe durch den Arbeitgeber.
         </p>
         <dl className="ba-quickfacts-grid mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-5 lg:items-stretch">
           {QUICK_FACTS.map(({ term, detail }) => (

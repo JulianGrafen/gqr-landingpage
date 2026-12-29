@@ -80,7 +80,7 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_27: Partial<
     ],
     h1: 'Betriebsanweisung Chloroform nach TRGS 555: Muster & SDB-Entwurf',
     complianceNotice:
-      'Die KI unterstützt mit einem strukturierten Entwurf aus dem SDB. Fachkundige Prüfung und Freigabe bleiben bei SiFa und Arbeitgeber.',
+      'Die KI unterstützt mit einem strukturierten Entwurf aus dem SDB. Prüfung und Freigabe bleiben beim Arbeitgeber, die SiFa berät.',
     homeContextLink: HOME_MARKETING_CONTEXT_LINKS.gefahrstoffmanagementSoftware,
     dualMidCta: {
       primaryLabel: 'SDB-PDF für Chloroform im Browser testen',
@@ -95,7 +95,7 @@ export const GEMINI_CRO_BA_OVERRIDES_2026_11_27: Partial<
     ],
     h1: 'Betriebsanweisung Furfurylalkohol nach TRGS 555: Muster & SDB-Entwurf',
     complianceNotice:
-      'Die KI unterstützt mit einem strukturierten Entwurf aus dem SDB. Fachkundige Prüfung und Freigabe bleiben bei SiFa und Arbeitgeber.',
+      'Die KI unterstützt mit einem strukturierten Entwurf aus dem SDB. Prüfung und Freigabe bleiben beim Arbeitgeber, die SiFa berät.',
     homeContextLink: HOME_MARKETING_CONTEXT_LINKS.gefahrstoffdatenbankSoftware,
     dualMidCta: {
       primaryLabel: 'SDB-PDF für Furfurylalkohol im Browser testen',

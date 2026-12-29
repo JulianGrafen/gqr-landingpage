@@ -20,7 +20,7 @@ export const BETRIEBSANWEISUNG_STRIKING_OVERRIDES: Partial<
   'isopropanol-trgs-555': {
     midPageCta: {
       headline: 'Isopropanol: eigenes SDB in einen TRGS-555-Entwurf übernehmen',
-      body: 'Laden Sie Ihr Lieferanten-PDF hoch. Gefahrstoff-QR strukturiert einen Entwurf zur fachlichen Prüfung und Freigabe durch SiFa oder Arbeitgeber, ohne Login-Pflicht für den ersten Test.',
+      body: 'Laden Sie Ihr Lieferanten-PDF hoch. Gefahrstoff-QR strukturiert einen Entwurf zur fachlichen Prüfung und Freigabe durch den Arbeitgeber, ohne Login-Pflicht für den ersten Test.',
       primaryLabel: 'SDB-Livetest auf der Startseite öffnen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -36,7 +36,7 @@ export const BETRIEBSANWEISUNG_STRIKING_OVERRIDES: Partial<
   'sekundenkleber-trgs-555': {
     midPageCta: {
       headline: 'Sekundenkleber: Entwurf aus dem Hersteller-SDB',
-      body: 'Kunststoffreparatur und Montage brauchen eine betriebliche Betriebsanweisung. Gefahrstoff-QR unterstützt den Entwurf aus Ihrem PDF, SiFa und Meister geben frei.',
+      body: 'Kunststoffreparatur und Montage brauchen eine betriebliche Betriebsanweisung. Gefahrstoff-QR unterstützt den Entwurf aus Ihrem PDF, freigegeben wird er im Betrieb.',
       primaryLabel: 'SDB auf der Startseite hochladen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
@@ -52,7 +52,7 @@ export const BETRIEBSANWEISUNG_STRIKING_OVERRIDES: Partial<
   'kaliumpermanganat-trgs-555': {
     midPageCta: {
       headline: 'Kaliumpermanganat: Vorschau plus eigener SDB-Upload',
-      body: 'Labor und Wasseraufbereitung nutzen unterschiedliche Konzentrationen. Der Entwurf unterstützt SiFa und Betriebsleitung bei der Freigabe nach § 14 GefStoffV.',
+      body: 'Labor und Wasseraufbereitung nutzen unterschiedliche Konzentrationen. Der Entwurf hilft bei der Prüfung vor der Freigabe durch den Arbeitgeber (§ 14 GefStoffV).',
       primaryLabel: 'Startseiten-Livetest öffnen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },

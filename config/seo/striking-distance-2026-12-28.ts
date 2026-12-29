@@ -37,7 +37,7 @@ export const BETRIEBSANWEISUNG_STRIKING_SEO_2026_12_28: Partial<
     ],
     midPageCta: {
       headline: 'Methanol: TRGS-555-Entwurf aus dem Werkstatt- oder Labor-SDB',
-      body: 'Speziallösungsmittel unterscheiden sich je Lieferant. Der Vorschlag orientiert sich an Ihrem PDF und unterstützt SiFa und Arbeitgeber bei der Vorprüfung vor der Freigabe.',
+      body: 'Speziallösungsmittel unterscheiden sich je Lieferant. Der Vorschlag orientiert sich an Ihrem PDF und hilft bei der Vorprüfung vor der Freigabe durch den Arbeitgeber.',
       primaryLabel: 'SDB-Livetest auf der Startseite öffnen',
       secondaryLabel: 'Zur Dropzone auf dieser Seite',
     },
