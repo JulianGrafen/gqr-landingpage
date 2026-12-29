@@ -5,6 +5,7 @@
  * `text/plain` vermeidet den CORS-Preflight, damit Klicks beim Seitenwechsel nicht verloren gehen.
  */
 import { APP_PUBLIC_API } from '@/config/app-endpoints';
+import type { PricingPlanId } from '@/lib/pricing-config';
 
 export type FunnelEventName =
   | 'landing_view'
@@ -18,7 +19,9 @@ export type FunnelEventName =
   | 'sifa_video_chapter_click'
   | 'sifa_video_cta_click'
   /** Klick auf einen Link zur Registrierung, auf allen Seiten. */
-  | 'register_click';
+  | 'register_click'
+  /** Klick auf den Button einer Tarifkarte, mit Tarif. */
+  | 'plan_click';
 
 type DeviceType = 'mobile' | 'desktop';
 
@@ -27,6 +30,7 @@ type FunnelEventPayload = {
   page_path: string;
   device_type: DeviceType;
   internal: boolean;
+  plan?: PricingPlanId;
 };
 
 declare global {
@@ -47,7 +51,15 @@ export function isInternalVisit(): boolean {
   return new URLSearchParams(window.location.search).get(INTERNAL_VISIT_PARAM) === INTERNAL_VISIT_VALUE;
 }
 
-export function trackFunnelEvent(event: FunnelEventName): void {
+export function trackPlanClick(plan: PricingPlanId): void {
+  sendFunnelEvent('plan_click', plan);
+}
+
+export function trackFunnelEvent(event: Exclude<FunnelEventName, 'plan_click'>): void {
+  sendFunnelEvent(event);
+}
+
+function sendFunnelEvent(event: FunnelEventName, plan?: PricingPlanId): void {
   if (typeof window === 'undefined' || typeof fetch !== 'function') return;
 
   const payload: FunnelEventPayload = {
@@ -55,6 +67,7 @@ export function trackFunnelEvent(event: FunnelEventName): void {
     page_path: window.location.pathname,
     device_type: window.matchMedia(MOBILE_QUERY).matches ? 'mobile' : 'desktop',
     internal: isInternalVisit(),
+    plan,
   };
 
   try {

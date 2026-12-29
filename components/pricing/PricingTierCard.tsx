@@ -1,3 +1,4 @@
+import { trackPlanClick } from '@/lib/analytics/funnel';
 import {
   formatPricingAmountEur,
   pricingPricePrefix,
@@ -60,7 +61,7 @@ export function PricingTierCard({ plan, billing }: PricingTierCardProps) {
       </ul>
 
       <div className="pricing-tier-card__cta mt-auto pt-8">
-        <a className={ctaClass} href={plan.cta.href}>
+        <a className={ctaClass} href={plan.cta.href} onClick={() => trackPlanClick(plan.id)}>
           {plan.cta.label}
         </a>
       </div>
