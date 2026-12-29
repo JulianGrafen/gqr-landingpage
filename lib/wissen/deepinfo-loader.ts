@@ -13,7 +13,6 @@ export const DEEPINFO_SLUGS = [
   'gefahrstoffmanagement-software',
   'gefahrstoffverzeichnis-online-erstellen',
   'gefahrstoffkataster-erstellen-lassen',
-  'gefahrstoffkataster-software',
   'substitutionspruefung-vorlage',
   'gefahrstoffunterweisung-vorlage',
 ] as const;

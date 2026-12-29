@@ -1375,7 +1375,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  handwerkAbsatz:
  'Ohne Trennung vermischen sich Daten: ein SDB-Update beim Malerbetrieb landet in der Liste des Metallbauers, eine alte Betriebsanweisung liegt noch im Freigabeordner. Gefahrstoff-QR strukturiert Mandant, Werk und Tätigkeit, damit Sie vor der Fachfreigabe den richtigen Entwurf prüfen und den Mandanten exportieren können.',
  brancheGenitiv: 'Mandantenportfolio',
- blogPostHref: '/wissen/gefahrstoffkataster-software/',
+ blogPostHref: '/gefahrstoffkataster-software/',
  showSdbPreview: true,
  pseo: {
  aeoAnswer:
