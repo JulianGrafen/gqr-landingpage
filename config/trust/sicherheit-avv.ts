@@ -43,7 +43,7 @@ export const SICHERHEIT_AVV_PAGE: TrustPageConfig = {
   ],
   closingCta: {
     headline: 'Interne Freigabe vorbereiten',
-    body: 'Fordern Sie ein formelles PDF-Angebot für Ihre Budgetfreigabe an oder starten Sie direkt mit dem kostenlosen Testzugang.',
+    body: 'Fordern Sie ein formelles PDF-Angebot für Ihre Budgetfreigabe an oder starten Sie direkt mit dem Testzugang.',
     primary: {
       label: 'PDF-Angebot anfordern',
       href: buildCompanyMailto(COMPANY.procurementEmail, 'Angebotsanfrage Gefahrstoff-QR'),

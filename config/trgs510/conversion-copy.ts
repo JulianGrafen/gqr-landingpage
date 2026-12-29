@@ -94,10 +94,10 @@ export const TRGS510_AUDIENCE_SECTION = {
     {
       id: 'betriebe',
       eyebrow: 'Betriebe & Werkstätten',
-      title: 'Kostenloser 48-Stunden-Import',
+      title: 'Mit eigenen Sicherheitsdatenblättern testen',
       text:
-        'Schick uns 5 bis 10 Sicherheitsdatenblätter. Innerhalb von 48 Stunden steht dein ' +
-        'Gefahrstoffverzeichnis inklusive TRGS-510-Prüfung und fertiger QR-Codes für den Schrank.',
+        'Lade ein Sicherheitsdatenblatt in den Live-Test und prüfe die ausgelesenen Angaben. ' +
+        'Im Testzugang legst du bis zu 3 eigene Sicherheitsdatenblätter an, ohne Kreditkarte.',
       cta: { label: 'SDB-Live-Test auf der Startseite', href: LIVE_DEMO_HREF },
     },
     {

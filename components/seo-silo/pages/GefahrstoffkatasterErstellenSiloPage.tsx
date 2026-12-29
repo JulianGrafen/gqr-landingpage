@@ -140,7 +140,7 @@ export function GefahrstoffkatasterErstellenSiloPage() {
  title="Vorlagen, Software und externe Berater — Was ist wirtschaftlich rational?"
  intro="Arbeitsschutz kostet Geld. Mangelnder Arbeitsschutz kostet die Existenz. Die Entscheidung, wie ein Betrieb sein Kataster aufbaut, muss eine kühle, betriebswirtschaftliche Kalkulation sein."
  >
- <h3>1. Der Einstieg: Kostenlose Excel-Vorlage</h3>
+ <h3>1. Der Einstieg: Excel-Vorlage</h3>
  <p>
  Wir müssen realistisch bleiben: Wenn Ihr Handwerksbetrieb oder Büro weniger als 15 bis 20 ungefährliche Routine-Stoffe (z. B. Standard-Bodenreiniger, handelsübliche Schmiermittel ohne CMR-Eigenschaften) führt, ist ein massives Software-Rollout betriebswirtschaftlich nicht zu rechtfertigen. Nutzen Sie unsere{' '}
  <Link href="/gefahrstoffverzeichnis-excel-vorlage/" className="gqr-link">

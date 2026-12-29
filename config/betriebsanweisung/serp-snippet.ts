@@ -10,10 +10,9 @@
 
 type SnippetCandidates = readonly ((substanceName: string) => string)[];
 
-/** Standard-Snippet: kostenloses Muster, Stand und QR-Aushang sofort sichtbar (GSC-Audit 12/2026). */
+/** Standard-Snippet: Muster & PDF, Stand und QR-Aushang sofort sichtbar (GSC-Auswertung 29.12.2026). */
 export const BA_SERP_TITLE_CANDIDATES: SnippetCandidates = [
-  (name) => `Betriebsanweisung ${name}: Kostenloses Muster TRGS 555`,
-  (name) => `Betriebsanweisung ${name} (TRGS 555): Muster 2026`,
+  (name) => `Betriebsanweisung ${name} (TRGS 555): Muster & PDF`,
   (name) => `Betriebsanweisung ${name} (TRGS 555): Muster`,
   (name) => `Betriebsanweisung ${name} (TRGS 555)`,
   (name) => `Betriebsanweisung ${name}`,
@@ -21,13 +20,13 @@ export const BA_SERP_TITLE_CANDIDATES: SnippetCandidates = [
 
 export const BA_SERP_DESCRIPTION_CANDIDATES: SnippetCandidates = [
   (name) =>
-    `Kostenloses Muster der Betriebsanweisung für ${name} nach TRGS 555, Stand 2026: H-Sätze, PSA, Erste Hilfe und QR-Code-Aushang. Eigenes SDB testen.`,
+    `Muster der Betriebsanweisung für ${name} nach TRGS 555, Stand 2026: H-Sätze, PSA, Erste Hilfe und QR-Code-Aushang. Eigenes SDB testen.`,
   (name) =>
-    `Kostenloses Muster der Betriebsanweisung für ${name} nach TRGS 555, Stand 2026: H-Sätze, PSA und QR-Code-Aushang. Eigenes SDB ohne Login testen.`,
+    `Muster der Betriebsanweisung für ${name} nach TRGS 555, Stand 2026: H-Sätze, PSA und QR-Code-Aushang. Eigenes SDB ohne Login testen.`,
   (name) =>
-    `Kostenloses Muster der Betriebsanweisung für ${name} nach TRGS 555, Stand 2026, mit H-Sätzen, PSA und QR-Code-Aushang. Eigenes SDB testen.`,
+    `Muster der Betriebsanweisung für ${name} nach TRGS 555, Stand 2026, mit H-Sätzen, PSA und QR-Code-Aushang. Eigenes SDB testen.`,
   (name) =>
-    `Betriebsanweisung ${name}: kostenloses Muster nach TRGS 555 (Stand 2026) mit H-Sätzen und QR-Code-Aushang. Eigenes SDB testen.`,
+    `Betriebsanweisung ${name}: Muster nach TRGS 555 (Stand 2026) mit H-Sätzen und QR-Code-Aushang. Eigenes SDB testen.`,
 ];
 
 /**

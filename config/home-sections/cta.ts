@@ -3,7 +3,7 @@ import { APP_REGISTER_URL } from '@/config/aeo-config';
 
 /**
  * Zentrale Call-to-Actions der Startseite (Navbar, Hero, Sticky-Leisten, ROI-Rechner).
- * Copy-Regeln (UWG): kein „kostenlos“, keine Zeitversprechen. Der Testzugang ist der einzige Primär-CTA.
+ * Copy-Regeln (UWG): keine Nulltarif-Aussagen, keine Zeitversprechen. Der Testzugang ist der einzige Primär-CTA.
  */
 
 export interface HomeCtaLink {

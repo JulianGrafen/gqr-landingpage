@@ -16,9 +16,9 @@ import { buildTrgs510PageSchemas } from '@/lib/trgs510/build-trgs510-page-schema
 const PAGE_PATH = '/trgs-510-zusammenlagerungs-check/';
 const canonical = `${SITE_URL}${PAGE_PATH}`;
 
-const SEO_TITLE = 'TRGS 510 Zusammenlagerung prüfen: Kostenloser Online-Check';
+const SEO_TITLE = 'TRGS 510 Zusammenlagerungstabelle: Lagerklassen prüfen';
 const SEO_DESCRIPTION =
-  'Zwei Lagerklassen wählen und sofort sehen, ob die Zusammenlagerung nach TRGS 510 erlaubt, eingeschränkt oder separat nötig ist. Kostenlos, ohne Login.';
+  'Zwei Lagerklassen wählen und sofort sehen, ob die Zusammenlagerung nach TRGS 510 erlaubt, eingeschränkt oder separat nötig ist. Online, ohne Login.';
 
 export const metadata: Metadata = {
   title: { absolute: SEO_TITLE },

@@ -1,5 +1,5 @@
 /**
- * Lead-Magnet: Gratis Gefahrstoffverzeichnis Excel-Vorlage
+ * Lead-Magnet: Gefahrstoffverzeichnis Excel-Vorlage
  * URL: /gefahrstoffverzeichnis-excel-vorlage/
  */
 
@@ -12,11 +12,11 @@ export const VORLAGE_DOWNLOAD_FILE = '/downloads/gefahrstoffverzeichnis-vorlage.
 export const VORLAGE_LEAD_CONFIG_PATH = '/vorlage-lead-config.json';
 
 export const VORLAGE_LANDING_SEO = {
- title: 'Excel-Vorlage Gefahrstoffverzeichnis: Gratis Download | GQR',
+ title: 'Excel-Vorlage Gefahrstoffverzeichnis: Download | GQR',
  description:
- 'Gratis Excel-Vorlage: Gefahrstoffverzeichnis für Audit & Gefährdungsbeurteilung. Pflichtfelder-orientiert · Download ohne Registrierung.',
+ 'Excel-Vorlage: Gefahrstoffverzeichnis für Audit & Gefährdungsbeurteilung. Pflichtfelder-orientiert · Download ohne Registrierung.',
  ogImageAlt:
- 'Gratis Excel-Vorlage Gefahrstoffverzeichnis — audit-tauglich für Gefährdungsbeurteilung nach GefStoffV',
+ 'Excel-Vorlage Gefahrstoffverzeichnis — audit-tauglich für Gefährdungsbeurteilung nach GefStoffV',
 } as const;
 
 export const VORLAGE_GQR_BENEFITS = [

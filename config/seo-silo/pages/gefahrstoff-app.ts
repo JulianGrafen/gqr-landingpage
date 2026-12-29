@@ -115,7 +115,7 @@ export const GEFAHrstoff_APP_SILO_CONFIG: SeoSiloPageConfig = {
  {
  question: 'Wie starte ich mit QR-Codes am Gebinde?',
  answer:
- 'Stoff im Kataster anlegen, Sicherheitsdatenblatt importieren, QR-Label generieren und am Gebinde anbringen. Im kostenlosen Test können Sie den Workflow mit ersten Stoffen prüfen — ohne Kreditkarte.',
+ 'Stoff im Kataster anlegen, Sicherheitsdatenblatt importieren, QR-Label generieren und am Gebinde anbringen. Im Testzugang können Sie den Workflow mit ersten Stoffen prüfen — ohne Kreditkarte.',
  },
  ],
  closingCta: {

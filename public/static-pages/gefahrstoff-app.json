@@ -14,7 +14,7 @@
  "lead": "Ein Sicherheitsdatenblatt auf dem Büro-Server schützt niemanden am Regal. Mit Gefahrstoff-QR scannen Beschäftigte und Ersthelfer den QR-Code am Gebinde und sehen sofort GHS-Kennzeichnung, P-Sätze und Erste-Hilfe-Maßnahmen auf dem Smartphone.",
  "proofLine": "Pflicht aus TRGS 400: Beschäftigte müssen wirksam informiert werden — nicht irgendwann, sondern am Arbeitsplatz. Wer im Ernstfall erst Ordner sucht, verliert Sekunden mit Haftungsfolgen.",
  "primaryCta": {
- "label": "GQR kostenlos testen",
+ "label": "GQR testen",
  "href": "https://app.gefahrstoff-qr.de/register",
  "external": true
  },
@@ -113,7 +113,7 @@
  "eyebrow": "Praxisanwendung",
  "title": "Werkstatt, Baustelle, Produktion: Eine Architektur für jeden Einsatzort",
  "variant": "raised",
- "body": "<h3>Baustellen und temporäre Arbeitsplätze</h3><p>Auf Baustellen fehlt oft die grundlegende IT-Infrastruktur für klassische Softwarelösungen. Gefahrstoffe wandern mit den Subunternehmern und Teams. QR-Labels, die direkt auf die Behälter geklebt werden, lösen die Ortsbindung auf. Die SiFa pflegt die Daten zentral und mit Revisionsverlauf im Kataster; die Teams vor Ort scannen das Gebinde mit jedem handelsüblichen Smartphone, ohne dicke Excel-Mappen mitschleppen zu müssen.</p><h3>Produktion und Werkstätten</h3><p>Im Umgang mit Schmierstoffen, Industriereinigern oder Lacken ist die Unfallwahrscheinlichkeit hoch. Eine verschmutzte Arbeitsumgebung zerstört Papierdokumente schnell. Die mobile Ansicht liefert hier nicht nur Erste-Hilfe-Maßnahmen, sondern auch die exakte <strong>Betriebsanweisung nach § 14 GefStoffV</strong>. Das reduziert das Risiko, dass Mitarbeiter nach veralteten Word-Dokumenten arbeiten, die seit dem letzten Sicherheitsdatenblatt-Update nicht mehr manuell ausgetauscht wurden.</p><h3>Das Fundament: Verknüpfung zum digitalen Kataster</h3><p>Die mobile App-Ansicht ist keine isolierte Insellösung. Sie ist das Frontend für das zentrale Gefahrstoffkataster. Jede Änderung, die durch den KI-gestützten Sicherheitsdatenblatt-Import vorgenommen wird, synchronisiert sich in Echtzeit auf alle QR-Codes. Dies ermöglicht zudem einen strukturierten TRGS-510-Check. Für Unternehmen, die den ersten Schritt aus der Zettelwirtschaft machen wollen, bietet unsere kostenlose Vorlage einen Einstieg – der Wechsel zum mobilen QR-System ist danach das logische Upgrade zur besserer Nachweisführung.</p>"
+ "body": "<h3>Baustellen und temporäre Arbeitsplätze</h3><p>Auf Baustellen fehlt oft die grundlegende IT-Infrastruktur für klassische Softwarelösungen. Gefahrstoffe wandern mit den Subunternehmern und Teams. QR-Labels, die direkt auf die Behälter geklebt werden, lösen die Ortsbindung auf. Die SiFa pflegt die Daten zentral und mit Revisionsverlauf im Kataster; die Teams vor Ort scannen das Gebinde mit jedem handelsüblichen Smartphone, ohne dicke Excel-Mappen mitschleppen zu müssen.</p><h3>Produktion und Werkstätten</h3><p>Im Umgang mit Schmierstoffen, Industriereinigern oder Lacken ist die Unfallwahrscheinlichkeit hoch. Eine verschmutzte Arbeitsumgebung zerstört Papierdokumente schnell. Die mobile Ansicht liefert hier nicht nur Erste-Hilfe-Maßnahmen, sondern auch die exakte <strong>Betriebsanweisung nach § 14 GefStoffV</strong>. Das reduziert das Risiko, dass Mitarbeiter nach veralteten Word-Dokumenten arbeiten, die seit dem letzten Sicherheitsdatenblatt-Update nicht mehr manuell ausgetauscht wurden.</p><h3>Das Fundament: Verknüpfung zum digitalen Kataster</h3><p>Die mobile App-Ansicht ist keine isolierte Insellösung. Sie ist das Frontend für das zentrale Gefahrstoffkataster. Jede Änderung, die durch den KI-gestützten Sicherheitsdatenblatt-Import vorgenommen wird, synchronisiert sich in Echtzeit auf alle QR-Codes. Dies ermöglicht zudem einen strukturierten TRGS-510-Check. Für Unternehmen, die den ersten Schritt aus der Zettelwirtschaft machen wollen, bietet unsere Excel-Vorlage einen Einstieg – der Wechsel zum mobilen QR-System ist danach das logische Upgrade zur besserer Nachweisführung.</p>"
  }
  ],
  "features": {
@@ -175,14 +175,14 @@
  },
  {
  "question": "Wie starte ich mit QR-Codes am Gebinde?",
- "answer": "Stoff im Kataster anlegen, Sicherheitsdatenblatt importieren, QR-Label generieren und am Gebinde anbringen. Im kostenlosen Test können Sie den Workflow mit ersten Stoffen prüfen — ohne Kreditkarte."
+ "answer": "Stoff im Kataster anlegen, Sicherheitsdatenblatt importieren, QR-Label generieren und am Gebinde anbringen. Im Testzugang können Sie den Workflow mit ersten Stoffen prüfen — ohne Kreditkarte."
  }
  ],
  "closingCta": {
  "headline": "Sicherheit am Regal — nicht im Server-Raum",
  "subline": "Testen Sie QR-Notfallpass und mobile Stoffansicht mit Ihren realen Gebinden.",
  "primaryCta": {
- "label": "Jetzt kostenlos starten",
+ "label": "Testzugang starten",
  "href": "https://app.gefahrstoff-qr.de/register",
  "external": true
  },

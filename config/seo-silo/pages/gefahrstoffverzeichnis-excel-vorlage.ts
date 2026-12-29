@@ -7,9 +7,9 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  path: VORLAGE_LANDING_PATH,
  intent: 'excel-intercept',
  seo: {
- title: 'Gefahrstoffverzeichnis Excel-Vorlage: Gratis Download & Grenzen | GQR',
+ title: 'Gefahrstoffverzeichnis Excel-Vorlage: Download & Grenzen',
  description:
- 'Gratis Excel-Vorlage für § 6 GefStoffV und TRGS 400 — plus faktenbasiert, warum Tabellen bei BG-Audits scheitern und wann digitales Gefahrstoffmanagement sinnvoller ist.',
+ 'Excel-Vorlage für das Gefahrstoffverzeichnis nach § 6 GefStoffV zum Download. Dazu: wo Tabellen an Grenzen stoßen und wann Software sinnvoller ist.',
  ogImageAlt:
  'Excel-Vorlage Gefahrstoffverzeichnis — audit-tauglicher Einstieg und Upgrade zu Gefahrstoff-QR',
  canonicalPath: VORLAGE_LANDING_PATH,
@@ -19,14 +19,14 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  { label: 'Excel-Vorlage Gefahrstoffverzeichnis', href: VORLAGE_LANDING_PATH },
  ],
  hero: {
- eyebrow: 'Gratis Excel-Vorlage · § 6 GefStoffV · TRGS 400',
+ eyebrow: 'Excel-Vorlage · § 6 GefStoffV · TRGS 400',
  h1: 'Gefahrstoffverzeichnis Excel-Vorlage — strukturiert starten, Grenzen kennen',
  lead:
  'Sie suchen eine Vorlage für Ihr Gefahrstoffverzeichnis? Unsere XLSX deckt die Pflichtfelder ab, die SiFa und Prüfer typischerweise erwarten — als pragmatischer Einstieg vor dem nächsten BG-Audit.',
  proofLine:
  'Gut zu wissen: Die Vorlage deckt die Erfassung ab. SDB-Versionen und Änderungen halten Sie selbst nach. Wenn das zu viel wird, übernehmen Sie die Stoffe per PDF-Upload in Gefahrstoff-QR.',
  primaryCta: {
- label: 'Gratis Vorlage sichern',
+ label: 'Excel-Vorlage herunterladen',
  href: '#vorlage-download',
  external: false,
  },
@@ -90,14 +90,14 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  'Faustregel ab 15–20 Stoffen, mehreren Standorten oder wechselnden Lieferanten: Dann übersteigt die manuelle Pflege die Softwarekosten. GQR extrahiert Daten aus dem Sicherheitsdatenblatt per KI, führt ein Aktivitätsprotokoll und prüft TRGS-510-Lagerkonflikte — mit QR-Notfallpass am Gebinde für Ersthelfer.',
  },
  {
- question: 'Ist die Vorlage kostenlos und wo liegen die Daten bei GQR?',
+ question: 'Was brauche ich für den Download und wo liegen die Daten bei GQR?',
  answer:
- 'Ja. Der Download ist unverbindlich, ohne Kreditkarte. Für den Versand benötigen wir Ihre E-Mail; Verarbeitung gemäß Datenschutzerklärung. Sie erhalten die XLSX und optional praxisnahe Hinweise zum Gefahrstoffmanagement — Abmeldung jederzeit.',
+ 'Der Download ist unverbindlich, ohne Kreditkarte. Für den Versand benötigen wir Ihre E-Mail; Verarbeitung gemäß Datenschutzerklärung. Sie erhalten die XLSX und optional praxisnahe Hinweise zum Gefahrstoffmanagement — Abmeldung jederzeit.',
  },
  {
  question: 'Wie geht es nach dem Excel-Start mit GQR weiter?',
  answer:
- 'Viele Betriebe nutzen die Vorlage für die Erstaufnahme und wechseln bei wachsendem Bestand zu GQR: Sicherheitsdatenblatt hochladen, Felder prüfen, Verzeichnis exportieren — ohne erneutes Abtippen. Der kostenlose Einstieg umfasst die ersten Stoffe ohne Zahlungsdaten.',
+ 'Viele Betriebe nutzen die Vorlage für die Erstaufnahme und wechseln bei wachsendem Bestand zu GQR: Sicherheitsdatenblatt hochladen, Felder prüfen, Verzeichnis exportieren — ohne erneutes Abtippen. Der Testzugang umfasst bis zu 3 eigene Sicherheitsdatenblätter ohne Zahlungsdaten.',
  },
  ],
  closingCta: {

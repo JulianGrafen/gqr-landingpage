@@ -14,7 +14,7 @@
  "lead": "Sie evaluieren Software statt Tabellen? GQR führt Ihr Gefahrstoffverzeichnis mit Revisionsverlauf, extrahiert Sicherheitsdatenblätter automatisch und liefert Exports für Ihre Nachweisführung bei Prüfungen.",
  "proofLine": "Rechenbeispiel: 50 Stoffe × 20 Minuten manuelles Abtippen = über 16 Stunden Setup — plus jährliche Revisionen, CLP-Anpassungen bis Mai 2026 und fehlende Sicherheitsdatenblatt-Historie als Haftungsrisiko. Software amortisiert sich oft im ersten Audit-Zyklus.",
  "primaryCta": {
- "label": "GQR kostenlos testen",
+ "label": "GQR testen",
  "href": "https://app.gefahrstoff-qr.de/register",
  "external": true
  },
@@ -148,7 +148,7 @@
  },
  {
  "question": "Lohnt sich GQR für kleine Betriebe mit unter 20 Stoffen?",
- "answer": "Abhängig von Update-Frequenz und Haftungsexposition. Auch kleine Betriebe mit wenigen, aber hochriskanten Stoffen profitieren von schnellem Sicherheitsdatenblatt-Import und QR-Notfallpass. Der kostenlose Einstieg erlaubt einen Realitätscheck ohne IT-Projekt — ob sich der Wechsel lohnt, sehen Sie am Aufwand für die nächste Sicherheitsdatenblatt-Runde."
+ "answer": "Abhängig von Update-Frequenz und Haftungsexposition. Auch kleine Betriebe mit wenigen, aber hochriskanten Stoffen profitieren von schnellem Sicherheitsdatenblatt-Import und QR-Notfallpass. Der Testzugang erlaubt einen Realitätscheck ohne IT-Projekt — ob sich der Wechsel lohnt, sehen Sie am Aufwand für die nächste Sicherheitsdatenblatt-Runde."
  },
  {
  "question": "Wie unterstützt GQR die Gefährdungsbeurteilung nach TRGS 400?",
@@ -164,14 +164,14 @@
  },
  {
  "question": "Was kostet Gefahrstoff-QR?",
- "answer": "Einstieg kostenlos für die ersten Stoffe ohne Kreditkarte. Professional-Pakete skalieren mit Nutzerzahl und Standorten — in der Regel deutlich unter dem Jahresaufwand einer SiFa für manuelle Excel- und Word-Pflege. Konkrete Preise finden Sie auf der Homepage unter Preise."
+ "answer": "Im Testzugang prüfen Sie bis zu 3 eigene Sicherheitsdatenblätter ohne Kreditkarte. Professional-Pakete skalieren mit Nutzerzahl und Standorten — in der Regel deutlich unter dem Jahresaufwand einer SiFa für manuelle Excel- und Word-Pflege. Konkrete Preise finden Sie auf der Homepage unter Preise."
  }
  ],
  "closingCta": {
  "headline": "nachweisorientiertheit ist keine Tabellenfrage",
  "subline": "Testen Sie GQR mit Ihren echten Sicherheitsdatenblätter — und vergleichen Sie den Pflegeaufwand mit Ihrem Excel-Kataster.",
  "primaryCta": {
- "label": "Jetzt kostenlos starten",
+ "label": "Testzugang starten",
  "href": "https://app.gefahrstoff-qr.de/register",
  "external": true
  },

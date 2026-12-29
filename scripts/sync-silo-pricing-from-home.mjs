@@ -18,7 +18,7 @@ const TARGETS = [
     file: 'gefahrstoffmanagement-reinigungsfirma/index.html',
     headline: 'Skalieren Sie Ihre Compliance ohne Überraschungen',
     intro:
-      'Transparente Festpreise für Reinigungsbetriebe: TarifVorschau kostenlos, bezahlte Pakete ab 49&nbsp;&euro;/Monat bei Jahreszahlung (KMU Basis). Monatlich kündbar.',
+      'Transparente Festpreise für Reinigungsbetriebe: Testzugang ohne Kreditkarte, bezahlte Pakete ab 49&nbsp;&euro;/Monat bei Jahreszahlung (KMU Basis). Monatlich kündbar.',
   },
 ];
 

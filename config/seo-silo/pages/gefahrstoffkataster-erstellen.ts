@@ -49,7 +49,7 @@ export const KATASTER_ERSTELLEN_STEPS: SeoSiloStep[] = [
  'Hinweise zu Lagerkonflikten pro Lagerort mit Regeltext — statt manueller Matrix.',
  relatedLink: {
  href: '/trgs-510-zusammenlagerungs-check/',
- label: 'Zusammenlagerung nach TRGS 510 kostenlos prüfen',
+ label: 'Zusammenlagerung nach TRGS 510 prüfen',
  },
  },
  {
@@ -111,7 +111,7 @@ export const KATASTER_ERSTELLEN_SILO_CONFIG: SeoSiloPageConfig = {
  trustBullets: [
  '6 Schritte nach TRGS-Logik',
  'mit Revisionsverlauf von Anfang an',
- 'Kostenloser Einstieg ohne Kreditkarte',
+ 'Testzugang ohne Kreditkarte',
  ],
  },
  features: {
@@ -181,7 +181,7 @@ export const KATASTER_ERSTELLEN_SILO_CONFIG: SeoSiloPageConfig = {
  closingCta: {
  headline: 'Kataster erstellen — einmal richtig statt dreimal nacharbeiten',
  subline:
- 'Starten Sie mit Ihren echten Sicherheitsdatenblätter im kostenlosen Test. Schrittfolge oben, Beschleuniger in GQR.',
+ 'Starten Sie mit Ihren echten Sicherheitsdatenblätter im Testzugang. Schrittfolge oben, Beschleuniger in GQR.',
  primaryCta: {
  label: REGISTER_CTA_LABEL,
  href: 'https://app.gefahrstoff-qr.de/register',

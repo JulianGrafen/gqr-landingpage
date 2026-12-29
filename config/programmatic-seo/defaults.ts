@@ -16,4 +16,4 @@ export const DEFAULT_SLUG_HERO_SOLUTION =
 export const DEFAULT_SLUG_HERO_DEMO_CTA = { label: 'Ohne Login live testen', href: HOME_LIVE_DEMO_HREF } as const;
 
 /** Microcopy unter Hero-CTAs auf Produkt-Slugs. */
-export const SLUG_HERO_PROOF_LINE = '3 eigene SDBs kostenlos testen · ohne Kreditkarte · Hosting in Deutschland';
+export const SLUG_HERO_PROOF_LINE = '3 eigene SDBs testen · ohne Kreditkarte · Hosting in Deutschland';

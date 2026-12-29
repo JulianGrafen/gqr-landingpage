@@ -10,7 +10,7 @@ type LeadMagnetCtaProps = {
 };
 
 export function LeadMagnetCta({
-  title = 'Kostenlos testen',
+  title = 'Mit eigenen Sicherheitsdatenblättern testen',
   body = 'Übernehmen Sie strukturierte Daten aus Ihren echten Sicherheitsdatenblättern und prüfen Sie Freigaben im gewohnten Prozess — ohne langfristige Bindung.',
   ctaLabel = REGISTER_CTA_LABEL,
   ctaHref = 'https://app.gefahrstoff-qr.de/register',

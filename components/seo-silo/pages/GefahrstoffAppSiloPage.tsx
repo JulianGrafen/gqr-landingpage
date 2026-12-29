@@ -116,7 +116,7 @@ export function GefahrstoffAppSiloPage() {
  </Link>
  . Für Unternehmen, die den ersten Schritt aus der Zettelwirtschaft machen wollen, bietet unsere{' '}
  <Link href="/gefahrstoffverzeichnis-excel-vorlage/" className="gqr-link">
- kostenlose Vorlage
+ Excel-Vorlage
  </Link>{' '}
  einen Einstieg – der Wechsel zum mobilen QR-System ist danach das logische Upgrade zur besserer Nachweisführung.
  </p>

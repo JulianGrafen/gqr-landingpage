@@ -118,9 +118,9 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  // - diese Seite: kommerzieller Intent „Gefahrstoff-Software / Lösung Kfz“
  // - /wissen/gefahrstoffverzeichnis-muster-kfz-werkstatt/: informatorischer Muster-/Pflicht-Check,
  //   verlinkt per InternalSolutionBanner oben und unten hierher.
- metaTitle: 'Gefahrstoff-Software für Kfz-Werkstätten: Kostenlos testen',
+ metaTitle: 'Gefahrstoff-Software für Kfz-Werkstätten: SDB & QR-Codes',
  metaDescription:
- 'Software für Kfz-Werkstätten: SDB von Bremsenreiniger und Öl hochladen, Verzeichnis und Betriebsanweisungen prüfen, QR-Codes anbringen. Kostenlos testen.',
+ 'Software für Kfz-Werkstätten: SDB von Bremsenreiniger und Öl hochladen, Verzeichnis und Betriebsanweisungen prüfen, QR-Codes anbringen. Jetzt testen.',
  staticHero: {
  uspTiles: DEFAULT_USP_TILES,
  eyebrow: 'Gefahrstoff-Software für Kfz-Werkstätten',

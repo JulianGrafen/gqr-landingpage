@@ -47,7 +47,7 @@ const STRUC_DATA = {
  '@type': 'Offer',
  price: '0',
  priceCurrency: 'EUR',
- description: 'Kostenloser Einstieg zum Testen',
+ description: 'Testzugang mit bis zu 3 eigenen Sicherheitsdatenblättern',
  },
  featureList: [
  'Sicherheitsdatenblatt Extraktion',
@@ -203,7 +203,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  Einstiegskosten, schnell erklärt, überall verfügbar. Viele
  Suchanfragen nach{' '}
  <strong className="font-semibold text-[#c8d4e6]">
- Gefahrstoffkataster Software kostenlos
+ Gefahrstoffkataster Vorlage
  </strong>{' '}
  sind genau dieser Logik geschuldet — erst strukturieren, später
  optimieren. Der sachliche Nachteil: manuelles Abtippen aus dem
@@ -267,7 +267,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  <p>
  Nutzen Sie eine{' '}
  <strong className="font-semibold text-[#f0f6ff]">
- Gefahrstoffverzeichnis Vorlage Excel kostenlos
+ Gefahrstoffverzeichnis Vorlage Excel
  </strong>{' '}
  oder ein internes{' '}
  <strong className="font-semibold text-[#f0f6ff]">
@@ -526,7 +526,7 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  <div className="mx-auto max-w-[1160px]">
  <LeadMagnetCta
  title="Excel-Einstieg behalten — Automatisierung dazu nutzen"
- body="Starten Sie kostenlos: Struktur wie bei einer Vorlage, plus automatische Übernahme aus echten Sicherheitsdatenblätter. Keine Kreditkarte."
+ body="Starten Sie im Testzugang: Struktur wie bei einer Vorlage, plus automatische Übernahme aus echten Sicherheitsdatenblätter. Keine Kreditkarte."
  ctaLabel={REGISTER_CTA_LABEL}
  />
  <p className="mt-10 text-center text-sm text-[#8fa4c0]">

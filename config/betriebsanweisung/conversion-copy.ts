@@ -23,7 +23,7 @@ export const SUPPLIER_COMPATIBILITY_HINTS: Record<SubstanceClusterId, string> = 
 
 export const MOBILE_UPLOAD_FALLBACK = {
   label:
-    'Auf dem Smartphone unterwegs? Kostenlosen Account anlegen und das SDB später am Rechner hochladen →',
+    'Auf dem Smartphone unterwegs? Testzugang anlegen und das SDB später am Rechner hochladen →',
   utmContent: 'mobile-fallback',
 } as const;
 
