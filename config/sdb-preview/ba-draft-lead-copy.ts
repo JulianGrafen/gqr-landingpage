@@ -1,13 +1,13 @@
 /**
  * Lead-Magnet im SDB-Live-Ergebnis: E-Mail eingeben → BA-Entwurf (PDF) herunterladen.
  * Compliance: Entwurf ausschließlich als „KI-gestützter Entwurf (gemäß TRGS 555)“ mit
- * Vorprüfung zur fachlichen Freigabe durch SiFa / Arbeitgeber (§ 14 GefStoffV) bezeichnen.
+ * Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV) bezeichnen.
  */
 
 export const BA_DRAFT_LEAD_SOURCE = 'sdb-ba-entwurf-pdf';
 
 export const BA_DRAFT_COMPLIANCE_LINE =
-  'KI-gestützter Entwurf (gemäß TRGS 555). Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV).';
+  'KI-gestützter Entwurf (gemäß TRGS 555). Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV).';
 
 export const BA_DRAFT_LEAD_COPY = {
   eyebrow: 'Download',

@@ -55,7 +55,7 @@ export const PRODUCT_DEMO_TABS = {
       lead: 'Aus den SDB-Daten des Stoffs entsteht ein Entwurf, den Sie prüfen, bei Bedarf korrigieren und freigeben.',
       points: [
         'KI-gestützter Entwurf (gemäß TRGS 555)',
-        'Vorprüfung zur fachlichen Freigabe durch die SiFa / den Arbeitgeber (§ 14 GefStoffV)',
+        'Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber (§ 14 GefStoffV)',
         'Druckfertiges A4-PDF mit Firmenlogo',
       ],
       video: {

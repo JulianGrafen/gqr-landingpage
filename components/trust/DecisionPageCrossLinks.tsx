@@ -21,7 +21,7 @@ export function DecisionPageCrossLinks({ excludeId }: DecisionPageCrossLinksProp
             <li key={page.id}>
               <Link href={page.href} className="gqr-card gqr-card--flat block h-full no-underline">
                 <span className="block text-base font-bold text-gqr-text">{page.teaserTitle}</span>
-                <span className="mt-2 block text-sm leading-relaxed text-gqr-muted">{page.crossLinkText ?? page.teaserText}</span>
+                <span className="mt-2 block text-sm leading-relaxed text-gqr-muted">{page.teaserText}</span>
               </Link>
             </li>
           ))}

@@ -45,7 +45,7 @@ export const EXCEL_COMPARISON = {
     {
       criterion: 'Audit-Historie & Freigabe',
       manualWorkflow: 'Keine strukturierte Status-Verfolgung, Änderungen nicht nachvollziehbar',
-      gefahrstoffQrWorkflow: 'Revisionsverlauf je Änderung und klare Trennung zwischen Entwurf und fachlicher Freigabe durch SiFa / Arbeitgeber',
+      gefahrstoffQrWorkflow: 'Revisionsverlauf je Änderung und klare Trennung zwischen Entwurf und fachlicher Freigabe durch den Arbeitgeber',
     },
   ] satisfies ExcelComparisonRow[],
 } as const;

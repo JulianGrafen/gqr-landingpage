@@ -21,7 +21,7 @@ export function PricingDecisionLinks() {
             >
               <span className="text-base font-bold text-[#f0f6ff]">{page.teaserTitle}</span>
               <span className="mt-1.5 max-md:hidden text-sm leading-relaxed text-[#8fa4c0]">{page.teaserText}</span>
-              <span className="mt-3 max-md:hidden text-sm font-semibold text-teal-300" aria-hidden="true">
+              <span className="mt-auto max-md:hidden pt-3 text-sm font-semibold text-teal-300" aria-hidden="true">
                 Ansehen →
               </span>
             </a>
