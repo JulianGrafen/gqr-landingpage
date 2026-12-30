@@ -22,8 +22,8 @@ export function GefahrstoffkatasterErstellenSiloPage() {
  <LandingHeroWithMedia
  hero={KATASTER_ERSTELLEN_SILO_CONFIG.hero}
  image={{
- src: '/images/aktivitätsprotokoll.jpeg',
- alt: 'Aktivitäten-Protokoll in Gefahrstoff-QR: Nachweise mit Revisionsverlauf beim Gefahrstoffkataster erstellen',
+ src: '/images/aktivitaeten-protokoll-platzhalter.jpg',
+ alt: 'Aufbau des Aktivitäten-Protokolls in Gefahrstoff-QR: Nachweise mit Revisionsverlauf beim Gefahrstoffkataster erstellen',
  width: 1180,
  height: 665,
  }}

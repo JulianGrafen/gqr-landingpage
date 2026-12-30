@@ -34,12 +34,12 @@ export const PRICING_TRUST_ITEMS = [
   'Auch für mehrere Objekte & externe SiFas',
 ] as const;
 
-/** App-Ansichten, die Notfallansicht nur mit Platzhaltern statt Stoffdaten; Maße entsprechen der WebP-Datei (verhindert Layout-Shift). */
+/** App-Ansichten mit Platzhaltern statt Stoffdaten; Maße entsprechen der WebP-Datei (verhindert Layout-Shift). */
 export const PRODUCT_SCREENSHOTS = {
   directoryDesktop: {
-    src: '/images/landing-kataster-dashboard.png',
-    webpSrc: '/images/landing-kataster-dashboard.webp',
-    alt: 'Gefahrstoffverzeichnis in Gefahrstoff-QR: Tabelle mit Lieferant, SDB-Revision, Signalwort und GHS-Piktogrammen, filterbar nach Standort',
+    src: '/images/kataster-liste-platzhalter.png',
+    webpSrc: '/images/kataster-liste-platzhalter.webp',
+    alt: 'Aufbau des Gefahrstoffverzeichnisses in Gefahrstoff-QR mit Platzhaltern: Lieferant, Lagerort, SDB-Revision, Betriebsanweisung, Signalwort und GHS-Piktogramme',
     width: 1200,
     height: 765,
     orientation: 'landscape',

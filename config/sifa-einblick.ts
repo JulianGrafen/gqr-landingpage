@@ -62,9 +62,9 @@ export interface FooterLink {
 /**
  * Self-hosted (gleiche Domain, keine Drittanbieter-Cookies).
  * Optional per `NEXT_PUBLIC_SIFA_VIDEO_URL` überschreibbar, z. B. für ein CDN.
- * Lokale Entwicklung: Datei unter `public/videos/sifa-einblick.mp4` ablegen.
+ * Lokale Entwicklung: Datei unter `public/videos/sifa-einblick-platzhalter.mp4` ablegen.
  */
-const SIFA_VIDEO_FALLBACK_SRC = '/videos/sifa-einblick.mp4';
+const SIFA_VIDEO_FALLBACK_SRC = '/videos/sifa-einblick-platzhalter.mp4';
 
 function resolveSifaVideoSrc(): string {
   const configured = process.env.NEXT_PUBLIC_SIFA_VIDEO_URL?.trim();
@@ -73,7 +73,7 @@ function resolveSifaVideoSrc(): string {
 
 export const SIFA_VIDEO: SifaVideoConfig = {
   src: resolveSifaVideoSrc(),
-  posterSrc: '/images/sifa-einblick-poster.webp',
+  posterSrc: '/images/sifa-einblick-platzhalter.webp',
   mimeType: 'video/mp4',
   title: 'Einblick in Gefahrstoff-QR für selbstständige SiFas',
   loadErrorHint:
@@ -83,12 +83,12 @@ export const SIFA_VIDEO: SifaVideoConfig = {
 };
 
 export const SIFA_VIDEO_CHAPTERS: readonly VideoChapter[] = [
-  { startSeconds: 0, label: 'Ergebnis zuerst' },
-  { startSeconds: 35, label: 'SDB-Upload & Prüfung' },
-  { startSeconds: 90, label: 'TRGS 510, BA & Export' },
-  { startSeconds: 150, label: 'QR-Code, Mandanten & Audit' },
-  { startSeconds: 185, label: 'Konditionen & Datenschutz' },
-  { startSeconds: 240, label: 'Testzugang starten' },
+  { startSeconds: 0, label: 'Kataster' },
+  { startSeconds: 6, label: 'SDB-Upload & Prüfung' },
+  { startSeconds: 12, label: 'Hinweise nach TRGS 510' },
+  { startSeconds: 18, label: 'BA-Entwurf' },
+  { startSeconds: 24, label: 'QR-Code & Notfallansicht' },
+  { startSeconds: 30, label: 'Werke & Lagerorte' },
 ];
 
 export const SIFA_VIDEO_CHAPTERS_ARIA_LABEL = 'Kapitel im Video';
@@ -107,7 +107,7 @@ export const SIFA_HERO = {
   eyebrow: 'EINBLICK FÜR SELBSTSTÄNDIGE SIFAS & ARBEITSSCHUTZBÜROS',
   headline: 'Vom SDB zum Kataster in wenigen Klicks',
   subline:
-    'Sehen Sie direkt an einem Praxisbeispiel, wie Gefahrstoffverzeichnis, TRGS-510-Prüfung, BA-Entwurf nach TRGS 555, QR-Etiketten und Mandantenwechsel aufgebaut sind.',
+    'Sehen Sie an Beispielansichten mit Platzhaltern, wie Gefahrstoffverzeichnis, TRGS-510-Prüfung, BA-Entwurf nach TRGS 555, Notfallansicht per QR-Code und Werke aufgebaut sind.',
 } as const;
 
 // ---------------------------------------------------------------------------

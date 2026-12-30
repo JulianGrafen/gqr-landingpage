@@ -1,9 +1,9 @@
 /** Notfall-QR-Scan-Demo im Zigzag-Phone-Frame (#notfall-scan). */
 export const NOTFALL_QR_SCAN_DEMO = {
-  mp4Src: '/videos/notfall-qr-scan-demo.mp4?v=1',
+  mp4Src: '/videos/notfall-qr-scan-platzhalter.mp4',
   width: 320,
   height: 692,
-  title: 'QR-Scan mit der Gefahrstoff App am Gefahrstoffregal',
+  title: 'QR-Scan am Gebinde mit der Gefahrstoff App',
   ariaLabel:
-    'Smartphone scannt den Gefahrstoff-QR-Code; Verknüpfung zur Notfallansicht in der App',
+    'Ablauf mit Platzhaltern: Smartphone scannt den QR-Code am Gebinde und öffnet die Notfallansicht',
 } as const;

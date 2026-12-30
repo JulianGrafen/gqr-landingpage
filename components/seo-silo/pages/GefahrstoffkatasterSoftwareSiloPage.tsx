@@ -16,7 +16,7 @@ export function GefahrstoffkatasterSoftwareSiloPage() {
  <LandingHeroWithMedia
  hero={KATASTER_SOFTWARE_SILO_CONFIG.hero}
  image={{
- src: '/images/app-screenshot-dashboard.png',
+ src: '/images/kataster-app-platzhalter@2x.png',
  alt: 'Gefahrstoffkataster Software: Dashboard mit Status der Sicherheitsdatenblätter und Filtern',
  width: 1024,
  height: 580,

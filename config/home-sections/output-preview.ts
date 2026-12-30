@@ -16,7 +16,7 @@ export interface OutputPreviewPdfEmbed {
   title: string;
 }
 
-/** Gerasterte erste Seite des Beispiel-PDFs (scharf, A4-Format, ohne Browser-PDF-Viewer). */
+/** Aufbau der Betriebsanweisung mit Platzhaltern im A4-Format. */
 export interface OutputPreviewA4Image {
   src: string;
   alt: string;
@@ -38,8 +38,8 @@ export const OUTPUT_PREVIEW = {
       'Schriftgröße passt sich dem Inhalt für den Aushang an',
     ],
     a4Image: {
-      src: '/images/beispiel-ba-entwurf-a4.webp',
-      alt: 'Beispiel-Betriebsanweisung Bremsenreiniger als A4-Entwurf nach TRGS 555 mit GHS-Piktogrammen, Schutzmaßnahmen und Erster Hilfe',
+      src: '/images/ba-entwurf-platzhalter-a4.webp',
+      alt: 'Aufbau einer Betriebsanweisung als A4-Entwurf nach TRGS 555 mit Platzhaltern: Gefahren, Schutzmaßnahmen, Verhalten im Gefahrfall, Erste Hilfe und Entsorgung',
       width: 1240,
       height: 1744,
     } satisfies OutputPreviewA4Image,

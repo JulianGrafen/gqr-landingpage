@@ -29,8 +29,8 @@
  "Betriebsanweisung digital am Gebinde"
  ],
  "image": {
- "src": "/images/app-gefahrstoff-detail-mobile.jpg",
- "webpSrc": "/images/app-gefahrstoff-detail-mobile.webp",
+ "src": "/images/notfallansicht-platzhalter-mobile.jpg",
+ "webpSrc": "/images/notfallansicht-platzhalter-mobile.webp",
  "alt": "Gefahrstoff App: mobile Ansicht mit GHS-Piktogrammen, P-Sätzen und Notfall-Buttons",
  "width": 390,
  "height": 844,
@@ -51,7 +51,7 @@
  ],
  "media": {
  "kind": "video",
- "src": "/videos/notfall-qr-scan-demo.mp4?v=1",
+ "src": "/videos/notfall-qr-scan-platzhalter.mp4",
  "alt": "Smartphone scannt den Gefahrstoff-QR-Code; Verknüpfung zur Notfallansicht in der App",
  "title": "QR-Scan mit der Gefahrstoff App am Gefahrstoffregal",
  "width": 320,
