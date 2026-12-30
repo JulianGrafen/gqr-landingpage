@@ -91,7 +91,7 @@ export const REINIGUNG_KATASTER_ARTICLE_CRO: ArticleCroPage = {
     },
     {
       screenshot: PRODUCT_SCREENSHOTS.qrEmergencyMobile,
-      caption: 'QR-Notfallansicht nach dem Scan im Putzraum: Gefahren, Piktogramme und Notrufnummern auf dem Smartphone.',
+      caption: 'So ist die Notfallansicht nach dem Scan im Putzraum aufgebaut. Die Werte kommen aus Ihrem Gefahrstoffverzeichnis.',
     },
   ],
 

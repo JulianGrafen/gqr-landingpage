@@ -90,7 +90,7 @@ export const KATASTER_PFLICHTFELDER_ARTICLE_CRO: ArticleCroBlocks = {
     },
     {
       screenshot: PRODUCT_SCREENSHOTS.qrEmergencyMobile,
-      caption: 'QR-Notfallansicht nach dem Scan am Gebinde: Gefahren, Piktogramme und Notrufnummern auf dem Smartphone.',
+      caption: 'So ist die Notfallansicht nach dem Scan am Gebinde aufgebaut. Die Werte kommen aus Ihrem Gefahrstoffverzeichnis.',
     },
   ],
 
