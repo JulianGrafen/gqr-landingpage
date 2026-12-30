@@ -10,6 +10,7 @@ import {
  GEFAHrstoff_APP_SILO_CONFIG,
  GEFAHrstoff_APP_TYPES,
 } from '@/config/seo-silo/pages/gefahrstoff-app';
+import { PRODUCT_SCREENSHOTS } from '@/config/blog-cro/shared';
 import { NOTFALL_QR_SCAN_DEMO } from '@/config/home-sections/notfall-qr-scan-demo';
 
 export function GefahrstoffAppSiloPage() {
@@ -20,13 +21,7 @@ export function GefahrstoffAppSiloPage() {
  <LandingHeroWithMedia
  hero={GEFAHrstoff_APP_SILO_CONFIG.hero}
  imageVariant="portrait"
- image={{
- src: '/images/notfallansicht-ethanol-mobile.jpg',
- webpSrc: '/images/notfallansicht-ethanol-mobile.webp',
- alt: 'Notfallansicht für Ethanol nach dem QR-Scan: Signalwort, Piktogramm, Erste Hilfe, Tasten für Notruf und Giftnotruf',
- width: 590,
- height: 975,
- }}
+ image={PRODUCT_SCREENSHOTS.qrEmergencyMobile}
  />
  }
  >
