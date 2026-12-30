@@ -34,7 +34,7 @@ export const PRICING_TRUST_ITEMS = [
   'Auch für mehrere Objekte & externe SiFas',
 ] as const;
 
-/** Echte App-Ansichten; Maße entsprechen der WebP-Datei (verhindert Layout-Shift). */
+/** App-Ansichten, die Notfallansicht nur mit Platzhaltern statt Stoffdaten; Maße entsprechen der WebP-Datei (verhindert Layout-Shift). */
 export const PRODUCT_SCREENSHOTS = {
   directoryDesktop: {
     src: '/images/landing-kataster-dashboard.png',
@@ -45,9 +45,9 @@ export const PRODUCT_SCREENSHOTS = {
     orientation: 'landscape',
   },
   qrEmergencyMobile: {
-    src: '/images/notfallansicht-ethanol-mobile.jpg',
-    webpSrc: '/images/notfallansicht-ethanol-mobile.webp',
-    alt: 'Mobile QR-Notfallansicht: Signalwort, GHS-Piktogramm, Erste-Hilfe-Maßnahmen sowie Tasten für Notruf 112 und Giftnotruf',
+    src: '/images/notfallansicht-platzhalter-mobile.jpg',
+    webpSrc: '/images/notfallansicht-platzhalter-mobile.webp',
+    alt: 'Aufbau der Notfallansicht nach dem QR-Scan mit Platzhaltern: Signalwort, Produktname, GHS-Piktogramme, Erste-Hilfe-Maßnahmen, Tasten für Notruf 112 und Giftnotruf',
     width: 590,
     height: 975,
     orientation: 'portrait',
