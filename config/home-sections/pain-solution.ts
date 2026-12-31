@@ -29,7 +29,7 @@ export const PAIN_SOLUTION = {
     {
       situation: 'Begehung',
       before: 'SDB-Versionen in E-Mails suchen',
-      after: 'Ein Verzeichnis, Lücken rot markiert',
+      after: 'Ein Verzeichnis, fehlende Mengen rot markiert',
     },
     {
       situation: 'Mehrere Standorte',

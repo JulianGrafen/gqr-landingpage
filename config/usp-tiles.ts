@@ -23,7 +23,7 @@ export const DEFAULT_USP_TILES: readonly UspTile[] = [
   { icon: 'document', title: 'Kein Abtippen', text: 'SDB auslesen, jede Angabe mit Fundstelle' },
   { icon: 'warehouse', title: 'Lagerkonflikte sehen', text: 'TRGS-510-Hinweise je Lagerort' },
   QR_TILE,
-  { icon: 'audit', title: 'Lücken vor dem Audit', text: 'Fehlendes im Export rot markiert' },
+  { icon: 'audit', title: 'Lücken vor dem Audit', text: 'Fehlende Menge im Export rot markiert' },
 ];
 
 export const BETRIEBSANWEISUNG_USP_TILES: readonly UspTile[] = [
