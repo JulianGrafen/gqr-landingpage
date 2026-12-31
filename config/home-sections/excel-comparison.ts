@@ -30,7 +30,7 @@ export const EXCEL_COMPARISON = {
     {
       criterion: 'Aktualität & fehlende SDBs',
       manualWorkflow: 'Veraltete Versionen und unübersichtliche Lücken in Tabellen',
-      gefahrstoffQrWorkflow: 'Vorab-Erfassung ohne SDB möglich; fehlende Angaben werden im PDF und Excel rot markiert',
+      gefahrstoffQrWorkflow: 'Filter für Stoffe ohne SDB; eine fehlende Menge oder ein fehlendes SDB-Datum ist im PDF-Export rot unterlegt',
     },
     {
       criterion: 'Mehrere Standorte & Mandanten',

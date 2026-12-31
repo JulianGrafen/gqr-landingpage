@@ -54,7 +54,7 @@ export const AUDIENCE_SPLIT = {
         'Für freiberufliche Fachkräfte für Arbeitssicherheit und Ingenieurbüros, die Gefahrstoffverzeichnisse für mehrere Kundenbetriebe führen.',
       points: [
         'Saubere Trennung nach Mandant, Werk und Tätigkeit',
-        'Begehungs-Modus: Erfassung auch ohne SDB oder Mengenangabe',
+        'Excel-Import: Stofflisten übernehmen, auch ohne SDB',
         'Exporte als PDF oder Excel für die Betriebsprüfung',
         'Multi-Mandanten-Tarif mit monatlicher PDF-Rechnung',
       ],
