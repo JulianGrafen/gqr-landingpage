@@ -153,12 +153,12 @@ export const UNTERWEISUNG_VORLAGE_STRIKING = {
 } as const;
 
 export const KATASTER_ERSTELLEN_LASSEN_STRIKING = {
-  documentTitle: 'Gefahrstoffkataster erstellen lassen: Express oder digital',
-  title: 'Gefahrstoffkataster erstellen lassen: Express oder digital',
+  documentTitle: 'Gefahrstoffkataster erstellen lassen: Paket oder digital',
+  title: 'Gefahrstoffkataster erstellen lassen: Paket oder digital',
   metaDescription:
-    'Gefahrstoffkataster erstellen lassen: Express-Paket oder Aufbau mit SDB-Livetest und TRGS 510. BA-Entwurf zur fachlichen Prüfung. Ohne Login testen.',
+    'Gefahrstoffkataster erstellen lassen: Komplettpaket oder Aufbau mit SDB-Livetest und TRGS 510. BA-Entwurf zur fachlichen Prüfung. Ohne Login testen.',
   midPageCta: {
-    headline: 'Kataster: erst SDB testen, dann Express oder Selbstaufbau wählen',
+    headline: 'Kataster: erst SDB testen, dann Paket oder Selbstaufbau wählen',
     body: 'Laden Sie ein Lieferanten-PDF in den Livetest und prüfen Sie die Extraktion. Danach entscheiden Sie zwischen schlüsselfertigem Kickstart und eigenem Pflegeprozess im Account.',
     primaryLabel: 'SDB-Livetest auf der Startseite öffnen',
     secondaryLabel: 'Schrittfolge Gefahrstoffkataster',

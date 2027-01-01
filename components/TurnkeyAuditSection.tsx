@@ -45,7 +45,7 @@ function TurnkeyPillarList() {
 
 function TurnkeyFactsOverview() {
   return (
-    <dl className="m-0 grid gap-3 sm:grid-cols-2">
+    <dl className="m-0 grid gap-3 sm:grid-cols-3">
       {TURNKEY_AUDIT.facts.map((fact) => (
         <div key={fact.term}>
           <dt className="text-xs font-bold uppercase tracking-wide text-[#8fa4c0]">{fact.term}</dt>

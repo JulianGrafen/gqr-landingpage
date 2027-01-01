@@ -130,7 +130,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  'Bremsenreiniger, Öle, Lacke: Sicherheitsdatenblatt hochladen, KI-gestützten Entwurf für Verzeichnis und Betriebsanweisung prüfen, freigeben.',
  ],
  secondaryLinks: [
- { label: 'Kataster in 48 Stunden erstellen lassen', href: '/wissen/gefahrstoffkataster-erstellen-lassen/' },
+ { label: 'Kataster erstellen lassen', href: '/wissen/gefahrstoffkataster-erstellen-lassen/' },
  ],
  ctaRow: CEO_GEMINI_KFZ_HERO_CTA_ROW,
  },
