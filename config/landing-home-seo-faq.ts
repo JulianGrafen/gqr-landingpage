@@ -61,7 +61,7 @@ export const LANDING_HOME_EXPERT_FAQ: readonly SeoFaqItem[] = [
     question:
       'Welche Pflichtangaben muss ein Gefahrstoffverzeichnis nach § 6 Abs. 12 GefStoffV enthalten?',
     answer:
-      'Ein Gefahrstoffverzeichnis nach § 6 Abs. 12 GefStoffV enthält mindestens die Bezeichnung des Gefahrstoffs, die Einstufung bzw. die gefährlichen Eigenschaften (GHS-Gefahrenklassen und -kategorien), die verwendeten Mengenbereiche im Betrieb, die betroffenen Arbeitsbereiche und einen Verweis auf das aktuelle Sicherheitsdatenblatt. In Excel fehlen häufig die Verknüpfung zur gültigen SDB-Version und Zeitstempel pro Änderung. Gefahrstoff-QR strukturiert diese Pflichtfelder aus dem SDB-PDF als Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber und führt einen Revisionsverlauf.',
+      'Ein Gefahrstoffverzeichnis nach § 6 Abs. 12 GefStoffV enthält mindestens die Bezeichnung des Gefahrstoffs, die Einstufung bzw. die gefährlichen Eigenschaften (GHS-Gefahrenklassen und -kategorien), die verwendeten Mengenbereiche im Betrieb, die betroffenen Arbeitsbereiche und einen Verweis auf das aktuelle Sicherheitsdatenblatt. In Excel fehlen häufig die Verknüpfung zur gültigen SDB-Version und Zeitstempel pro Änderung. Gefahrstoff-QR liest Bezeichnung und Einstufung als Vorprüfung zur fachlichen Freigabe durch den Arbeitgeber aus dem SDB-PDF aus und führt einen Revisionsverlauf. Arbeitsbereich und aktuelle Lagermenge tragen Sie in der Software ein, die Mengenbereiche halten Sie gesondert fest.',
   },
   {
     question: 'Wie oft muss das Gefahrstoffverzeichnis aktualisiert werden?',
@@ -96,7 +96,7 @@ export const LANDING_HOME_EXPERT_FAQ: readonly SeoFaqItem[] = [
   {
     question: 'Ist Gefahrstoff-QR auch eine Chemikalienkataster Software?',
     answer:
-      'Ja, Chemikalienkataster, Gefahrstoffkataster und Gefahrstoffverzeichnis bezeichnen in der Praxis dieselbe Liste nach § 6 GefStoffV. Gefahrstoff-QR führt sie als digitale Gefahrstoffdatenbank mit Einstufung, Mengenbereich, Arbeitsbereich, Verweis auf das aktuelle Sicherheitsdatenblatt und Revisionsverlauf. Einen ausführlichen Vergleich der Software-Kategorien finden Sie im Leitfaden zur Gefahrstoffmanagement Software.',
+      'Ja, Chemikalienkataster, Gefahrstoffkataster und Gefahrstoffverzeichnis bezeichnen in der Praxis dieselbe Liste nach § 6 GefStoffV. Gefahrstoff-QR führt sie als digitale Gefahrstoffdatenbank mit Einstufung, aktueller Lagermenge, Arbeitsbereich, Verweis auf das aktuelle Sicherheitsdatenblatt und Revisionsverlauf. Die Mengenbereiche nach § 6 Abs. 12 GefStoffV halten Sie gesondert fest. Einen ausführlichen Vergleich der Software-Kategorien finden Sie im Leitfaden zur Gefahrstoffmanagement Software.',
   },
   {
     question: 'Wie aufwendig ist der Umstieg von Excel auf Gefahrstoff-QR?',

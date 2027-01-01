@@ -99,7 +99,7 @@ export interface CoreFeature {
 export const CORE_FEATURES: readonly CoreFeature[] = [
   {
     term: 'Gefahrstoffverzeichnis nach § 6 GefStoffV',
-    explanation: 'Digitales Verzeichnis mit Revisionsverlauf, Tätigkeitszuordnung und Verweis auf die gültige SDB-Version.',
+    explanation: 'Digitales Verzeichnis mit Revisionsverlauf, Tätigkeitszuordnung, aktueller Lagermenge und Verweis auf die gültige SDB-Version. Die Mengenbereiche nach § 6 Abs. 12 werden gesondert festgehalten.',
   },
   {
     term: 'TRGS 555 Entwurfs-Generator',

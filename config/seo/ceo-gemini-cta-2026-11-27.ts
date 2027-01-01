@@ -39,7 +39,7 @@ export const CEO_GEMINI_KFZ_POST_HERO_CTA: StrikingDistanceMidPageCtaCopy = {
 export const CEO_GEMINI_TRGS510_PRE_TOOL_CTA: StrikingDistanceMidPageCtaCopy = {
   headline: 'Lagerklassen-Check ergänzen: SDB-PDF testen',
   body:
-    'Nach der Matrix-Prüfung lohnt ein Blick auf Ihre Lieferanten-PDFs: Gefahrstoff-QR liest Lagerklassen und Pflichtangaben für das Verzeichnis als Entwurf aus.',
+    'Nach der Matrix-Prüfung lohnt ein Blick auf Ihre Lieferanten-PDFs: Gefahrstoff-QR liest Lagerklassen und Angaben für das Verzeichnis als Entwurf aus.',
   primaryLabel: 'SDB-Live-Test öffnen',
   primaryHref: HOME_LIVE_DEMO_PATH,
   secondaryLabel: 'Externe SiFa? Preise ansehen',

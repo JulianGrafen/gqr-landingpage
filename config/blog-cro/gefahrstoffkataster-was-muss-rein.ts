@@ -22,7 +22,7 @@ export const KATASTER_PFLICHTFELDER_ARTICLE_CRO: ArticleCroBlocks = {
   },
 
   outputPreview: {
-    eyebrow: 'So sieht ein vollständiger Kataster-Eintrag aus',
+    eyebrow: 'Beispiel für einen Kataster-Eintrag',
     productName: 'Isopropanol (2-Propanol)',
     pictogramCode: 'GHS02',
     fields: [
@@ -30,7 +30,7 @@ export const KATASTER_PFLICHTFELDER_ARTICLE_CRO: ArticleCroBlocks = {
       { label: 'Piktogramme', value: 'GHS02, GHS07' },
       { label: 'H-/P-Sätze', value: 'H225, H319, H336 / P210' },
       { label: 'Lagerklasse (TRGS 510)', value: '3' },
-      { label: 'Mengenbereich', value: 'bis 10 l' },
+      { label: 'Lagermenge', value: '10 l' },
       { label: 'Arbeitsbereich', value: 'Instandhaltung – Gefahrstoffschrank' },
     ],
     draftBadges: ['TRGS-555-BA-Entwurf', 'QR-Etikett für Gebinde & Schrank'],
@@ -60,9 +60,9 @@ export const KATASTER_PFLICHTFELDER_ARTICLE_CRO: ArticleCroBlocks = {
         extraction: 'Eigenes Feld je Produkt; die Angabe aus dem SDB wird übernommen, sofern vorhanden.',
       },
       {
-        criterion: 'Arbeitsbereich & Mengenbereich',
+        criterion: 'Arbeitsbereich & Menge',
         excel: 'Freitext, pro Standort in eine neue Zeile kopiert.',
-        extraction: 'Jedes Produkt ist einem Standort zugeordnet und danach filterbar; der Mengenbereich wird je Produkt geführt.',
+        extraction: 'Jedes Produkt ist einem Standort zugeordnet und danach filterbar. Geführt wird die aktuelle Lagermenge, den Mengenbereich nach § 6 Abs. 12 GefStoffV halten Sie gesondert fest.',
       },
       {
         criterion: 'Aktuelle SDB-Fassung',
@@ -96,7 +96,7 @@ export const KATASTER_PFLICHTFELDER_ARTICLE_CRO: ArticleCroBlocks = {
 
   closingCta: {
     headline: 'Prüfen Sie Ihr Kataster an einem echten Sicherheitsdatenblatt',
-    body: 'Laden Sie ein SDB aus Ihrem Bestand hoch und legen Sie den Verzeichnis-Eintrag neben die passende Zeile Ihrer Excel-Liste. So sehen Sie direkt, welche Pflichtangaben dort fehlen.',
+    body: 'Laden Sie ein SDB aus Ihrem Bestand hoch und legen Sie den Verzeichnis-Eintrag neben die passende Zeile Ihrer Excel-Liste. So sehen Sie direkt, welche Angaben aus dem Sicherheitsdatenblatt dort fehlen.',
     primaryCta: {
       label: 'SDB ohne Login testen',
       href: liveDemoHref(`${REF}-footer`),

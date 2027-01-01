@@ -11,7 +11,7 @@ Stand: 2026-12-29. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 
 ## Kernfunktionen
 
-- Gefahrstoffverzeichnis nach § 6 GefStoffV: Digitales Verzeichnis mit Revisionsverlauf, Tätigkeitszuordnung und Verweis auf die gültige SDB-Version.
+- Gefahrstoffverzeichnis nach § 6 GefStoffV: Digitales Verzeichnis mit Revisionsverlauf, Tätigkeitszuordnung, aktueller Lagermenge und Verweis auf die gültige SDB-Version. Die Mengenbereiche nach § 6 Abs. 12 werden gesondert festgehalten.
 - TRGS 555 Entwurfs-Generator: KI-gestützter Entwurf der Betriebsanweisung aus dem Lieferanten-SDB zur fachlichen Freigabe.
 - SDB-PDF-Datenextraktion: Auslesen der Sicherheitsdatenblätter mit Referenz auf den SDB-Abschnitt (Abschnitt 1 bis 16, z. B. SDB 1.1, 2.2, 8.2).
 - Multi-Mandanten- und Werksverwaltung für SiFas: Strikte Trennung nach Mandant, Werk und Tätigkeit in einem Zugang.
