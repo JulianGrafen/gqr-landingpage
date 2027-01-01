@@ -22,7 +22,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  eyebrow: 'Excel-Vorlage · § 6 GefStoffV · TRGS 400',
  h1: 'Gefahrstoffverzeichnis Excel-Vorlage — strukturiert starten, Grenzen kennen',
  lead:
- 'Sie suchen eine Vorlage für Ihr Gefahrstoffverzeichnis? Unsere XLSX deckt die Pflichtfelder ab, die SiFa und Prüfer typischerweise erwarten — als pragmatischer Einstieg vor dem nächsten BG-Audit.',
+ 'Sie suchen eine Vorlage für Ihr Gefahrstoffverzeichnis? Unsere XLSX enthält Spalten für die Mindestangaben nach § 6 Abs. 12 GefStoffV: Bezeichnung, Einstufung, Mengen, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt.',
  proofLine:
  'Gut zu wissen: Die Vorlage deckt die Erfassung ab. SDB-Versionen und Änderungen halten Sie selbst nach. Wenn das zu viel wird, übernehmen Sie die Stoffe per PDF-Upload in Gefahrstoff-QR.',
  primaryCta: {
@@ -39,31 +39,31 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  features: {
  sectionTitle: 'Was die Vorlage abdeckt — und was Sie selbst pflegen müssen',
  sectionSubline:
- 'Die XLSX ersetzt keine Sicherheitsfachkraft. Sie liefert Spalten und Logik für den Start — die inhaltliche Pflege bleibt bei Ihnen.',
+ 'Die XLSX ersetzt keine Sicherheitsfachkraft. Sie liefert die Spalten für den Start, die inhaltliche Pflege bleibt bei Ihnen.',
  items: [
  {
  id: 'pflichtfelder',
- title: 'Pflichtfelder nach § 6 GefStoffV',
+ title: 'Mindestangaben nach § 6 GefStoffV',
  description:
- 'Produktbezeichnung, Hersteller, H- und P-Sätze, Verwendungszweck, Lagerort und Mengen — strukturiert statt freier Zellen.',
+ 'Produktname, Einstufung mit H-Sätzen, Lagermenge, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt. Dazu CAS-Nummer, Signalwort und Hersteller.',
  },
  {
  id: 'trgs400',
  title: 'Bezug zur Gefährdungsbeurteilung (TRGS 400)',
  description:
- 'Das Verzeichnis ist die Datenbasis für die GB chemischer Stoffe. Die Vorlage trennt Erfassung und Bewertungsschritte nachvollziehbar.',
+ 'Das Verzeichnis ist die Grundlage für die Gefährdungsbeurteilung. Die Vorlage erfasst die Stoffe, die Bewertung dokumentieren Sie getrennt.',
  },
  {
- id: 'trgs510',
- title: 'Lagerklassen-Spalte für TRGS 510',
+ id: 'ausfuellhinweise',
+ title: 'Auswahllisten und Ausfüllhinweise',
  description:
- 'Platz für Lagerklassen und Hinweise zur Zusammenlagerung — die eigentliche Konfliktprüfung erfolgt bei Ihnen manuell oder in GQR automatisch.',
+ 'Signalwort und Einheit wählen Sie aus einer Liste. Das zweite Blatt erklärt jede Spalte. Eine Spalte für die Lagerklasse ergänzen Sie bei Bedarf selbst.',
  },
  {
- id: 'unterweisung',
- title: 'Unterweisungs-Referenz (§ 14 GefStoffV)',
+ id: 'excel-import',
+ title: 'Import in Gefahrstoff-QR',
  description:
- 'Spalte für letzte Unterweisung und Verantwortliche — Excel warnt nicht, wenn der jährliche Unterweisungsrhythmus reißt.',
+ 'Der Excel-Import übernimmt Produktname, CAS-Nummer, Signalwort und Hersteller. Die übrigen Angaben ergänzen Sie in der App. Enthalten im Testzugang, in KMU Pro und SiFa Multi-Mandant, nicht in KMU Basis.',
  },
  ],
  },

@@ -36,7 +36,7 @@ export const SIFA_SELBSTSTAENDIG = {
     {
       question: 'Kann ich Stoffe bei der Begehung erfassen, wenn kein SDB vorliegt?',
       answer:
-        'Ja. Im Begehungs-Modus erfassen Sie Produktnamen und Arbeitsbereiche vor Ort. Fehlende Pflichtangaben werden im Export markiert, damit Sie beim Nachreichen des Sicherheitsdatenblatts keine Lücken übersehen.',
+        'Ja, über eine Liste. Sie notieren Produktnamen und Hersteller vor Ort in einer Excel- oder CSV-Datei und importieren sie danach in den Lagerort des Kundenbetriebs. Die Software trägt als Menge vorläufig 1 kg ein und kennzeichnet die Stoffe zur Nachprüfung. Menge, Einstufung und Sicherheitsdatenblatt ergänzen Sie, sobald sie vorliegen.',
     },
     {
       question: 'Was kostet Gefahrstoff-QR für externe SiFas?',

@@ -17,7 +17,7 @@ Stand: 2026-12-29. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 - Multi-Mandanten- und Werksverwaltung für SiFas: Strikte Trennung nach Mandant, Werk und Tätigkeit in einem Zugang.
 - PDF- und Excel-Export mit GHS-Piktogrammen: Original-GHS-Piktogramme direkt im Gefahrstoffverzeichnis-PDF und im Excel-Export.
 - QR-Code-Notfallabruf: Erste-Hilfe- und Schutzmaßnahmen per Smartphone am Gebinde abrufbar, ohne App-Installation.
-- Erfassung ohne vorliegendes SDB: Gefahrstoffe lassen sich bei der Begehung vorab anlegen; fehlende Pflichtangaben werden im PDF- und Excel-Export farblich markiert.
+- Excel- und CSV-Import von Stofflisten: Vorhandene Stofflisten übernehmen, auch wenn das SDB noch fehlt, und Angaben danach ergänzen. Enthalten im Testzugang, in KMU Pro und SiFa Multi-Mandant, nicht in KMU Basis.
 - TRGS-510-Zusammenlagerungshinweise: Zuordnung der Lagerklasse und Konflikthinweise pro Lagerort.
 
 ## Differenzierung zu Excel
@@ -25,7 +25,7 @@ Stand: 2026-12-29. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 | Kriterium | Manuelle Pflege (Excel & Word) | Digitaler Workflow mit Gefahrstoff-QR |
 | --- | --- | --- |
 | SDB-Erfassung | Manuelles Suchen und Abtippen aus 16 SDB-Abschnitten | KI-gestütztes Auslesen mit direkter SDB-Abschnittsreferenz (z. B. SDB 1.1, 2.2, 8.2) |
-| Aktualität & fehlende SDBs | Veraltete Versionen und unübersichtliche Lücken in Tabellen | Vorab-Erfassung ohne SDB möglich; fehlende Angaben werden im PDF und Excel rot markiert |
+| Aktualität & fehlende SDBs | Veraltete Versionen und unübersichtliche Lücken in Tabellen | Filter für Stoffe ohne SDB; eine fehlende Menge oder ein fehlendes SDB-Datum ist im PDF-Export rot unterlegt |
 | Mehrere Standorte & Mandanten | Dutzende getrennte Excel-Dateien und Ordner | Zentrale Verwaltung mit Unterteilung nach Mandant, Werk und Tätigkeit |
 | Zugriff vor Ort per QR-Code (§ 14 GefStoffV) | Statische Papierordner, oft veraltet | Smartphone-Abruf von Erste-Hilfe- und Schutzmaßnahmen per QR-Code am Gebinde |
 | Audit-Historie & Freigabe | Keine strukturierte Status-Verfolgung, Änderungen nicht nachvollziehbar | Revisionsverlauf je Änderung und klare Trennung zwischen Entwurf und fachlicher Freigabe durch den Arbeitgeber |

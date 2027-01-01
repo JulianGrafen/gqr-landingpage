@@ -69,7 +69,7 @@ export function ExcelVorlageSiloPage() {
  >
  <h3>Der pragmatische Einstieg: Wann Excel ausreicht</h3>
  <p>
- Lassen Sie uns realistisch bleiben: Wenn Ihr Betrieb lediglich 10 Standard-Reinigungsmittel verwaltet, brauchen Sie keine komplexe Software. Nutzen Sie unsere XLSX-Vorlage. Sie liefert Ihnen die strukturierte Vorlage (Produktname, GHS-Kennzeichnung, Lagerklasse, Mengen, Verwendungsort), die Auditoren im ersten Schritt sehen wollen. Sie sparen sich die Formatierungsarbeit und haben ein solides Grundgerüst.
+ Lassen Sie uns realistisch bleiben: Wenn Ihr Betrieb lediglich 10 Standard-Reinigungsmittel verwaltet, brauchen Sie keine komplexe Software. Nutzen Sie unsere XLSX-Vorlage. Sie liefert Ihnen die strukturierte Vorlage (Produktname, Einstufung, Mengen, Arbeitsbereich, Verweis auf das Sicherheitsdatenblatt), die Auditoren im ersten Schritt sehen wollen. Sie sparen sich die Formatierungsarbeit und haben ein solides Grundgerüst.
  </p>
 
  <h3>Der Tipping-Point: Versteckte Personalkosten</h3>
