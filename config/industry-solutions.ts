@@ -1379,7 +1379,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  showSdbPreview: true,
  pseo: {
  aeoAnswer:
- 'Externe Fachkräfte für Arbeitssicherheit und Arbeitsschutzbüros führen für jeden Kundenbetrieb ein Gefahrstoffverzeichnis nach § 6 GefStoffV und Betriebsanweisungen nach TRGS 555. Sie prüfen und beraten fachlich, die Freigabe liegt beim Arbeitgeber des Kundenbetriebs. Gefahrstoff-QR unterstützt mit Mandantentrennung im SiFa Multi-Mandant-Tarif, KI-gestützten Entwürfen aus dem Sicherheitsdatenblatt, Begehungs-Modus und Exporten je Mandant.',
+ 'Externe Fachkräfte für Arbeitssicherheit und Arbeitsschutzbüros führen für jeden Kundenbetrieb ein Gefahrstoffverzeichnis nach § 6 GefStoffV und Betriebsanweisungen nach TRGS 555. Sie prüfen und beraten fachlich, die Freigabe liegt beim Arbeitgeber des Kundenbetriebs. Gefahrstoff-QR unterstützt mit Mandantentrennung im SiFa Multi-Mandant-Tarif, KI-gestützten Entwürfen aus dem Sicherheitsdatenblatt, Excel-Import für Stofflisten und Exporten je Mandant.',
  productsSectionTitle: 'Typische Mandanten-Situationen im Gefahrstoffalltag',
  productsSectionIntro:
  'Statt Einzelstoffe listet diese Tabelle wiederkehrende Pflichtthemen, die SiFas über verschiedene Kundenbetriebe hinweg begleiten.',
@@ -1412,7 +1412,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  product: 'Kfz-Betrieb mit Reinigern und Ölen',
  gebinde: 'Kanister, Aerosole',
  hazardKind: 'entzündbar',
- workplaceDuty: 'Begehungserfassung, später SDB nachreichen',
+ workplaceDuty: 'Stoffliste importieren, SDB später ergänzen',
  },
  {
  product: 'Labor oder Praxis mit Desinfektionsmitteln',
@@ -1459,7 +1459,7 @@ export const industrySolutions: Record<IndustrySlug, IndustrySolution> = {
  {
  question: 'Wie hilft Gefahrstoff-QR, wenn beim Rundgang kein SDB vorliegt?',
  answer:
- 'Im Begehungs-Modus erfassen Sie Stoffe ohne vorliegendes Sicherheitsdatenblatt oder Mengenangabe. Offene Felder werden im Export farblich markiert und können später nachgepflegt werden, wenn der Kunde das PDF nachreicht. So entsteht kein Leerloch im externen Mandantenverzeichnis zwischen zwei Begehungen am Kundenbetrieb.',
+ 'Halten Sie die Produkte beim Rundgang in einer Tabelle fest und laden Sie diese per Excel-Import in das Verzeichnis des Mandanten. Pflicht ist nur der Produktname. Die importierten Stoffe sind Entwürfe: Mengen, Gefahrenhinweise und Tätigkeit prüfen und ergänzen Sie, wenn der Kunde das Sicherheitsdatenblatt schickt. Im PDF-Export bleibt das fehlende SDB-Datum rot unterlegt.',
  },
  {
  question: 'Was bleibt bei der fachlichen Verantwortung der SiFa?',

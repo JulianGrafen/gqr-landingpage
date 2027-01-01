@@ -18,7 +18,7 @@ export const LANDING_HOME_PURCHASE_FAQ: readonly SeoFaqItem[] = [
   {
     question: 'Eignet sich Gefahrstoff-QR für externe SiFas mit mehreren Mandanten?',
     answer:
-      'Ja, Gefahrstoff-QR bietet für externe SiFas und Ingenieurbüros eine Multi-Mandanten-Verwaltung, in der Kundenbetriebe als Mandanten, darunter Werke und Arbeitsbereiche bzw. Tätigkeiten strikt getrennt geführt werden. Bei der Begehung lassen sich Gefahrstoffe auch ohne vorliegendes Sicherheitsdatenblatt oder Mengenangabe vorab erfassen. Fehlende Angaben werden im Export farblich markiert und können später nachgepflegt werden.',
+      'Ja, Gefahrstoff-QR bietet für externe SiFas und Ingenieurbüros eine Multi-Mandanten-Verwaltung, in der Kundenbetriebe als Mandanten, darunter Werke und Arbeitsbereiche bzw. Tätigkeiten strikt getrennt geführt werden. Stofflisten Ihrer Kunden übernehmen Sie per Excel-Import, auch wenn noch Sicherheitsdatenblätter fehlen. Über den Filter „Ohne SDB-PDF“ sehen Sie, wo noch etwas nachzureichen ist.',
   },
   {
     question: 'Wie viele Mandantenbetriebe sind im SiFa Multi-Mandant-Tarif enthalten?',
