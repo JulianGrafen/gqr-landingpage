@@ -7,7 +7,7 @@ import {
   ROI_SUBSTANCE_SLIDER,
   defaultHourlyRateEur,
 } from '@/lib/roi-calculator/computeTimeSavings';
-import { ROI_COPY, formatCtaHours } from '@/lib/roi-calculator/roi-copy';
+import { ROI_COPY } from '@/lib/roi-calculator/roi-copy';
 
 export const ROI_SECTION_ID = 'roi-rechner';
 const HEADLINE_ID = 'roiCalculatorHeadline';
@@ -188,11 +188,7 @@ export function RoiCalculatorSection() {
             </div>
 
             <a className="roi-card__cta mt-5" href={HOME_PRIMARY_CTA.href}>
-              {ROI_COPY.ctaPrefix}
-              <span className="roi-card__cta-hours" data-roi-cta-hours="">
-                {formatCtaHours(view.savedHoursLabel)}
-              </span>
-              {ROI_COPY.ctaSuffix}
+              {HOME_PRIMARY_CTA.label}
             </a>
             <p className="roi-card__microcopy">{ROI_COPY.microcopy}</p>
             <p className="mt-3 text-center text-xs text-[#8fa4c0]">{ROI_COPY.assumption}</p>

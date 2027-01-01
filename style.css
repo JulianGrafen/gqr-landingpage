@@ -4408,10 +4408,6 @@ a.roi-card__cta:focus-visible {
   outline-offset: 3px;
 }
 
-.roi-card__cta-hours {
-  font-variant-numeric: tabular-nums;
-}
-
 .roi-card__microcopy {
   margin: 0.55rem 0 0;
   text-align: center;
