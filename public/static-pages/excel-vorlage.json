@@ -11,7 +11,7 @@
  "hero": {
  "eyebrow": "Excel-Vorlage · § 6 GefStoffV · TRGS 400",
  "h1": "Gefahrstoffverzeichnis Excel-Vorlage — strukturiert starten, Grenzen kennen",
- "lead": "Sie suchen eine Vorlage für Ihr Gefahrstoffverzeichnis? Unsere XLSX deckt die Pflichtfelder ab, die SiFa und Prüfer typischerweise erwarten — als pragmatischer Einstieg vor dem nächsten BG-Audit.",
+ "lead": "Sie suchen eine Vorlage für Ihr Gefahrstoffverzeichnis? Unsere XLSX enthält Spalten für die Mindestangaben nach § 6 Abs. 12 GefStoffV: Bezeichnung, Einstufung, Mengen, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt.",
  "proofLine": "Wichtig vorab: Excel erfüllt die Informationspflicht nach § 6 GefStoffV nicht automatisch. Ohne Sicherheitsdatenblatt-Historie mit Revisionsverlauf-Historie und nachvollziehbare Änderungen riskieren Betriebe Nachweise bei Behörden- und BG-Kontrollen — besonders seit der CLP-Anpassungspflicht für Gemische (Übergangsfrist bis Mai 2026).",
  "primaryCta": {
  "label": "Excel-Vorlage herunterladen",
@@ -79,32 +79,32 @@
  "eyebrow": "Realitätscheck & Leitfaden",
  "title": "Von der Erstaufnahme zur Automatisierung mit Revisionsverlauf",
  "variant": "raised",
- "body": "<h3>Der pragmatische Einstieg: Wann Excel ausreicht</h3><p>Lassen Sie uns realistisch bleiben: Wenn Ihr Betrieb lediglich 10 Standard-Reinigungsmittel verwaltet, brauchen Sie keine komplexe Software. Nutzen Sie unsere XLSX-Vorlage. Sie liefert Ihnen die strukturierte Vorlage (Produktname, GHS-Kennzeichnung, Lagerklasse, Mengen, Verwendungsort), die Auditoren im ersten Schritt sehen wollen. Sie sparen sich die Formatierungsarbeit und haben ein solides Grundgerüst.</p><h3>Der Tipping-Point: Versteckte Personalkosten</h3><p>Der faktische Nachteil der Vorlage ist der manuelle Wartungsaufwand. Auch Excel verursacht Kosten. Wenn Ihre Sicherheitsfachkraft (bei einem Stundensatz von 60 € bis 80 €) wöchentlich mehrere Stunden damit verbringt, Hersteller-Websites nach Sicherheitsdatenblatt-Updates abzusuchen, PDF-Texte in Tabellen zu kopieren und Word-Betriebsanweisungen zu formatieren, übersteigen die Prozesskosten die Lizenzgebühren für ein automatisiertes SaaS-Tool um ein Vielfaches.</p><h3>Die rationale Alternative: Digitales Gefahrstoffmanagement</h3><p>Sobald Sie Stoffe substituieren, Gefahrstoffe lagern oder externe Dienstleister auf dem Gelände haben, wird der manuelle Weg unwirtschaftlich und riskant. Ein System wie GQR extrahiert die Daten aus dem Sicherheitsdatenblatt per KI, führt das gesetzlich geforderte Aktivitätsprotokoll im Hintergrund protokolliert und schlägt die Brücke zum Einsatzort: <strong>Notfallinformationen werden direkt per QR-Code am Fass abgerufen</strong> – dort, wo Ersthelfer sie in Sekunden benötigen.</p><div id=\"vorlage-download\" style=\"background: #f5f5f5; padding: 2rem; border-radius: 0.5rem; margin-top: 2rem; scroll-margin-top: 7rem;\"><h3 style=\"margin-top: 0; margin-bottom: 0.5rem; font-size: 1.125rem; font-weight: 600;\">Der erste Schritt: Excel-Vorlage herunterladen</h3><p style=\"margin: 0.5rem 0 1rem 0; font-size: 0.875rem; color: #666;\">Nutzen Sie unsere strukturierte Excel-Vorlage für Ihr Gefahrstoffverzeichnis — mit allen Pflichtfeldern nach § 6 GefStoffV.</p><p style=\"margin: 0.5rem 0;\"><strong>Hinweis:</strong> Formular-Integration in dieser HTML-Version nicht vorhanden. Bitte verwenden Sie die React-Version auf <code>/gefahrstoffverzeichnis-excel-vorlage/</code> zum Download.</p><h4 style=\"margin-top: 2rem; margin-bottom: 0.5rem; font-size: 1rem; font-weight: 600;\">Bereit für echte Automatisierung?</h4><p style=\"margin: 0.5rem 0 1rem 0; font-size: 0.875rem; color: #666;\">Überspringen Sie das manuelle Abtippen. Laden Sie Ihre ersten Sicherheitsdatenblätter direkt hoch und lassen Sie die KI das Verzeichnis erstellen.</p><a href=\"https://app.gefahrstoff-qr.de/register\" style=\"display: inline-block; padding: 0.625rem 1.25rem; background: #0066cc; color: white; text-decoration: none; border-radius: 0.375rem; font-size: 0.875rem; font-weight: 500;\">GQR ohne Kreditkarte testen</a></div>"
+ "body": "<h3>Der pragmatische Einstieg: Wann Excel ausreicht</h3><p>Lassen Sie uns realistisch bleiben: Wenn Ihr Betrieb lediglich 10 Standard-Reinigungsmittel verwaltet, brauchen Sie keine komplexe Software. Nutzen Sie unsere XLSX-Vorlage. Sie liefert Ihnen die strukturierte Vorlage (Produktname, Einstufung, Mengen, Arbeitsbereich, Verweis auf das Sicherheitsdatenblatt), die Auditoren im ersten Schritt sehen wollen. Sie sparen sich die Formatierungsarbeit und haben ein solides Grundgerüst.</p><h3>Der Tipping-Point: Versteckte Personalkosten</h3><p>Der faktische Nachteil der Vorlage ist der manuelle Wartungsaufwand. Auch Excel verursacht Kosten. Wenn Ihre Sicherheitsfachkraft (bei einem Stundensatz von 60 € bis 80 €) wöchentlich mehrere Stunden damit verbringt, Hersteller-Websites nach Sicherheitsdatenblatt-Updates abzusuchen, PDF-Texte in Tabellen zu kopieren und Word-Betriebsanweisungen zu formatieren, übersteigen die Prozesskosten die Lizenzgebühren für ein automatisiertes SaaS-Tool um ein Vielfaches.</p><h3>Die rationale Alternative: Digitales Gefahrstoffmanagement</h3><p>Sobald Sie Stoffe substituieren, Gefahrstoffe lagern oder externe Dienstleister auf dem Gelände haben, wird der manuelle Weg unwirtschaftlich und riskant. Ein System wie GQR extrahiert die Daten aus dem Sicherheitsdatenblatt per KI, führt das gesetzlich geforderte Aktivitätsprotokoll im Hintergrund protokolliert und schlägt die Brücke zum Einsatzort: <strong>Notfallinformationen werden direkt per QR-Code am Fass abgerufen</strong> – dort, wo Ersthelfer sie in Sekunden benötigen.</p><div id=\"vorlage-download\" style=\"background: #f5f5f5; padding: 2rem; border-radius: 0.5rem; margin-top: 2rem; scroll-margin-top: 7rem;\"><h3 style=\"margin-top: 0; margin-bottom: 0.5rem; font-size: 1.125rem; font-weight: 600;\">Der erste Schritt: Excel-Vorlage herunterladen</h3><p style=\"margin: 0.5rem 0 1rem 0; font-size: 0.875rem; color: #666;\">Nutzen Sie unsere strukturierte Excel-Vorlage für Ihr Gefahrstoffverzeichnis — mit allen Pflichtfeldern nach § 6 GefStoffV.</p><p style=\"margin: 0.5rem 0;\"><strong>Hinweis:</strong> Formular-Integration in dieser HTML-Version nicht vorhanden. Bitte verwenden Sie die React-Version auf <code>/gefahrstoffverzeichnis-excel-vorlage/</code> zum Download.</p><h4 style=\"margin-top: 2rem; margin-bottom: 0.5rem; font-size: 1rem; font-weight: 600;\">Bereit für echte Automatisierung?</h4><p style=\"margin: 0.5rem 0 1rem 0; font-size: 0.875rem; color: #666;\">Überspringen Sie das manuelle Abtippen. Laden Sie Ihre ersten Sicherheitsdatenblätter direkt hoch und lassen Sie die KI das Verzeichnis erstellen.</p><a href=\"https://app.gefahrstoff-qr.de/register\" style=\"display: inline-block; padding: 0.625rem 1.25rem; background: #0066cc; color: white; text-decoration: none; border-radius: 0.375rem; font-size: 0.875rem; font-weight: 500;\">GQR ohne Kreditkarte testen</a></div>"
  }
  ],
  "features": {
  "sectionTitle": "Was die Vorlage abdeckt — und was Sie selbst pflegen müssen",
- "sectionSubline": "Die XLSX ersetzt keine Sicherheitsfachkraft. Sie liefert Spalten und Logik für den Start — die inhaltliche Pflege bleibt bei Ihnen.",
+ "sectionSubline": "Die XLSX ersetzt keine Sicherheitsfachkraft. Sie liefert die Spalten für den Start, die inhaltliche Pflege bleibt bei Ihnen.",
  "items": [
  {
  "id": "pflichtfelder",
- "title": "Pflichtfelder nach § 6 GefStoffV",
- "description": "Produktbezeichnung, Hersteller, H- und P-Sätze, Verwendungszweck, Lagerort und Mengen — strukturiert statt freier Zellen."
+ "title": "Mindestangaben nach § 6 GefStoffV",
+ "description": "Produktname, Einstufung mit H-Sätzen, Lagermenge, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt. Dazu CAS-Nummer, Signalwort und Hersteller."
  },
  {
  "id": "trgs400",
  "title": "Bezug zur Gefährdungsbeurteilung (TRGS 400)",
- "description": "Das Verzeichnis ist die Datenbasis für die GB chemischer Stoffe. Die Vorlage trennt Erfassung und Bewertungsschritte nachvollziehbar."
+ "description": "Das Verzeichnis ist die Grundlage für die Gefährdungsbeurteilung. Die Vorlage erfasst die Stoffe, die Bewertung dokumentieren Sie getrennt."
  },
  {
- "id": "trgs510",
- "title": "Lagerklassen-Spalte für TRGS 510",
- "description": "Platz für Lagerklassen und Hinweise zur Zusammenlagerung — die eigentliche Konfliktprüfung erfolgt bei Ihnen manuell oder in GQR automatisch."
+ "id": "ausfuellhinweise",
+ "title": "Auswahllisten und Ausfüllhinweise",
+ "description": "Signalwort und Einheit wählen Sie aus einer Liste. Das zweite Blatt erklärt jede Spalte. Eine Spalte für die Lagerklasse ergänzen Sie bei Bedarf selbst."
  },
  {
- "id": "unterweisung",
- "title": "Unterweisungs-Referenz (§ 14 GefStoffV)",
- "description": "Spalte für letzte Unterweisung und Verantwortliche — Excel warnt nicht, wenn der jährliche Unterweisungsrhythmus reißt."
+ "id": "excel-import",
+ "title": "Import in Gefahrstoff-QR",
+ "description": "Der Excel-Import übernimmt Produktname, CAS-Nummer, Signalwort und Hersteller. Die übrigen Angaben ergänzen Sie in der App. Enthalten im Testzugang, in KMU Pro und SiFa Multi-Mandant, nicht in KMU Basis."
  }
  ]
  },

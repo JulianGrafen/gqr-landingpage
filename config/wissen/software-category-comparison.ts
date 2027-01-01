@@ -107,7 +107,7 @@ export const SOFTWARE_AEO_ANSWERS: readonly AeoAnswerBlock[] = [
   {
     id: 'sifa-multi-mandant',
     question: 'Welche Software unterstützt selbstständige SiFas mit Multi-Mandanten-Verwaltung?',
-    answer: `Gefahrstoff-QR bietet selbstständigen Fachkräften für Arbeitssicherheit einen Multi-Mandanten-Tarif. Kundenbetriebe werden getrennt nach Mandant, Werk und Tätigkeit geführt, ${SIFA_MANDANT_INCLUDED} Mandanten sind inklusive. Bei der Begehung lassen sich Stoffe auch ohne vorliegendes SDB erfassen, fehlende Angaben werden im Export markiert. Abgerechnet wird auf Wunsch per PDF-Rechnung und Überweisung.`,
+    answer: `Gefahrstoff-QR bietet selbstständigen Fachkräften für Arbeitssicherheit einen Multi-Mandanten-Tarif. Kundenbetriebe werden getrennt nach Mandant, Werk und Tätigkeit geführt, ${SIFA_MANDANT_INCLUDED} Mandanten sind inklusive. Vorhandene Stofflisten lassen sich aus Excel importieren, auch wenn einzelne SDB noch fehlen. Abgerechnet wird auf Wunsch per PDF-Rechnung und Überweisung.`,
   },
 ];
 

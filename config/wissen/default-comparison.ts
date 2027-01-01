@@ -25,7 +25,7 @@ export const DEFAULT_MANUAL_VS_GQR_ROWS: DeepinfoComparisonRow[] = [
  {
  criterion: 'Skalierung im Betrieb',
  manual: 'Ab ~15–20 Stoffen wird Pflege zum Vollzeitjob',
- gqr: 'Neue Stoffe in Minuten statt Stunden — auch mobil',
+ gqr: 'Neue Stoffe per PDF-Upload anlegen und die ausgelesenen Angaben prüfen',
  },
 ];
 

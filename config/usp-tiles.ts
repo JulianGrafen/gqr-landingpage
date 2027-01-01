@@ -23,7 +23,7 @@ export const DEFAULT_USP_TILES: readonly UspTile[] = [
   { icon: 'document', title: 'Kein Abtippen', text: 'SDB auslesen, jede Angabe mit Fundstelle' },
   { icon: 'warehouse', title: 'Lagerkonflikte sehen', text: 'TRGS-510-Hinweise je Lagerort' },
   QR_TILE,
-  { icon: 'audit', title: 'Lücken vor dem Audit', text: 'Fehlendes im Export rot markiert' },
+  { icon: 'audit', title: 'Lücken vor dem Audit', text: 'Fehlende Menge im Export rot markiert' },
 ];
 
 export const BETRIEBSANWEISUNG_USP_TILES: readonly UspTile[] = [
@@ -36,6 +36,6 @@ export const BETRIEBSANWEISUNG_USP_TILES: readonly UspTile[] = [
 export const SIFA_USP_TILES: readonly UspTile[] = [
   { icon: 'clients', title: 'Mandanten getrennt', text: 'Nach Betrieb, Werk und Tätigkeit' },
   { icon: 'document', title: 'Kein Abtippen', text: 'SDB auslesen, jede Angabe mit Fundstelle' },
-  { icon: 'approval', title: 'Begehungs-Modus', text: 'Stoffe erfassen, auch ohne SDB' },
+  { icon: 'approval', title: 'Excel-Import', text: 'Stofflisten übernehmen, auch ohne SDB' },
   { icon: 'audit', title: 'Export je Mandant', text: 'Verzeichnis als PDF und Excel' },
 ];

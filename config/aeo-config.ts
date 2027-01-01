@@ -122,8 +122,8 @@ export const CORE_FEATURES: readonly CoreFeature[] = [
     explanation: 'Erste-Hilfe- und Schutzmaßnahmen per Smartphone am Gebinde abrufbar, ohne App-Installation.',
   },
   {
-    term: 'Erfassung ohne vorliegendes SDB',
-    explanation: 'Gefahrstoffe lassen sich bei der Begehung vorab anlegen; fehlende Pflichtangaben werden im PDF- und Excel-Export farblich markiert.',
+    term: 'Excel- und CSV-Import von Stofflisten',
+    explanation: 'Vorhandene Stofflisten übernehmen, auch wenn das SDB noch fehlt, und Angaben danach ergänzen. Enthalten im Testzugang, in KMU Pro und SiFa Multi-Mandant, nicht in KMU Basis.',
   },
   {
     term: 'TRGS-510-Zusammenlagerungshinweise',
