@@ -100,7 +100,7 @@ export const CASE_STUDIES: readonly CaseStudy[] = [
         id: 'lagerorte',
         title: 'Zuordnung zu mehreren Lagerorten',
         description:
-          'Jeder Stoff wurde den tatsächlichen Lagerorten (Werkstatt, Lagerraum, Gefahrstoffschrank) zugeordnet, inklusive Mengenbereich. Hinweise zur Zusammenlagerung nach TRGS 510 wurden je Raum geprüft.',
+          'Jeder Stoff wurde den tatsächlichen Lagerorten (Werkstatt, Lagerraum, Gefahrstoffschrank) zugeordnet. Hinweise zur Zusammenlagerung nach TRGS 510 wurden je Raum geprüft.',
         regulatoryRef: 'TRGS 510',
       },
       {
