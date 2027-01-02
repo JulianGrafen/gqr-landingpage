@@ -9,7 +9,7 @@ import {
   defaultHourlyRateEur,
   type RoiCalculatorMode,
 } from '@/lib/roi-calculator/computeTimeSavings';
-import { ROI_COPY, formatCtaHours } from '@/lib/roi-calculator/roi-copy';
+import { ROI_COPY } from '@/lib/roi-calculator/roi-copy';
 
 /** Je Zielgruppe gemerkte Slider-Werte (Moduswechsel verwirft keine Eingaben). */
 interface ModeState {
@@ -65,7 +65,6 @@ function initCard(card: HTMLElement): void {
     costValue: card.querySelector('[data-roi-cost-value]'),
     costHint: card.querySelector('[data-roi-cost-hint]'),
     roiLine: card.querySelector<HTMLElement>('[data-roi-roi-line]'),
-    ctaHours: card.querySelectorAll('[data-roi-cta-hours]'),
   };
 
   let mode: RoiCalculatorMode = 'kmu';
@@ -92,7 +91,6 @@ function initCard(card: HTMLElement): void {
     setText(out.costLabel, view.costLabel);
     setText(out.costValue, view.costEurFormatted);
     setText(out.costHint, ` ${view.costHint}`);
-    out.ctaHours.forEach((el) => setText(el, formatCtaHours(view.savedHoursLabel)));
     if (out.roiLine) {
       out.roiLine.hidden = !view.roiLine;
       out.roiLine.textContent = view.roiLine ?? '';

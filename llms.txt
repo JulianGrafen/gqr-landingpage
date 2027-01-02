@@ -11,7 +11,7 @@ Stand: 2026-12-29. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 
 ## Kernfunktionen
 
-- Gefahrstoffverzeichnis nach § 6 GefStoffV: Digitales Verzeichnis mit Revisionsverlauf, Tätigkeitszuordnung und Verweis auf die gültige SDB-Version.
+- Gefahrstoffverzeichnis nach § 6 GefStoffV: Digitales Verzeichnis mit Revisionsverlauf, Tätigkeitszuordnung, aktueller Lagermenge und Verweis auf die gültige SDB-Version. Die Mengenbereiche nach § 6 Abs. 12 werden gesondert festgehalten.
 - TRGS 555 Entwurfs-Generator: KI-gestützter Entwurf der Betriebsanweisung aus dem Lieferanten-SDB zur fachlichen Freigabe.
 - SDB-PDF-Datenextraktion: Auslesen der Sicherheitsdatenblätter mit Referenz auf den SDB-Abschnitt (Abschnitt 1 bis 16, z. B. SDB 1.1, 2.2, 8.2).
 - Multi-Mandanten- und Werksverwaltung für SiFas: Strikte Trennung nach Mandant, Werk und Tätigkeit in einem Zugang.
@@ -59,7 +59,7 @@ Stand: 2026-12-29. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 
 - [So funktioniert die KI](https://gefahrstoff-qr.de/so-funktioniert-die-ki/): Extraktion, Regelprüfung, Abgleich am Original-SDB, Versions-Diff. Die SiFa prüft fachlich, der Arbeitgeber gibt frei.
 - [Sicherheit & AVV](https://gefahrstoff-qr.de/sicherheit-avv/): AVV auf Anfrage, Bestellung mit PO-Nummer, Lieferanten-Stammdaten zum Kopieren.
-- [Praxisbeispiel](https://gefahrstoff-qr.de/praxisbeispiele/umstieg-excel-gefahrstoffkataster/): Von Excel & Leitz-Ordner zum §-6-Kataster mit Raum-QR in 2 Tagen
+- [Praxisbeispiel](https://gefahrstoff-qr.de/praxisbeispiele/umstieg-excel-gefahrstoffkataster/): Von Excel & Leitz-Ordner zum §-6-Kataster mit Raum-QR
 
 ## Fachleitfäden
 
@@ -68,7 +68,7 @@ Stand: 2026-12-29. Das Angebot richtet sich ausschließlich an Unternehmen, Gewe
 - [Gefahrstoffverzeichnis Kfz-Werkstatt: Muster und Pflicht-Check für Öle, Reiniger und DME](https://gefahrstoff-qr.de/wissen/gefahrstoffverzeichnis-muster-kfz-werkstatt/): Welche Angaben ins Gefahrstoffverzeichnis einer Kfz-Werkstatt gehören, welche Stoffe typisch sind und woran ein statisches Excel-Muster bei Kontrolle und DME-Nachweis scheitert.
 - [Gefahrstoffmanagement Software im Vergleich: Excel, EHS-System oder Spezialsoftware](https://gefahrstoff-qr.de/wissen/gefahrstoffmanagement-software/): Excel-Liste, umfassendes EHS-System oder Spezialsoftware: Welcher Weg zu Ihrem Betrieb passt, hängt von Stoffzahl, Standorten und Pflegeaufwand ab. Hier finden Sie die Kriterien und acht Fragen an Anbieter.
 - [Gefahrstoffverzeichnis online erstellen: ohne Excel-Chaos](https://gefahrstoff-qr.de/wissen/gefahrstoffverzeichnis-online-erstellen/): Online erstellen heißt: Sicherheitsdatenblatt hochladen, Pflichtfelder strukturiert füllen und jederzeit exportieren, nicht nur eine PDF-Liste im Browser.
-- [Gefahrstoffkataster erstellen lassen: Express oder digital](https://gefahrstoff-qr.de/wissen/gefahrstoffkataster-erstellen-lassen/): Wer keinen Bock auf Selbermachen hat, bekommt das komplette Kataster schlüsselfertig — wer skalieren will, digitalisiert den Pflegeprozess.
+- [Gefahrstoffkataster erstellen lassen: Paket oder digital](https://gefahrstoff-qr.de/wissen/gefahrstoffkataster-erstellen-lassen/): Wer keinen Bock auf Selbermachen hat, bekommt das komplette Kataster schlüsselfertig — wer skalieren will, digitalisiert den Pflegeprozess.
 - [Substitutionsprüfung Vorlage nach § 6 GefStoffV und TRGS 600](https://gefahrstoff-qr.de/wissen/substitutionspruefung-vorlage/): Die Substitutionsprüfung klärt, ob ein Gefahrstoff durch einen weniger gefährlichen Stoff oder ein sichereres Verfahren ersetzt werden kann. Unten finden Sie eine direkt ausfüllbare, druckbare Vorlage und ein ausgefülltes Praxis-Beispiel.
 - [Gefahrstoffunterweisung Vorlage: § 14 GefStoffV](https://gefahrstoff-qr.de/wissen/gefahrstoffunterweisung-vorlage/): Unterweisungen nach § 14 GefStoffV sind mündlich, arbeitsplatzbezogen und nachweisbar zu dokumentieren. Diese Vorlage-Struktur hilft SiFa und Arbeitgebern bei der Gliederung ohne vorgefüllte Stoffdaten.
 - [Gefahrstoffschrank prüfen: Fristen, Prüfer, Checkliste](https://gefahrstoff-qr.de/wissen/gefahrstoffschrank-pruefen/): Sicherheitsschränke müssen regelmäßig geprüft werden. Eine feste gesetzliche Frist gibt es nicht: Der Arbeitgeber legt sie in der Gefährdungsbeurteilung fest.

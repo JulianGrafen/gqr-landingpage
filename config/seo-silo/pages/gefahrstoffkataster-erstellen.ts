@@ -22,7 +22,7 @@ export const KATASTER_ERSTELLEN_STEPS: SeoSiloStep[] = [
  description:
  'Pro Stoff: Produktbezeichnung, Hersteller, Verwendungszweck, Mengen, Lagerort, H-/P-Sätze und Bezug zum aktuellen Sicherheitsdatenblatt. Die Informationsermittlung ist Pflicht — nicht die Tabellenform.',
  gqrHint:
- 'Sicherheitsdatenblatt-PDF hochladen, KI extrahiert Pflichtfelder — Sie prüfen und geben frei statt abzutippen.',
+ 'Sicherheitsdatenblatt-PDF hochladen, KI liest die Angaben aus — Sie prüfen und geben frei statt abzutippen.',
  },
  {
  id: 'gb',

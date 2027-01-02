@@ -52,7 +52,7 @@ export const KATASTER_SOFTWARE_SILO_CONFIG: SeoSiloPageConfig = {
  id: 'verzeichnis',
  title: 'Verzeichnis nach § 6 GefStoffV',
  description:
- 'Bezeichnung, Einstufung, Mengenbereich, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt stehen in einer durchsuchbaren Liste. CMR-Stoffe sind gekennzeichnet.',
+ 'Bezeichnung, Einstufung, aktuelle Lagermenge, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt stehen in einer durchsuchbaren Liste. CMR-Stoffe sind gekennzeichnet. Die Mengenbereiche nach § 6 Abs. 12 GefStoffV halten Sie gesondert fest.',
  },
  {
  id: 'trgs510',

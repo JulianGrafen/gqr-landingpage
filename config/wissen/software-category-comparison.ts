@@ -59,10 +59,10 @@ export const SOFTWARE_CATEGORY_COMPARISON = {
       gefahrstoffQr: 'KI-gestütztes Auslesen des SDB-PDF mit Angabe des Abschnitts, Prüfung im Betrieb',
     },
     {
-      criterion: 'Abgedeckte Regelwerke',
+      criterion: 'Unterstützte Regelwerke',
       manual: 'Was die Vorlage abbildet',
       enterpriseEhs: 'Breit, abhängig von Modulen und Konfiguration',
-      gefahrstoffQr: '§ 6 und § 14 GefStoffV, TRGS 555 (BA-Entwurf), TRGS 510 (Lagerung), TRGS 201 (Etiketten)',
+      gefahrstoffQr: '§ 6 GefStoffV (Mengenbereiche gesondert festhalten), § 14 GefStoffV, TRGS 555 (BA-Entwurf), TRGS 510 (Lagerung), TRGS 201 (Etiketten)',
     },
     {
       criterion: 'Mehrere Kundenbetriebe (externe SiFas)',
@@ -129,7 +129,7 @@ export const SOFTWARE_LONGTAIL_SECTIONS: readonly LongtailSection[] = [
   {
     id: 'chemikalienkataster',
     heading: 'Chemikalienkataster, Gefahrstoffkataster, Gefahrstoffverzeichnis',
-    body: 'Die drei Begriffe meinen in der Praxis meist dasselbe: die Liste aller im Betrieb verwendeten Gefahrstoffe mit Einstufung, Mengenbereich, Arbeitsbereich und Verweis auf das aktuelle Sicherheitsdatenblatt. In Gefahrstoff-QR ist diese Liste durchsuchbar, und frühere Versionen der Sicherheitsdatenblätter bleiben erhalten.',
+    body: 'Die drei Begriffe meinen in der Praxis meist dasselbe: die Liste aller im Betrieb verwendeten Gefahrstoffe mit Einstufung, Mengenbereich, Arbeitsbereich und Verweis auf das aktuelle Sicherheitsdatenblatt. In Gefahrstoff-QR ist die Liste durchsuchbar, und frühere Versionen der Sicherheitsdatenblätter bleiben erhalten. Die Software führt die aktuelle Lagermenge, den Mengenbereich halten Sie gesondert fest.',
   },
   {
     id: 'betriebliches-gefahrstoffmanagement',

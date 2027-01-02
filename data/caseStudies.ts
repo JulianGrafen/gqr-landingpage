@@ -55,8 +55,6 @@ export interface CaseStudy {
   isAnonymized: boolean;
   /** Anzeigename; bei Anonymisierung eine neutrale Beschreibung. */
   companyLabel: string;
-  /** Projektdauer als Klartext, z. B. „2 Arbeitstage“. */
-  projectDuration: string;
   challenge: CaseStudyChallenge;
   solutionSteps: readonly CaseStudySolutionStep[];
   beforeAfterMetrics: readonly CaseStudyMetric[];
@@ -70,17 +68,16 @@ export const CASE_STUDIES: readonly CaseStudy[] = [
     slug: 'umstieg-excel-gefahrstoffkataster',
     // Vom Inhaber am 2026-11-19 als zutreffendes Kundenprojekt bestätigt und freigegeben.
     status: 'published',
-    title: 'Von Excel & Leitz-Ordner zum §-6-Kataster mit Raum-QR in 2 Tagen',
-    seoTitle: 'Praxisbeispiel: Von Excel zum §-6-Kataster in 2 Tagen',
+    title: 'Von Excel & Leitz-Ordner zum §-6-Kataster mit Raum-QR',
+    seoTitle: 'Praxisbeispiel: Von Excel zum §-6-Kataster',
     seoDescription:
       'Praxisbeispiel: Umstieg von Excel-Liste und Papierordnern auf ein Gefahrstoffkataster nach § 6 GefStoffV mit SDB-Batch-Import und Raum-QR-Codes.',
     summary:
-      'Ein Handwerksbetrieb führte sein Gefahrstoffverzeichnis als Excel-Liste, die Sicherheitsdatenblätter lagen in Ordnern im Büro. In zwei Arbeitstagen wurden alle vorhandenen SDB per Batch-Import erfasst, den Lagerorten zugeordnet und über Raum-QR-Codes am Gefahrstoffschrank abrufbar gemacht. Die fachliche Freigabe erfolgte durch die betreuende SiFa.',
+      'Ein Handwerksbetrieb führte sein Gefahrstoffverzeichnis als Excel-Liste, die Sicherheitsdatenblätter lagen in Ordnern im Büro. Alle vorhandenen SDB wurden per Batch-Import erfasst, den Lagerorten zugeordnet und über Raum-QR-Codes am Gefahrstoffschrank abrufbar gemacht. Die fachliche Freigabe erfolgte durch die betreuende SiFa.',
     industry: 'Handwerk / Werkstatt',
     companySize: '10-49',
     isAnonymized: true,
     companyLabel: 'Handwerksbetrieb mit Werkstatt und zwei Lagerräumen',
-    projectDuration: '2 Arbeitstage',
     challenge: {
       summary:
         'Das Gefahrstoffverzeichnis existierte, war aber weder aktuell noch dort verfügbar, wo mit den Stoffen gearbeitet wird.',
@@ -103,7 +100,7 @@ export const CASE_STUDIES: readonly CaseStudy[] = [
         id: 'lagerorte',
         title: 'Zuordnung zu mehreren Lagerorten',
         description:
-          'Jeder Stoff wurde den tatsächlichen Lagerorten (Werkstatt, Lagerraum, Gefahrstoffschrank) zugeordnet, inklusive Mengenbereich. Hinweise zur Zusammenlagerung nach TRGS 510 wurden je Raum geprüft.',
+          'Jeder Stoff wurde den tatsächlichen Lagerorten (Werkstatt, Lagerraum, Gefahrstoffschrank) zugeordnet. Hinweise zur Zusammenlagerung nach TRGS 510 wurden je Raum geprüft.',
         regulatoryRef: 'TRGS 510',
       },
       {
