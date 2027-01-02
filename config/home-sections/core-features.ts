@@ -1,5 +1,5 @@
 /**
- * Produkt-Showcase der Startseite (#funktionen): Dashboard-Screenshot, Video-Tabs, A4-BA-Vorschau
+ * Produkt-Showcase der Startseite (#funktionen): Kataster-Ansicht, Video-Tabs, A4-BA-Vorschau
  * und Hinweis auf den Altdaten-Import.
  * Konsument: <ProductShowcaseSection> · Sync: npm run sync:home
  */
@@ -26,13 +26,13 @@ export const CORE_FEATURES = {
   headline: 'Vom Sicherheitsdatenblatt zum digitalen Chemikalienkataster',
   lead: 'Alles, was Betriebe und SiFas für Verzeichnis, Lager und Notfall brauchen, in einer Datenbasis.',
   appShowcase: {
-    src: '/images/app-screenshot-dashboard.png',
-    src2x: '/images/app-screenshot-dashboard@2x.png',
-    alt: 'Gefahrstoffverzeichnis mit Statusübersicht, Stoffliste und Lagerorten in Gefahrstoff-QR',
+    src: '/images/kataster-app-platzhalter.png',
+    src2x: '/images/kataster-app-platzhalter@2x.png',
+    alt: 'Aufbau des Gefahrstoffverzeichnisses in Gefahrstoff-QR mit Platzhaltern: Statusübersicht, Stoffliste und Lagerorte',
     width: 1024,
     height: 581,
     caption:
-      'So sieht das Kataster in der Anwendung aus: Verifizierung, TRGS-510-Hinweise und alle Stoffe mit Lagerort auf einen Blick.',
+      'So ist das Kataster in der Anwendung aufgebaut: Verifizierung, TRGS-510-Hinweise und alle Stoffe mit Lagerort auf einen Blick.',
   } satisfies CoreFeaturesAppShowcase,
   importHint: {
     title: 'Altdaten per Batch-Upload',

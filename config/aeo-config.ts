@@ -177,7 +177,7 @@ export const ORGANIZATION_KNOWS_ABOUT = [
 /** Produktbilder für SoftwareApplication JSON-LD (nur Pfade unter /public). */
 export const SOFTWARE_APPLICATION_SCHEMA_ASSETS = {
   imagePath: '/logo.png',
-  screenshotPath: '/images/app-screenshot-dashboard.png',
+  screenshotPath: '/images/kataster-app-platzhalter.png',
 } as const;
 
 export function toAbsoluteSiteUrl(path: string): string {
