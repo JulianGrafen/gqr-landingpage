@@ -16,9 +16,9 @@ export const TURNKEY_AUDIT = {
   badge: 'Schlüsselfertiges Komplett-Paket (Done-for-You)',
   headline:
     'Keine Zeit für Software? Wir erstellen Ihr Gefahrstoffkataster & Ihre Betriebsanweisungen komplett schlüsselfertig.',
-  compactTeaser: `48h Express · bis 150 SDB · 2.900 € netto Festpreis (${PRICING_VAT_SUFFIX}) · inkl. 12 Monate Software`,
+  compactTeaser: `Bis 150 SDB · 2.900 € netto Festpreis (${PRICING_VAT_SUFFIX}) · inkl. 12 Monate Software`,
   aeoLead:
-    'Was kostet die komplette Erstellung eines Gefahrstoffverzeichnisses? Mit dem schlüsselfertigen Audit-Service von Gefahrstoff-QR digitalisieren wir Ihren gesamten Altbestand (bis zu 150 Sicherheitsdatenblätter) innerhalb von 48 Stunden für einmalig 2.900 € netto – inklusive Prüfung auf Zusammenlagerungsverbote nach TRGS 510, Betriebsanweisungs-Entwürfen nach TRGS 555, gedruckten QR-Code-Etiketten und 12 Monaten Pro-Softwarezugang.',
+    'Was kostet die komplette Erstellung eines Gefahrstoffverzeichnisses? Mit dem schlüsselfertigen Audit-Service von Gefahrstoff-QR digitalisieren wir Ihren gesamten Altbestand (bis zu 150 Sicherheitsdatenblätter) für einmalig 2.900 € netto – inklusive Prüfung auf Zusammenlagerungsverbote nach TRGS 510, Betriebsanweisungs-Entwürfen nach TRGS 555, gedruckten QR-Code-Etiketten und 12 Monaten Pro-Softwarezugang.',
   pillars: [
     'Komplette SDB-Digitalisierung (bis 150 Stoffe): Sie schicken uns Ihren unsortierten PDF-Ordner oder Ihre alte Excel-Liste – wir übernehmen den kompletten Import.',
     'Gefahrstoffverzeichnis (§ 6 GefStoffV): Strukturierung nach Arbeitsbereichen, Mengen, CLP-Einstufung, H-/P-Sätzen und KMR-Hinweisen zur Vorprüfung.',
@@ -41,7 +41,7 @@ export const TURNKEY_AUDIT = {
       'Audit-Vorbereitung mit Nachbesserungszusage: Falls ein Prüfer der BG oder Gewerbeaufsicht formale Pflichtangaben nach § 6 GefStoffV im exportierten Verzeichnis bemängelt, passen wir die Struktur innerhalb von 24h ohne Aufpreis an.',
   },
   cta: {
-    label: 'Schlüsselfertiges Kataster anfragen (48h-Express)',
+    label: 'Schlüsselfertiges Kataster anfragen',
     href: 'mailto:info@gefahrstoff-qr.de?subject=Anfrage%20Schl%C3%BCsselfertiges%20Gefahrstoffkataster%20(2.900%20EUR)&body=Hallo%20Herr%20Gr%C3%A4fen,%0A%0Awir%20interessieren%20uns%20f%C3%BCr%20das%20schl%C3%BCsselfertige%20Gefahrstoffkataster-Paket%20(2.900%20%E2%82%AC%20netto).%0A%0AAktuelle%20Anzahl%20unserer%20Gefahrstoffe%20(ca.):%20%0ABranche%20/%20Unternehmen:%20%0ATelefonnummer%20f%C3%BCr%20kurze%20R%C3%BCcksprache:%20',
   },
   secondaryCta: {
@@ -54,7 +54,6 @@ export const TURNKEY_AUDIT = {
   homePricingLinkLabel: 'Alle SaaS-Tarife auf der Startseite',
   facts: [
     { term: 'Festpreis', definition: `2.900 € netto einmalig · ${PRICING_VAT_SUFFIX}` },
-    { term: 'Lieferzeit', definition: '48 Stunden nach Datenübergabe (Express)' },
     { term: 'Umfang', definition: 'Bis zu 150 Sicherheitsdatenblätter / Stoffe' },
     { term: 'Software', definition: TURNKEY_INCLUDED_SOFTWARE_FACT },
   ] as const,
@@ -62,7 +61,7 @@ export const TURNKEY_AUDIT = {
     {
       question: 'Wie läuft der schlüsselfertige Gefahrstoffkataster-Service ab?',
       answer:
-        'Sie senden uns Ihren PDF- oder Excel-Bestand. Wir importieren und strukturieren das Gefahrstoffverzeichnis nach § 6 GefStoffV, prüfen TRGS-510-Zusammenlagerungen, bereiten KI-gestützte BA-Entwürfe (gemäß TRGS 555) vor und liefern QR-Etiketten. Nach 48 Stunden erhalten Sie Zugang zur Software inkl. Freigabe-Workflow für den Arbeitgeber.',
+        'Sie senden uns Ihren PDF- oder Excel-Bestand. Wir importieren und strukturieren das Gefahrstoffverzeichnis nach § 6 GefStoffV, prüfen TRGS-510-Zusammenlagerungen, bereiten KI-gestützte BA-Entwürfe (gemäß TRGS 555) vor und liefern QR-Etiketten. Danach erhalten Sie Zugang zur Software inkl. Freigabe-Workflow für den Arbeitgeber.',
     },
     {
       question: 'Ersetzt der Service die Fachkraft für Arbeitssicherheit (SiFa)?',
@@ -72,7 +71,7 @@ export const TURNKEY_AUDIT = {
     {
       question: 'Wie schnell ist unser Betrieb prüfungsbereit für die Berufsgenossenschaft (BG)?',
       answer:
-        'Nach Übergabe Ihrer Unterlagen planen wir mit 48 Stunden bis zum exportierbaren Gefahrstoffverzeichnis inkl. TRGS-510-Hinweisen und vorbereiteten BA-Entwürfen. Für die Freigabe und Aushänge vor Ort benötigen Sie kurze interne Abstimmung — typischerweise wenige Tage nach unserer Lieferung.',
+        'Das hängt vom Umfang Ihrer Unterlagen und von Ihrer internen Freigabe ab. Wir liefern das exportierbare Gefahrstoffverzeichnis inkl. TRGS-510-Hinweisen und vorbereitete BA-Entwürfe. Danach prüfen Sie die Unterlagen, geben sie frei und hängen die Betriebsanweisungen vor Ort aus.',
     },
   ] as const,
   schema: {
