@@ -64,7 +64,7 @@ test('SiFa-Default: 25 x 15 = 375 SDBs, GHS-Zeiten in Stunden, ROI sichtbar', ()
   assert.equal(view.traditional.unit, 'h');
   assert.equal(view.digital.value, '18,8');
   assert.equal(view.digital.unit, 'h');
-  assert.equal(view.costLabel, 'Blockiertes Honorarpotenzial');
+  assert.equal(view.costLabel, 'Wert dieser Arbeitszeit');
   assert.equal(view.costHint, `(bei ${ROI_SIFA_HOURLY_RATE_EUR}\u00a0€/h)`);
   assert.equal(view.roiLine, 'Software-Kosten: 1.908 €/Jahr · ROI: 5,6x');
 });

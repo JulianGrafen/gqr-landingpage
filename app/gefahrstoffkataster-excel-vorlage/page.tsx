@@ -460,13 +460,13 @@ export default function GefahrstoffkatasterExcelVorlagePage() {
  </ul>
  <div className="mt-10 flex justify-center">
  <img
- src="/images/sicherheitsdatenblatt-digital.svg"
- width={400}
- height={220}
+ src="/images/app-screenshot-form.webp"
+ width={1000}
+ height={530}
  className="max-h-56 w-auto max-w-full"
  loading="lazy"
  decoding="async"
- alt="Gefahrstoffverzeichnis Excel und digitale Sicherheitsdatenblatt-Extraktion – Sicherheitsdatenblatt strukturiert erfassen"
+ alt="Leeres Stoffformular in Gefahrstoff-QR mit Signalwort, GHS-Piktogrammen, H- und P-Sätzen"
  />
  </div>
  </div>

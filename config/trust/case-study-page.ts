@@ -61,7 +61,6 @@ export function buildCaseStudyFacts(caseStudy: CaseStudy): { label: string; valu
     { label: 'Branche', value: caseStudy.industry },
     { label: 'Betriebsgröße', value: COMPANY_SIZE_LABEL[caseStudy.companySize] },
     { label: 'Betrieb', value: caseStudy.companyLabel },
-    { label: 'Projektdauer', value: caseStudy.projectDuration },
   ];
 }
 

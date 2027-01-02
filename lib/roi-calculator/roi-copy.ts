@@ -10,13 +10,11 @@ export const ROI_COPY = {
   hourlyRateLabel: 'Stundensatz (€/h)',
   excelLabel: 'Mit Excel',
   digitalLabel: 'Mit Gefahrstoff-QR',
-  savedTimeLabel: 'Gesparte Zeit',
-  sifaCostLabel: 'Blockiertes Honorarpotenzial',
-  kmuCostLabel: 'Gesparte Personalkosten',
-  ctaPrefix: 'Diese',
-  ctaSuffix: 'Stunden zurückholen',
+  savedTimeLabel: 'Rechnerische Differenz',
+  sifaCostLabel: 'Wert dieser Arbeitszeit',
+  kmuCostLabel: 'Personalkosten dieser Arbeitszeit',
   microcopy: 'Im Testzugang mit eigenem SDB prüfen · Keine Kreditkarte · Kein Verkaufsgespräch',
-  assumption: 'Annahme: rund 20 Minuten manuelles Abtippen pro Sicherheitsdatenblatt.',
+  assumption: 'Rechenbeispiel mit Annahmen: je Sicherheitsdatenblatt 20 Minuten Abtippen und 3 Minuten mit Gefahrstoff-QR. Keine zugesagte Ersparnis.',
 } as const;
 
 export function hourlyRateHint(hourlyRateEur: number): string {
@@ -29,9 +27,4 @@ export function totalSubstancesLabel(formattedCount: string): string {
 
 export function softwareRoiLine(yearlyPriceFormatted: string, factorFormatted: string): string {
   return `Software-Kosten: ${yearlyPriceFormatted} €/Jahr · ROI: ${factorFormatted}x`;
-}
-
-/** Stundenzahl im CTA-Button, mit geschützten Leerzeichen (Sync-Markup und Live-Update identisch). */
-export function formatCtaHours(savedHoursLabel: string): string {
-  return `\u00a0${savedHoursLabel}\u00a0`;
 }
