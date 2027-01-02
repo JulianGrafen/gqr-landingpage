@@ -22,7 +22,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  eyebrow: 'Excel-Vorlage · § 6 GefStoffV · TRGS 400',
  h1: 'Gefahrstoffverzeichnis Excel-Vorlage — strukturiert starten, Grenzen kennen',
  lead:
- 'Sie suchen eine Vorlage für Ihr Gefahrstoffverzeichnis? Unsere XLSX enthält Spalten für die Mindestangaben nach § 6 Abs. 12 GefStoffV: Bezeichnung, Einstufung, Mengen, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt.',
+ 'Sie suchen eine Vorlage für Ihr Gefahrstoffverzeichnis? Unsere XLSX enthält Spalten für die Mindestangaben nach § 6 Abs. 12 GefStoffV: Bezeichnung, Einstufung, Mengenbereich, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt.',
  proofLine:
  'Gut zu wissen: Die Vorlage deckt die Erfassung ab. SDB-Versionen und Änderungen halten Sie selbst nach. Wenn das zu viel wird, übernehmen Sie die Stoffe per PDF-Upload in Gefahrstoff-QR.',
  primaryCta: {
@@ -45,7 +45,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  id: 'pflichtfelder',
  title: 'Mindestangaben nach § 6 GefStoffV',
  description:
- 'Produktname, Einstufung mit H-Sätzen, Lagermenge, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt. Dazu CAS-Nummer, Signalwort und Hersteller.',
+ 'Produktname, Einstufung mit H-Sätzen, Mengenbereich, Arbeitsbereich und Verweis auf das Sicherheitsdatenblatt. Dazu CAS-Nummer, Signalwort, Hersteller und Lagermenge als aktueller Bestand.',
  },
  {
  id: 'trgs400',
@@ -63,7 +63,7 @@ export const EXCEL_VORLAGE_SILO_CONFIG: SeoSiloPageConfig = {
  id: 'excel-import',
  title: 'Import in Gefahrstoff-QR',
  description:
- 'Der Excel-Import übernimmt Produktname, CAS-Nummer, Signalwort und Hersteller. Die übrigen Angaben ergänzen Sie in der App. Enthalten im Testzugang, in KMU Pro und SiFa Multi-Mandant, nicht in KMU Basis.',
+ 'Der Excel-Import übernimmt Produktname, CAS-Nummer, Signalwort und Hersteller. Einstufung, Lagermenge, Arbeitsbereich und Sicherheitsdatenblatt ergänzen Sie in der App. Enthalten im Testzugang, in KMU Pro und SiFa Multi-Mandant, nicht in KMU Basis.',
  },
  ],
  },
