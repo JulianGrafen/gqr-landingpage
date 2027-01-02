@@ -50,7 +50,7 @@ export const SICHERHEIT_AVV_PAGE: TrustPageConfig = {
       external: true,
     },
     secondary: { label: REGISTER_CTA_LABEL, href: APP_REGISTER_URL, external: true },
-    note: 'Angebot innerhalb von 24 Stunden an Werktagen. Ausschließlich für Unternehmen (§ 14 BGB).',
+    note: 'Angebot ausschließlich für Unternehmen (§ 14 BGB).',
   },
   datePublished: '2026-11-19',
   dateModified: '2026-12-26',
@@ -150,8 +150,8 @@ export const PROCUREMENT_CHECKLIST: readonly ChecklistItem[] = [
     description: 'Ihre interne Bestellnummer wird auf beiden Dokumenten ausgewiesen.',
   },
   {
-    title: 'Formelles PDF-Angebot innerhalb von 24 Stunden',
-    description: 'An Werktagen, für Ihre interne Budgetfreigabe.',
+    title: 'Formelles PDF-Angebot',
+    description: 'Für Ihre interne Budgetfreigabe.',
   },
 ];
 

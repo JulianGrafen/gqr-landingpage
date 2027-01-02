@@ -38,7 +38,7 @@ export const TURNKEY_AUDIT = {
     priceNote: 'netto einmalig · inkl. 12 Monate Software',
     capacityBadge: 'Nur 3 Onboarding-Slots pro Monat für persönliche 4-Augen-Prüfung',
     guarantee:
-      'Audit-Vorbereitung mit Nachbesserungszusage: Falls ein Prüfer der BG oder Gewerbeaufsicht formale Pflichtangaben nach § 6 GefStoffV im exportierten Verzeichnis bemängelt, passen wir die Struktur innerhalb von 24h ohne Aufpreis an.',
+      'Audit-Vorbereitung mit Nachbesserungszusage: Falls ein Prüfer der BG oder Gewerbeaufsicht formale Pflichtangaben nach § 6 GefStoffV im exportierten Verzeichnis bemängelt, passen wir die Struktur ohne Aufpreis an.',
   },
   cta: {
     label: 'Schlüsselfertiges Kataster anfragen',
